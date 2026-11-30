@@ -4,8 +4,8 @@
   "nifty_support": 25950,
   "nifty_resistance": 26350,
   "executive_bullets": [
-    "US Markets closed up 1.60% with Brent Crude hovering around $84.16.",
-    "Universe breadth shows 116 advancing vs 62 declining stocks across 179 scanned equities.",
+    "US Markets closed up 1.60% with Brent Crude hovering around $83.96.",
+    "Universe breadth shows 121 advancing vs 58 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,950 | Resistance cap at 26,350."
   ],
   "top_setups": [
@@ -22,12 +22,12 @@
     {
       "symbol": "BALKRISIND",
       "name": "Balkrishna Industries",
-      "current_price": 2435.8,
+      "current_price": 2424.1,
       "trigger": 2424.7,
-      "target1": 2588.34,
-      "sl": 2325.97,
+      "target1": 2568.76,
+      "sl": 2319.94,
       "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b92,424.70 with Accumulation structure.",
-      "change_pct": 3.19
+      "change_pct": 2.69
     },
     {
       "symbol": "HEROMOTOCO",
@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Dishman Carbogen Amcis Ltd, Muthoot Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 10:01 AM",
+  "timestamp": "30 Nov 2026, 10:16 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84628.02,
-      "change_pct": 1.55,
+      "price": 85021.02,
+      "change_pct": 2.02,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.16,
-      "change_pct": 1.3,
+      "price": 83.96,
+      "change_pct": 1.06,
       "status": "up"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 116,
-    "declines": 62,
+    "advances": 121,
+    "declines": 58,
     "total": 179
   }
 }
