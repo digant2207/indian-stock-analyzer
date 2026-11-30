@@ -5,56 +5,56 @@
   "nifty_resistance": 26100,
   "executive_bullets": [
     "US Markets closed up 1.60% with Brent Crude hovering around $84.40.",
-    "Universe breadth shows 118 advancing vs 61 declining stocks across 179 scanned equities.",
+    "Universe breadth shows 114 advancing vs 64 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
       "symbol": "ITCHOTELS",
       "name": "ITC Hotels Ltd",
-      "current_price": 197.16,
+      "current_price": 197.0,
       "trigger": 190.57,
-      "target1": 221.58,
-      "sl": 179.57,
+      "target1": 221.32,
+      "sl": 179.49,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9190.57 with Accumulation structure.",
-      "change_pct": 6.77
+      "change_pct": 6.68
+    },
+    {
+      "symbol": "CDSL",
+      "name": "Central Depository Services",
+      "current_price": 1497.0,
+      "trigger": 1487.77,
+      "target1": 1615.14,
+      "sl": 1411.94,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,487.77 with Accumulation structure.",
+      "change_pct": 3.03
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5277.0,
+      "current_price": 5279.7,
       "trigger": 5158.3,
-      "target1": 5850.62,
-      "sl": 4863.99,
+      "target1": 5855.2,
+      "sl": 4865.34,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b95,158.30 with Accumulation structure.",
-      "change_pct": 4.0
-    },
-    {
-      "symbol": "ANTHEM",
-      "name": "Anthem Biosciences Limited",
-      "current_price": 1020.95,
-      "trigger": 995.94,
-      "target1": 1120.66,
-      "sl": 949.16,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9995.94 with Accumulation structure.",
-      "change_pct": 3.74
+      "change_pct": 4.05
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Muthoot Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 07:01 AM",
+  "timestamp": "30 Nov 2026, 07:16 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25889.1,
-      "change_pct": 1.1,
+      "price": 25892.85,
+      "change_pct": 1.12,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84351.76,
-      "change_pct": 1.21,
+      "price": 84419.59,
+      "change_pct": 1.3,
       "status": "up"
     },
     "S&P 500": {
@@ -77,14 +77,14 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.55,
-      "change_pct": 0.11,
+      "price": 92.63,
+      "change_pct": 0.19,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 118,
-    "declines": 61,
+    "advances": 114,
+    "declines": 64,
     "total": 179
   }
 }
