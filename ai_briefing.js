@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25650,
   "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 1.60% with Brent Crude hovering around $84.06.",
-    "Universe breadth shows 143 advancing vs 36 declining stocks across 179 scanned equities.",
+    "US Markets closed up 1.60% with Brent Crude hovering around $83.99.",
+    "Universe breadth shows 131 advancing vs 45 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
     {
       "symbol": "ITCHOTELS",
       "name": "ITC Hotels Ltd",
-      "current_price": 196.46,
+      "current_price": 198.0,
       "trigger": 190.57,
-      "target1": 220.43,
-      "sl": 179.2,
+      "target1": 222.99,
+      "sl": 180.01,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9190.57 with Accumulation structure.",
-      "change_pct": 6.39
-    },
-    {
-      "symbol": "KICL",
-      "name": "Kalyani Investment Company Ltd",
-      "current_price": 4559.0,
-      "trigger": 4649.18,
-      "target1": 4832.93,
-      "sl": 4361.77,
-      "rationale": "High Technical Score (24.0/100), 0.0% to Buy Trigger \u20b94,649.18 with Accumulation structure.",
-      "change_pct": 5.79
+      "change_pct": 7.22
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1336.8,
+      "current_price": 1331.95,
       "trigger": 1332.33,
-      "target1": 1557.02,
-      "sl": 1178.24,
+      "target1": 1549.37,
+      "sl": 1175.41,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,332.33 with Accumulation structure.",
-      "change_pct": 0.84
+      "change_pct": 0.47
+    },
+    {
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Ltd",
+      "current_price": 1014.9,
+      "trigger": 1036.47,
+      "target1": 1159.67,
+      "sl": 910.66,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,036.47 with Accumulation structure.",
+      "change_pct": 1.4
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 04:01 AM",
+  "timestamp": "30 Nov 2026, 04:16 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25836.05,
-      "change_pct": 0.89,
+      "price": 25838.1,
+      "change_pct": 0.9,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83996.6,
-      "change_pct": 0.79,
+      "price": 84127.86,
+      "change_pct": 0.95,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.06,
-      "change_pct": 1.18,
+      "price": 83.99,
+      "change_pct": 1.1,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.81,
-      "change_pct": 0.39,
+      "price": 92.85,
+      "change_pct": 0.44,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 143,
-    "declines": 36,
+    "advances": 131,
+    "declines": 45,
     "total": 179
   }
 };
