@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25950,
   "nifty_resistance": 26350,
   "executive_bullets": [
-    "US Markets closed up 0.67% with Brent Crude hovering around $84.09.",
+    "US Markets closed up 0.44% with Brent Crude hovering around $84.05.",
     "Universe breadth shows 121 advancing vs 58 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,950 | Resistance cap at 26,350."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Dishman Carbogen Amcis Ltd, Muthoot Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 02:48 PM",
+  "timestamp": "30 Nov 2026, 03:23 PM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
@@ -59,26 +59,26 @@ window.AI_BRIEFING = {
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7346.13,
-      "change_pct": 0.67,
+      "price": 7329.48,
+      "change_pct": 0.44,
       "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 24388.94,
-      "change_pct": 1.08,
+      "price": 24330.33,
+      "change_pct": 0.83,
       "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.09,
-      "change_pct": 1.22,
+      "price": 84.05,
+      "change_pct": 1.17,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.32,
-      "change_pct": -0.14,
+      "price": 92.29,
+      "change_pct": -0.17,
       "status": "down"
     }
   },
