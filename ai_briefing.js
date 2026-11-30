@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
   "nifty_support": 25650,
-  "nifty_resistance": 26050,
+  "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 1.60% with Brent Crude hovering around $84.30.",
-    "Universe breadth shows 114 advancing vs 65 declining stocks across 179 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
+    "US Markets closed up 1.60% with Brent Crude hovering around $84.29.",
+    "Universe breadth shows 118 advancing vs 61 declining stocks across 179 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
       "symbol": "ITCHOTELS",
       "name": "ITC Hotels Ltd",
-      "current_price": 196.75,
+      "current_price": 197.65,
       "trigger": 190.57,
-      "target1": 220.9,
-      "sl": 179.36,
+      "target1": 222.4,
+      "sl": 179.83,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9190.57 with Accumulation structure.",
-      "change_pct": 6.55
+      "change_pct": 7.03
+    },
+    {
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics Ltd",
+      "current_price": 5297.5,
+      "trigger": 5158.3,
+      "target1": 5885.49,
+      "sl": 4874.15,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b95,158.30 with Accumulation structure.",
+      "change_pct": 4.4
     },
     {
       "symbol": "ANTHEM",
       "name": "Anthem Biosciences Limited",
-      "current_price": 1023.2,
+      "current_price": 1024.6,
       "trigger": 995.94,
-      "target1": 1124.44,
-      "sl": 950.3,
+      "target1": 1126.81,
+      "sl": 951.01,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9995.94 with Accumulation structure.",
-      "change_pct": 3.97
-    },
-    {
-      "symbol": "CDSL",
-      "name": "Central Depository Services",
-      "current_price": 1491.0,
-      "trigger": 1487.77,
-      "target1": 1605.77,
-      "sl": 1408.36,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,487.77 with Accumulation structure.",
-      "change_pct": 2.62
+      "change_pct": 4.11
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Muthoot Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 06:31 AM",
+  "timestamp": "30 Nov 2026, 06:46 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25850.5,
-      "change_pct": 0.95,
+      "price": 25875.05,
+      "change_pct": 1.05,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84207.98,
-      "change_pct": 1.04,
+      "price": 84259.77,
+      "change_pct": 1.1,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.3,
-      "change_pct": 1.47,
+      "price": 84.29,
+      "change_pct": 1.46,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.6,
-      "change_pct": 0.17,
+      "price": 92.54,
+      "change_pct": 0.09,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 114,
-    "declines": 65,
+    "advances": 118,
+    "declines": 61,
     "total": 179
   }
 };
