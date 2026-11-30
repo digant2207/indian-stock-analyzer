@@ -1,20 +1,20 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25600,
-  "nifty_resistance": 26000,
+  "nifty_support": 25650,
+  "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 1.60% with Brent Crude hovering around $84.06.",
-    "Universe breadth shows 125 advancing vs 54 declining stocks across 179 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
+    "US Markets closed up 1.60% with Brent Crude hovering around $83.08.",
+    "Universe breadth shows 130 advancing vs 49 declining stocks across 179 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
     {
       "symbol": "ITCHOTELS",
       "name": "ITC Hotels Ltd",
-      "current_price": 199.45,
+      "current_price": 199.46,
       "trigger": 190.57,
-      "target1": 225.44,
+      "target1": 225.46,
       "sl": 180.74,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9190.57 with Accumulation structure.",
       "change_pct": 8.01
@@ -22,39 +22,39 @@ window.AI_BRIEFING = {
     {
       "symbol": "KICL",
       "name": "Kalyani Investment Company Ltd",
-      "current_price": 4565.0,
+      "current_price": 4637.8,
       "trigger": 4649.18,
-      "target1": 4842.5,
-      "sl": 4365.2,
-      "rationale": "High Technical Score (24.0/100), 0.0% to Buy Trigger \u20b94,649.18 with Accumulation structure.",
-      "change_pct": 5.93
+      "target1": 4963.76,
+      "sl": 4403.11,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b94,649.18 with Accumulation structure.",
+      "change_pct": 7.62
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1330.9,
+      "current_price": 1338.2,
       "trigger": 1332.33,
-      "target1": 1547.73,
-      "sl": 1174.79,
+      "target1": 1559.24,
+      "sl": 1179.05,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,332.33 with Accumulation structure.",
-      "change_pct": 0.39
+      "change_pct": 0.94
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Muthoot Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 04:46 AM",
+  "timestamp": "30 Nov 2026, 05:01 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25797.3,
-      "change_pct": 0.74,
+      "price": 25837.7,
+      "change_pct": 0.9,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84052.94,
-      "change_pct": 0.86,
+      "price": 84020.61,
+      "change_pct": 0.82,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.06,
-      "change_pct": 1.18,
-      "status": "up"
+      "price": 83.08,
+      "change_pct": -0.72,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.79,
-      "change_pct": 0.37,
+      "price": 92.74,
+      "change_pct": 0.31,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 125,
-    "declines": 54,
+    "advances": 130,
+    "declines": 49,
     "total": 179
   }
 };
