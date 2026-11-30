@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25700,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed up 1.60% with Brent Crude hovering around $83.76.",
-    "Universe breadth shows 122 advancing vs 56 declining stocks across 179 scanned equities.",
+    "US Markets closed up 1.60% with Brent Crude hovering around $83.73.",
+    "Universe breadth shows 123 advancing vs 54 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
   "top_setups": [
     {
       "symbol": "ITCHOTELS",
       "name": "ITC Hotels Ltd",
-      "current_price": 197.54,
+      "current_price": 197.86,
       "trigger": 190.57,
-      "target1": 222.22,
-      "sl": 179.77,
+      "target1": 222.75,
+      "sl": 179.94,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9190.57 with Accumulation structure.",
-      "change_pct": 6.97
+      "change_pct": 7.15
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5246.1,
+      "current_price": 5270.6,
       "trigger": 5158.3,
-      "target1": 5798.7,
-      "sl": 4848.23,
+      "target1": 5839.8,
+      "sl": 4860.77,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b95,158.30 with Accumulation structure.",
-      "change_pct": 3.39
+      "change_pct": 3.87
     },
     {
       "symbol": "ANTHEM",
       "name": "Anthem Biosciences Limited",
-      "current_price": 1014.45,
+      "current_price": 1014.35,
       "trigger": 995.94,
-      "target1": 1109.88,
-      "sl": 945.74,
+      "target1": 1109.72,
+      "sl": 945.69,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9995.94 with Accumulation structure.",
-      "change_pct": 3.08
+      "change_pct": 3.07
     }
   ],
   "risk_warning": "Defensive alert on Muthoot Finance Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 09:01 AM",
+  "timestamp": "30 Nov 2026, 09:16 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25928.55,
-      "change_pct": 1.25,
+      "price": 25930.9,
+      "change_pct": 1.26,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84587.32,
-      "change_pct": 1.5,
+      "price": 84517.08,
+      "change_pct": 1.41,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.76,
-      "change_pct": 0.82,
+      "price": 83.73,
+      "change_pct": 0.78,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.41,
-      "change_pct": -0.04,
+      "price": 92.37,
+      "change_pct": -0.08,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 122,
-    "declines": 56,
+    "advances": 123,
+    "declines": 54,
     "total": 179
   }
 };
