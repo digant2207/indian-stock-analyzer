@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25750,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed up 1.60% with Brent Crude hovering around $83.92.",
-    "Universe breadth shows 120 advancing vs 58 declining stocks across 179 scanned equities.",
+    "US Markets closed up 1.60% with Brent Crude hovering around $83.69.",
+    "Universe breadth shows 122 advancing vs 56 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
   ],
   "top_setups": [
     {
       "symbol": "ITCHOTELS",
       "name": "ITC Hotels Ltd",
-      "current_price": 198.32,
+      "current_price": 197.67,
       "trigger": 190.57,
-      "target1": 223.53,
-      "sl": 180.17,
+      "target1": 222.43,
+      "sl": 179.84,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9190.57 with Accumulation structure.",
-      "change_pct": 7.4
+      "change_pct": 7.05
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5300.1,
+      "current_price": 5295.3,
       "trigger": 5158.3,
-      "target1": 5889.93,
-      "sl": 4875.42,
+      "target1": 5881.73,
+      "sl": 4873.07,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b95,158.30 with Accumulation structure.",
-      "change_pct": 4.46
+      "change_pct": 4.36
     },
     {
       "symbol": "CDSL",
       "name": "Central Depository Services",
-      "current_price": 1488.4,
+      "current_price": 1486.2,
       "trigger": 1487.77,
-      "target1": 1601.77,
-      "sl": 1406.77,
+      "target1": 1598.42,
+      "sl": 1405.4,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b91,487.77 with Accumulation structure.",
-      "change_pct": 2.44
+      "change_pct": 2.28
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Muthoot Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Nov 2026, 08:01 AM",
+  "timestamp": "30 Nov 2026, 08:16 AM",
   "date_tag": "2026-11-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25948.55,
-      "change_pct": 1.33,
+      "price": 25957.3,
+      "change_pct": 1.37,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84595.64,
-      "change_pct": 1.51,
+      "price": 84603.69,
+      "change_pct": 1.52,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.92,
-      "change_pct": 1.01,
+      "price": 83.69,
+      "change_pct": 0.73,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.5,
-      "change_pct": 0.05,
+      "price": 92.53,
+      "change_pct": 0.09,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 120,
-    "declines": 58,
+    "advances": 122,
+    "declines": 56,
     "total": 179
   }
 };
