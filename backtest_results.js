@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 22,
-  "overall_win_rate": 25.3,
-  "overall_avg_return_per_trade": -2.56,
+  "overall_win_rate": 25.2,
+  "overall_avg_return_per_trade": -2.57,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -94,11 +94,11 @@ window.backtestData = {
     },
     {
       "symbol": "BBL.NS",
-      "total_trades": 10,
-      "win_rate": 20.0,
-      "avg_return": -4.21,
+      "total_trades": 11,
+      "win_rate": 18.2,
+      "avg_return": -4.39,
       "total_wins": 2,
-      "total_losses": 8
+      "total_losses": 9
     },
     {
       "symbol": "BHARATCOAL.NS",
