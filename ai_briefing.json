@@ -4,7 +4,7 @@
   "nifty_support": 25950,
   "nifty_resistance": 26350,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.37.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $86.33.",
     "Universe breadth shows 120 advancing vs 59 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,950 | Resistance cap at 26,350."
   ],
@@ -22,7 +22,7 @@
   ],
   "risk_warning": "Defensive alert on Muthoot Finance Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Dec 2026, 09:52 PM",
+  "timestamp": "01 Dec 2026, 10:10 PM",
   "date_tag": "2026-12-01",
   "global_cues": {
     "Nifty 50": {
@@ -51,8 +51,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.37,
-      "change_pct": 4.82,
+      "price": 86.33,
+      "change_pct": 4.77,
       "status": "up"
     },
     "USD/INR": {
