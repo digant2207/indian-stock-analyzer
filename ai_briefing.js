@@ -2,11 +2,11 @@ window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25400,
-  "nifty_resistance": 25850,
+  "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.30.",
-    "Universe breadth shows 49 advancing vs 139 declining stocks across 188 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,850."
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.60.",
+    "Universe breadth shows 43 advancing vs 144 declining stocks across 188 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
@@ -20,41 +20,41 @@ window.AI_BRIEFING = {
       "change_pct": 2.16
     },
     {
-      "symbol": "SIGMAADV",
-      "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1049.95,
-      "trigger": 981.86,
-      "target1": 1232.05,
-      "sl": 918.84,
-      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 7.7
-    },
-    {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 615.0,
+      "current_price": 616.35,
       "trigger": 613.12,
-      "target1": 668.45,
-      "sl": 576.51,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
-      "change_pct": 4.1
+      "target1": 670.85,
+      "sl": 577.11,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
+      "change_pct": 4.33
+    },
+    {
+      "symbol": "SIGMAADV",
+      "name": "Sigma Advanced Systems Ltd",
+      "current_price": 1051.0,
+      "trigger": 981.86,
+      "target1": 1233.82,
+      "sl": 919.37,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
+      "change_pct": 7.81
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 08:01 AM",
+  "timestamp": "02 Dec 2026, 08:16 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25623.4,
-      "change_pct": -1.04,
+      "price": 25605.3,
+      "change_pct": -1.11,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83567.23,
-      "change_pct": -1.08,
+      "price": 83525.9,
+      "change_pct": -1.13,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.3,
-      "change_pct": 1.03,
+      "price": 87.6,
+      "change_pct": 1.38,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.13,
-      "change_pct": 0.93,
+      "price": 93.18,
+      "change_pct": 0.98,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 49,
-    "declines": 139,
+    "advances": 43,
+    "declines": 144,
     "total": 188
   }
 };
