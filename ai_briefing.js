@@ -4,45 +4,45 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.41.",
-    "Universe breadth shows 41 advancing vs 146 declining stocks across 188 scanned equities.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.71.",
+    "Universe breadth shows 46 advancing vs 141 declining stocks across 188 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "GESHIP",
       "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1659.8,
+      "current_price": 1662.2,
       "trigger": 1635.44,
-      "target1": 1844.08,
-      "sl": 1527.12,
+      "target1": 1847.95,
+      "sl": 1528.46,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b91,635.44 with Accumulation structure.",
-      "change_pct": 2.0
+      "change_pct": 2.14
     },
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1055.0,
+      "current_price": 1055.05,
       "trigger": 1028.72,
-      "target1": 1263.06,
-      "sl": 905.2,
+      "target1": 1263.14,
+      "sl": 905.23,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b91,028.72 with Accumulation structure.",
       "change_pct": 3.07
     },
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 615.0,
+      "current_price": 614.95,
       "trigger": 616.23,
-      "target1": 676.99,
-      "sl": 570.37,
+      "target1": 676.9,
+      "sl": 570.34,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9616.23 with Accumulation structure.",
-      "change_pct": 1.46
+      "change_pct": 1.45
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 10:01 AM",
+  "timestamp": "02 Dec 2026, 10:16 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83439.16,
-      "change_pct": -1.24,
+      "price": 83630.69,
+      "change_pct": -1.01,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.41,
-      "change_pct": 1.16,
+      "price": 87.71,
+      "change_pct": 1.5,
       "status": "up"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 41,
-    "declines": 146,
+    "advances": 46,
+    "declines": 141,
     "total": 188
   }
 };
