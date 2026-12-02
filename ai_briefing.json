@@ -1,12 +1,12 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25500,
-  "nifty_resistance": 25900,
+  "nifty_support": 25450,
+  "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.63.",
-    "Universe breadth shows 78 advancing vs 100 declining stocks across 179 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
+    "US Markets closed up 0.81% with Brent Crude hovering around $86.69.",
+    "Universe breadth shows 69 advancing vs 109 declining stocks across 179 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
     {
@@ -20,41 +20,41 @@
       "change_pct": 19.62
     },
     {
-      "symbol": "KICL",
-      "name": "Kalyani Investment Company Ltd",
-      "current_price": 4670.0,
-      "trigger": 4759.5,
-      "target1": 5090.14,
-      "sl": 4367.5,
-      "rationale": "High Technical Score (28.0/100), 0.0% to Buy Trigger \u20b94,759.50 with Accumulation structure.",
-      "change_pct": 0.49
+      "symbol": "DHANBANK",
+      "name": "Dhanlaxmi Bank Ltd",
+      "current_price": 44.15,
+      "trigger": 44.83,
+      "target1": 54.84,
+      "sl": 36.45,
+      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b944.83 with Accumulation structure.",
+      "change_pct": 15.49
     },
     {
-      "symbol": "ACE",
-      "name": "Action Construction Equipment Ltd",
-      "current_price": 1360.0,
-      "trigger": 1370.74,
-      "target1": 1643.87,
-      "sl": 1155.61,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 0.24
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Company Ltd",
+      "current_price": 1651.9,
+      "trigger": 1635.44,
+      "target1": 1831.45,
+      "sl": 1522.63,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,635.44 with Accumulation structure.",
+      "change_pct": 1.51
     }
   ],
-  "risk_warning": "Defensive alert on L&T Finance Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on L&T Finance Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 03:46 AM",
+  "timestamp": "02 Dec 2026, 04:01 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25694.05,
-      "change_pct": -0.77,
+      "price": 25659.45,
+      "change_pct": -0.9,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84483.08,
-      "change_pct": -0.63,
+      "price": 83793.04,
+      "change_pct": -0.82,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.63,
-      "change_pct": 5.13,
+      "price": 86.69,
+      "change_pct": 5.21,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.65,
-      "change_pct": 0.41,
+      "price": 92.79,
+      "change_pct": 0.56,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 78,
-    "declines": 100,
+    "advances": 69,
+    "declines": 109,
     "total": 179
   }
 }
