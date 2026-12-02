@@ -1,23 +1,33 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.24.",
-    "Universe breadth shows 47 advancing vs 141 declining stocks across 188 scanned equities.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.40.",
+    "Universe breadth shows 45 advancing vs 143 declining stocks across 188 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1069.0,
+      "current_price": 1058.95,
       "trigger": 981.86,
-      "target1": 1264.6,
-      "sl": 928.17,
+      "target1": 1247.32,
+      "sl": 923.32,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 9.65
+      "change_pct": 8.62
+    },
+    {
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare",
+      "current_price": 615.15,
+      "trigger": 613.12,
+      "target1": 668.72,
+      "sl": 576.58,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
+      "change_pct": 4.13
     },
     {
       "symbol": "HEG",
@@ -28,33 +38,23 @@
       "sl": 283.03,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9318.03 with Accumulation structure.",
       "change_pct": 19.62
-    },
-    {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1663.0,
-      "trigger": 1635.44,
-      "target1": 1849.25,
-      "sl": 1528.9,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b91,635.44 with Accumulation structure.",
-      "change_pct": 2.19
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 06:31 AM",
+  "timestamp": "02 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25555.4,
-      "change_pct": -1.3,
+      "price": 25545.9,
+      "change_pct": -1.34,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83427.78,
-      "change_pct": -1.25,
+      "price": 83283.74,
+      "change_pct": -1.42,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.24,
-      "change_pct": 0.96,
+      "price": 87.4,
+      "change_pct": 1.15,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.93,
-      "change_pct": 0.72,
+      "price": 92.94,
+      "change_pct": 0.73,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 47,
-    "declines": 141,
+    "advances": 45,
+    "declines": 143,
     "total": 188
   }
 }
