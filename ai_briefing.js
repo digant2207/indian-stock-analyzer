@@ -1,23 +1,23 @@
 window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25400,
-  "nifty_resistance": 25800,
+  "nifty_support": 25350,
+  "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.18.",
-    "Universe breadth shows 45 advancing vs 134 declining stocks across 179 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.24.",
+    "Universe breadth shows 47 advancing vs 141 declining stocks across 188 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1070.0,
+      "current_price": 1069.0,
       "trigger": 981.86,
-      "target1": 1266.33,
-      "sl": 928.64,
+      "target1": 1264.6,
+      "sl": 928.17,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 9.75
+      "change_pct": 9.65
     },
     {
       "symbol": "HEG",
@@ -30,31 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": 19.62
     },
     {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare",
-      "current_price": 613.55,
-      "trigger": 613.12,
-      "target1": 665.88,
-      "sl": 575.87,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
-      "change_pct": 3.86
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Company Ltd",
+      "current_price": 1663.0,
+      "trigger": 1635.44,
+      "target1": 1849.25,
+      "sl": 1528.9,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b91,635.44 with Accumulation structure.",
+      "change_pct": 2.19
     }
   ],
-  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 06:15 AM",
+  "timestamp": "02 Dec 2026, 06:31 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25601.3,
-      "change_pct": -1.13,
+      "price": 25555.4,
+      "change_pct": -1.3,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83473.81,
-      "change_pct": -1.19,
+      "price": 83427.78,
+      "change_pct": -1.25,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.18,
-      "change_pct": 0.89,
+      "price": 87.24,
+      "change_pct": 0.96,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.92,
-      "change_pct": 0.71,
+      "price": 92.93,
+      "change_pct": 0.72,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 45,
-    "declines": 134,
-    "total": 179
+    "advances": 47,
+    "declines": 141,
+    "total": 188
   }
 };
