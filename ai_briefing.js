@@ -4,20 +4,20 @@ window.AI_BRIEFING = {
   "nifty_support": 25400,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.97.",
-    "Universe breadth shows 46 advancing vs 132 declining stocks across 179 scanned equities.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.07.",
+    "Universe breadth shows 45 advancing vs 134 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1074.75,
+      "current_price": 1072.55,
       "trigger": 981.86,
-      "target1": 1274.58,
-      "sl": 930.87,
+      "target1": 1270.75,
+      "sl": 929.84,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 10.24
+      "change_pct": 10.02
     },
     {
       "symbol": "HEG",
@@ -30,31 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": 19.62
     },
     {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1676.8,
-      "trigger": 1635.44,
-      "target1": 1871.89,
-      "sl": 1536.34,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b91,635.44 with Accumulation structure.",
-      "change_pct": 3.04
+      "symbol": "DHANBANK",
+      "name": "Dhanlaxmi Bank Ltd",
+      "current_price": 43.91,
+      "trigger": 44.83,
+      "target1": 54.49,
+      "sl": 36.29,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b944.83 with Accumulation structure.",
+      "change_pct": 14.86
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 05:46 AM",
+  "timestamp": "02 Dec 2026, 06:01 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25590.25,
-      "change_pct": -1.17,
+      "price": 25616.5,
+      "change_pct": -1.07,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83386.52,
-      "change_pct": -1.3,
+      "price": 83395.33,
+      "change_pct": -1.29,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.97,
-      "change_pct": 0.65,
+      "price": 87.07,
+      "change_pct": 0.76,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.93,
-      "change_pct": 0.71,
+      "price": 92.9,
+      "change_pct": 0.69,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 46,
-    "declines": 132,
+    "advances": 45,
+    "declines": 134,
     "total": 179
   }
 };
