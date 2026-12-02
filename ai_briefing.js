@@ -1,12 +1,12 @@
 window.AI_BRIEFING = {
-  "stance": "DEFENSIVE CAUTION",
-  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25400,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25350,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.41.",
-    "Universe breadth shows 55 advancing vs 124 declining stocks across 179 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
+    "US Markets closed up 0.81% with Brent Crude hovering around $86.74.",
+    "Universe breadth shows 54 advancing vs 124 declining stocks across 179 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
@@ -32,29 +32,29 @@ window.AI_BRIEFING = {
     {
       "symbol": "DHANBANK",
       "name": "Dhanlaxmi Bank Ltd",
-      "current_price": 44.4,
+      "current_price": 44.34,
       "trigger": 44.83,
-      "target1": 55.21,
-      "sl": 36.61,
+      "target1": 55.13,
+      "sl": 36.57,
       "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b944.83 with Accumulation structure.",
-      "change_pct": 16.14
+      "change_pct": 15.98
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 05:01 AM",
+  "timestamp": "02 Dec 2026, 05:16 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25597.45,
-      "change_pct": -1.14,
+      "price": 25571.0,
+      "change_pct": -1.24,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83437.51,
-      "change_pct": -1.24,
+      "price": 83426.88,
+      "change_pct": -1.25,
       "status": "down"
     },
     "S&P 500": {
@@ -71,19 +71,19 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.41,
-      "change_pct": 4.87,
+      "price": 86.74,
+      "change_pct": 0.38,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.88,
-      "change_pct": 0.66,
+      "price": 92.9,
+      "change_pct": 0.69,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 55,
+    "advances": 54,
     "declines": 124,
     "total": 179
   }
