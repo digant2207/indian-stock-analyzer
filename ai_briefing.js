@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.71.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.70.",
     "Universe breadth shows 46 advancing vs 141 declining stocks across 188 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,900."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 10:16 AM",
+  "timestamp": "02 Dec 2026, 10:31 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.71,
-      "change_pct": 1.5,
+      "price": 87.7,
+      "change_pct": 1.49,
       "status": "up"
     },
     "USD/INR": {
