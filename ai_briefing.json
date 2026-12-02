@@ -4,7 +4,7 @@
   "nifty_support": 25400,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.07.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.18.",
     "Universe breadth shows 45 advancing vs 134 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
@@ -12,12 +12,12 @@
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1072.55,
+      "current_price": 1070.0,
       "trigger": 981.86,
-      "target1": 1270.75,
-      "sl": 929.84,
+      "target1": 1266.33,
+      "sl": 928.64,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 10.02
+      "change_pct": 9.75
     },
     {
       "symbol": "HEG",
@@ -30,31 +30,31 @@
       "change_pct": 19.62
     },
     {
-      "symbol": "DHANBANK",
-      "name": "Dhanlaxmi Bank Ltd",
-      "current_price": 43.91,
-      "trigger": 44.83,
-      "target1": 54.49,
-      "sl": 36.29,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b944.83 with Accumulation structure.",
-      "change_pct": 14.86
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare",
+      "current_price": 613.55,
+      "trigger": 613.12,
+      "target1": 665.88,
+      "sl": 575.87,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
+      "change_pct": 3.86
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 06:01 AM",
+  "timestamp": "02 Dec 2026, 06:15 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25616.5,
-      "change_pct": -1.07,
+      "price": 25601.3,
+      "change_pct": -1.13,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83395.33,
-      "change_pct": -1.29,
+      "price": 83473.81,
+      "change_pct": -1.19,
       "status": "down"
     },
     "S&P 500": {
@@ -71,14 +71,14 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.07,
-      "change_pct": 0.76,
+      "price": 87.18,
+      "change_pct": 0.89,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.9,
-      "change_pct": 0.69,
+      "price": 92.92,
+      "change_pct": 0.71,
       "status": "up"
     }
   },
