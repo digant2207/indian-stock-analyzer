@@ -4,8 +4,8 @@
   "nifty_support": 25400,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.69.",
-    "Universe breadth shows 48 advancing vs 128 declining stocks across 179 scanned equities.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $86.41.",
+    "Universe breadth shows 55 advancing vs 124 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
@@ -30,31 +30,31 @@
       "change_pct": 19.62
     },
     {
-      "symbol": "ACE",
-      "name": "Action Construction Equipment Ltd",
-      "current_price": 1347.6,
-      "trigger": 1370.74,
-      "target1": 1626.27,
-      "sl": 1146.96,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": -0.68
+      "symbol": "DHANBANK",
+      "name": "Dhanlaxmi Bank Ltd",
+      "current_price": 44.4,
+      "trigger": 44.83,
+      "target1": 55.21,
+      "sl": 36.61,
+      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b944.83 with Accumulation structure.",
+      "change_pct": 16.14
     }
   ],
-  "risk_warning": "Defensive alert on Tata Communications, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 04:46 AM",
+  "timestamp": "02 Dec 2026, 05:01 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25601.4,
-      "change_pct": -1.13,
+      "price": 25597.45,
+      "change_pct": -1.14,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83483.47,
-      "change_pct": -1.18,
+      "price": 83437.51,
+      "change_pct": -1.24,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.69,
-      "change_pct": 5.21,
+      "price": 86.41,
+      "change_pct": 4.87,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.89,
-      "change_pct": 0.68,
+      "price": 92.88,
+      "change_pct": 0.66,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 48,
-    "declines": 128,
+    "advances": 55,
+    "declines": 124,
     "total": 179
   }
 }
