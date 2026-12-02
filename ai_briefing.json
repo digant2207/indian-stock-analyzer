@@ -1,54 +1,54 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25700,
-  "nifty_resistance": 26100,
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "nifty_support": 25500,
+  "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.53.",
-    "Universe breadth shows 95 advancing vs 84 declining stocks across 179 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
+    "US Markets closed up 0.81% with Brent Crude hovering around $86.63.",
+    "Universe breadth shows 78 advancing vs 100 declining stocks across 179 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1627.3,
-      "trigger": 1617.03,
-      "target1": 1809.86,
-      "sl": 1495.86,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,617.03 with Accumulation structure.",
-      "change_pct": 4.32
+      "symbol": "HEG",
+      "name": "HEG",
+      "current_price": 331.8,
+      "trigger": 318.03,
+      "target1": 399.54,
+      "sl": 283.03,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9318.03 with Accumulation structure.",
+      "change_pct": 19.62
     },
     {
-      "symbol": "SHARDAMOTR",
-      "name": "Sharda Motor Industries Ltd",
-      "current_price": 1140.7,
-      "trigger": 1061.07,
-      "target1": 1363.52,
-      "sl": 980.27,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,061.07 with Accumulation structure.",
-      "change_pct": 8.11
+      "symbol": "KICL",
+      "name": "Kalyani Investment Company Ltd",
+      "current_price": 4670.0,
+      "trigger": 4759.5,
+      "target1": 5090.14,
+      "sl": 4367.5,
+      "rationale": "High Technical Score (28.0/100), 0.0% to Buy Trigger \u20b94,759.50 with Accumulation structure.",
+      "change_pct": 0.49
     },
     {
-      "symbol": "HAL",
-      "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5410.0,
-      "trigger": 5316.61,
-      "target1": 6172.73,
-      "sl": 4860.84,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,316.61 with Accumulation structure.",
-      "change_pct": 2.57
+      "symbol": "ACE",
+      "name": "Action Construction Equipment Ltd",
+      "current_price": 1360.0,
+      "trigger": 1370.74,
+      "target1": 1643.87,
+      "sl": 1155.61,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
+      "change_pct": 0.24
     }
   ],
-  "risk_warning": "Defensive alert on Power Finance Corp, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on L&T Finance Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 03:31 AM",
+  "timestamp": "02 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25893.25,
-      "change_pct": -0.98,
+      "price": 25694.05,
+      "change_pct": -0.77,
       "status": "down"
     },
     "Sensex": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.53,
-      "change_pct": 5.01,
+      "price": 86.63,
+      "change_pct": 5.13,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.68,
-      "change_pct": 0.45,
+      "price": 92.65,
+      "change_pct": 0.41,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 95,
-    "declines": 84,
+    "advances": 78,
+    "declines": 100,
     "total": 179
   }
 }
