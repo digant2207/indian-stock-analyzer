@@ -4,11 +4,21 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $86.69.",
-    "Universe breadth shows 69 advancing vs 109 declining stocks across 179 scanned equities.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $86.67.",
+    "Universe breadth shows 65 advancing vs 113 declining stocks across 179 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
+    {
+      "symbol": "SIGMAADV",
+      "name": "Sigma Advanced Systems Ltd",
+      "current_price": 1060.0,
+      "trigger": 981.86,
+      "target1": 1249.12,
+      "sl": 923.84,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
+      "change_pct": 8.73
+    },
     {
       "symbol": "HEG",
       "name": "HEG",
@@ -20,41 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": 19.62
     },
     {
-      "symbol": "DHANBANK",
-      "name": "Dhanlaxmi Bank Ltd",
-      "current_price": 44.15,
-      "trigger": 44.83,
-      "target1": 54.84,
-      "sl": 36.45,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b944.83 with Accumulation structure.",
-      "change_pct": 15.49
-    },
-    {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1651.9,
-      "trigger": 1635.44,
-      "target1": 1831.45,
-      "sl": 1522.63,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,635.44 with Accumulation structure.",
-      "change_pct": 1.51
+      "symbol": "ACE",
+      "name": "Action Construction Equipment Ltd",
+      "current_price": 1347.9,
+      "trigger": 1370.74,
+      "target1": 1626.69,
+      "sl": 1147.17,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
+      "change_pct": -0.66
     }
   ],
-  "risk_warning": "Defensive alert on L&T Finance Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Tata Communications, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 04:01 AM",
+  "timestamp": "02 Dec 2026, 04:15 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25659.45,
-      "change_pct": -0.9,
+      "price": 25662.25,
+      "change_pct": -0.89,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83793.04,
-      "change_pct": -0.82,
+      "price": 83567.53,
+      "change_pct": -1.08,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.69,
-      "change_pct": 5.21,
+      "price": 86.67,
+      "change_pct": 5.18,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.79,
-      "change_pct": 0.56,
+      "price": 92.82,
+      "change_pct": 0.6,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 69,
-    "declines": 109,
+    "advances": 65,
+    "declines": 113,
     "total": 179
   }
 };
