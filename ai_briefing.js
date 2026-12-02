@@ -4,30 +4,30 @@ window.AI_BRIEFING = {
   "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.40.",
-    "Universe breadth shows 45 advancing vs 143 declining stocks across 188 scanned equities.",
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.32.",
+    "Universe breadth shows 45 advancing vs 142 declining stocks across 188 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1058.95,
+      "current_price": 1055.55,
       "trigger": 981.86,
-      "target1": 1247.32,
-      "sl": 923.32,
+      "target1": 1241.53,
+      "sl": 921.65,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 8.62
+      "change_pct": 8.27
     },
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 615.15,
+      "current_price": 615.05,
       "trigger": 613.12,
-      "target1": 668.72,
-      "sl": 576.58,
+      "target1": 668.54,
+      "sl": 576.54,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
-      "change_pct": 4.13
+      "change_pct": 4.11
     },
     {
       "symbol": "HEG",
@@ -40,21 +40,21 @@ window.AI_BRIEFING = {
       "change_pct": 19.62
     }
   ],
-  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Power Finance Corp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 06:46 AM",
+  "timestamp": "02 Dec 2026, 07:01 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25545.9,
-      "change_pct": -1.34,
+      "price": 25560.65,
+      "change_pct": -1.28,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83283.74,
-      "change_pct": -1.42,
+      "price": 83253.85,
+      "change_pct": -1.45,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.4,
-      "change_pct": 1.15,
+      "price": 87.32,
+      "change_pct": 1.05,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.94,
-      "change_pct": 0.73,
+      "price": 92.97,
+      "change_pct": 0.76,
       "status": "up"
     }
   },
   "market_breadth": {
     "advances": 45,
-    "declines": 143,
+    "declines": 142,
     "total": 188
   }
 };
