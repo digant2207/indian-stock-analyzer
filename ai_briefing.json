@@ -1,33 +1,33 @@
 {
-  "stance": "DEFENSIVE CAUTION",
-  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25350,
-  "nifty_resistance": 25750,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25400,
+  "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 0.81% with Brent Crude hovering around $87.32.",
-    "Universe breadth shows 45 advancing vs 142 declining stocks across 188 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
+    "US Markets closed up 0.81% with Brent Crude hovering around $87.15.",
+    "Universe breadth shows 50 advancing vs 138 declining stocks across 188 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1055.55,
+      "current_price": 1056.1,
       "trigger": 981.86,
-      "target1": 1241.53,
-      "sl": 921.65,
+      "target1": 1242.46,
+      "sl": 921.92,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9981.86 with Accumulation structure.",
-      "change_pct": 8.27
+      "change_pct": 8.33
     },
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 615.05,
+      "current_price": 615.0,
       "trigger": 613.12,
-      "target1": 668.54,
-      "sl": 576.54,
+      "target1": 668.45,
+      "sl": 576.51,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9613.12 with Accumulation structure.",
-      "change_pct": 4.11
+      "change_pct": 4.1
     },
     {
       "symbol": "HEG",
@@ -40,21 +40,21 @@
       "change_pct": 19.62
     }
   ],
-  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Power Finance Corp due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "02 Dec 2026, 07:01 AM",
+  "timestamp": "02 Dec 2026, 07:16 AM",
   "date_tag": "2026-12-02",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25560.65,
-      "change_pct": -1.28,
+      "price": 25617.15,
+      "change_pct": -1.07,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83253.85,
-      "change_pct": -1.45,
+      "price": 83295.81,
+      "change_pct": -1.41,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 87.32,
-      "change_pct": 1.05,
+      "price": 87.15,
+      "change_pct": 0.86,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.97,
-      "change_pct": 0.76,
+      "price": 92.99,
+      "change_pct": 0.78,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 45,
-    "declines": 142,
+    "advances": 50,
+    "declines": 138,
     "total": 188
   }
 }
