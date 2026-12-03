@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed down 0.04% with Brent Crude hovering around $85.64.",
+    "US Markets closed down 0.04% with Brent Crude hovering around $85.65.",
     "Universe breadth shows 102 advancing vs 89 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Onmobile Global Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 11:01 AM",
+  "timestamp": "03 Dec 2026, 11:16 AM",
   "date_tag": "2026-12-03",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 85.64,
-      "change_pct": -1.55,
+      "price": 85.65,
+      "change_pct": -1.54,
       "status": "down"
     },
     "USD/INR": {
