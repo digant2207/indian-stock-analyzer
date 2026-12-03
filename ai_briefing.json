@@ -1,23 +1,33 @@
 {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25600,
+  "nifty_support": 25550,
   "nifty_resistance": 26000,
   "executive_bullets": [
     "US Markets closed down 0.04% with Brent Crude hovering around $87.05.",
-    "Universe breadth shows 123 advancing vs 69 declining stocks across 192 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
+    "Universe breadth shows 109 advancing vs 83 declining stocks across 192 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 26,000."
   ],
   "top_setups": [
     {
-      "symbol": "KICL",
-      "name": "Kalyani Investment Company Ltd",
-      "current_price": 4668.8,
-      "trigger": 4759.5,
-      "target1": 5088.23,
-      "sl": 4366.81,
-      "rationale": "High Technical Score (28.0/100), 0.0% to Buy Trigger \u20b94,759.50 with Accumulation structure.",
-      "change_pct": 0.47
+      "symbol": "HAPPSTMNDS",
+      "name": "Happiest Minds Technologies Ltd",
+      "current_price": 314.6,
+      "trigger": 321.34,
+      "target1": 356.47,
+      "sl": 284.45,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9321.34 with Accumulation structure.",
+      "change_pct": 12.14
+    },
+    {
+      "symbol": "CYIENT",
+      "name": "Cyient Ltd",
+      "current_price": 1263.1,
+      "trigger": 1257.41,
+      "target1": 1471.79,
+      "sl": 1112.84,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,257.41 with Accumulation structure.",
+      "change_pct": 3.04
     },
     {
       "symbol": "UNIVPHOTO",
@@ -28,34 +38,24 @@
       "sl": 451.25,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9506.01 with Accumulation structure.",
       "change_pct": 1.95
-    },
-    {
-      "symbol": "ACE",
-      "name": "Action Construction Equipment Ltd",
-      "current_price": 1351.6,
-      "trigger": 1370.74,
-      "target1": 1631.9,
-      "sl": 1149.78,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": -0.38
     }
   ],
-  "risk_warning": "Defensive alert on Power Finance Corp, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on PNB Gilts Ltd, Power Finance Corp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 03:47 AM",
+  "timestamp": "03 Dec 2026, 04:01 AM",
   "date_tag": "2026-12-03",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25800.5,
-      "change_pct": 0.51,
+      "price": 25779.8,
+      "change_pct": 0.43,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83630.69,
-      "change_pct": -1.01,
-      "status": "down"
+      "price": 84130.29,
+      "change_pct": 0.6,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -77,14 +77,14 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.06,
-      "change_pct": 0.57,
+      "price": 93.08,
+      "change_pct": 0.6,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 123,
-    "declines": 69,
+    "advances": 109,
+    "declines": 83,
     "total": 192
   }
 }
