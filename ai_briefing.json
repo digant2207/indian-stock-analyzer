@@ -4,20 +4,20 @@
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed down 0.04% with Brent Crude hovering around $86.12.",
-    "Universe breadth shows 98 advancing vs 92 declining stocks across 192 scanned equities.",
+    "US Markets closed down 0.04% with Brent Crude hovering around $85.67.",
+    "Universe breadth shows 102 advancing vs 89 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
     {
       "symbol": "RAINBOW",
       "name": "Rainbow Children's Medicare Ltd",
-      "current_price": 1335.2,
+      "current_price": 1341.9,
       "trigger": 1311.02,
-      "target1": 1413.35,
-      "sl": 1278.93,
+      "target1": 1425.89,
+      "sl": 1281.43,
       "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b91,311.02 with Accumulation structure.",
-      "change_pct": 4.95
+      "change_pct": 5.48
     },
     {
       "symbol": "BEL",
@@ -32,17 +32,17 @@
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 625.0,
+      "current_price": 625.7,
       "trigger": 626.25,
-      "target1": 701.76,
-      "sl": 569.73,
+      "target1": 702.87,
+      "sl": 570.14,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9626.25 with Accumulation structure.",
-      "change_pct": 1.63
+      "change_pct": 1.75
     }
   ],
   "risk_warning": "Defensive alert on Onmobile Global Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 10:01 AM",
+  "timestamp": "03 Dec 2026, 10:16 AM",
   "date_tag": "2026-12-03",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83355.09,
-      "change_pct": -0.33,
+      "price": 83367.37,
+      "change_pct": -0.31,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.12,
-      "change_pct": -1.0,
+      "price": 85.67,
+      "change_pct": -1.52,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 98,
-    "declines": 92,
+    "advances": 102,
+    "declines": 89,
     "total": 192
   }
 }
