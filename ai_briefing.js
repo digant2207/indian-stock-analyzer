@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25350,
+  "nifty_support": 25300,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed down 0.04% with Brent Crude hovering around $86.77.",
-    "Universe breadth shows 73 advancing vs 118 declining stocks across 192 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
+    "US Markets closed down 0.04% with Brent Crude hovering around $86.80.",
+    "Universe breadth shows 73 advancing vs 119 declining stocks across 192 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "DEEPAKNTR",
       "name": "Deepak Nitrite Ltd",
-      "current_price": 1600.0,
+      "current_price": 1594.8,
       "trigger": 1633.16,
-      "target1": 1718.74,
-      "sl": 1514.51,
+      "target1": 1711.53,
+      "sl": 1510.75,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,633.16 with Accumulation structure.",
-      "change_pct": 2.42
+      "change_pct": 2.09
     },
     {
       "symbol": "FORTIS",
       "name": "Fortis Healthcare Ltd",
-      "current_price": 846.6,
+      "current_price": 849.0,
       "trigger": 840.68,
-      "target1": 922.39,
-      "sl": 792.03,
+      "target1": 925.82,
+      "sl": 793.69,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9840.68 with Accumulation structure.",
-      "change_pct": 5.04
+      "change_pct": 5.33
     },
     {
-      "symbol": "HAPPSTMNDS",
-      "name": "Happiest Minds Technologies Ltd",
-      "current_price": 313.65,
-      "trigger": 321.34,
-      "target1": 355.11,
-      "sl": 283.8,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9321.34 with Accumulation structure.",
-      "change_pct": 11.8
+      "symbol": "CYIENT",
+      "name": "Cyient Ltd",
+      "current_price": 1325.7,
+      "trigger": 1257.41,
+      "target1": 1571.69,
+      "sl": 1148.59,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,257.41 with Accumulation structure.",
+      "change_pct": 8.15
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 06:31 AM",
+  "timestamp": "03 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-03",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25534.4,
-      "change_pct": -0.53,
+      "price": 25521.4,
+      "change_pct": -0.58,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83349.36,
-      "change_pct": -0.34,
+      "price": 83181.76,
+      "change_pct": -0.54,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.77,
-      "change_pct": -0.25,
+      "price": 86.8,
+      "change_pct": -0.22,
       "status": "down"
     },
     "USD/INR": {
@@ -84,7 +84,7 @@ window.AI_BRIEFING = {
   },
   "market_breadth": {
     "advances": 73,
-    "declines": 118,
+    "declines": 119,
     "total": 192
   }
 };
