@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25400,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed down 0.04% with Brent Crude hovering around $86.47.",
-    "Universe breadth shows 89 advancing vs 102 declining stocks across 192 scanned equities.",
+    "US Markets closed down 0.04% with Brent Crude hovering around $86.38.",
+    "Universe breadth shows 95 advancing vs 97 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
       "symbol": "DEEPAKNTR",
       "name": "Deepak Nitrite Ltd",
-      "current_price": 1598.2,
+      "current_price": 1599.0,
       "trigger": 1633.16,
-      "target1": 1716.23,
-      "sl": 1513.22,
+      "target1": 1717.34,
+      "sl": 1513.79,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,633.16 with Accumulation structure.",
-      "change_pct": 2.3
+      "change_pct": 2.36
     },
     {
       "symbol": "FORTIS",
       "name": "Fortis Healthcare Ltd",
-      "current_price": 857.05,
+      "current_price": 865.95,
       "trigger": 840.68,
-      "target1": 937.71,
-      "sl": 798.98,
+      "target1": 951.48,
+      "sl": 804.37,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9840.68 with Accumulation structure.",
-      "change_pct": 6.33
+      "change_pct": 7.44
     },
     {
       "symbol": "CYIENT",
       "name": "Cyient Ltd",
-      "current_price": 1318.9,
+      "current_price": 1330.0,
       "trigger": 1257.41,
-      "target1": 1560.39,
-      "sl": 1145.03,
+      "target1": 1578.89,
+      "sl": 1150.8,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,257.41 with Accumulation structure.",
-      "change_pct": 7.6
+      "change_pct": 8.5
     }
   ],
   "risk_warning": "Defensive alert on SBI Cards and Payment Services Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 08:46 AM",
+  "timestamp": "03 Dec 2026, 09:01 AM",
   "date_tag": "2026-12-03",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25607.45,
+      "price": 25609.4,
       "change_pct": -0.24,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83354.14,
-      "change_pct": -0.33,
+      "price": 83427.06,
+      "change_pct": -0.24,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.47,
-      "change_pct": -0.6,
+      "price": 86.38,
+      "change_pct": -0.7,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 89,
-    "declines": 102,
+    "advances": 95,
+    "declines": 97,
     "total": 192
   }
 };
