@@ -1,8 +1,8 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
-  "tested_symbols_count": 22,
-  "overall_win_rate": 25.1,
-  "overall_avg_return_per_trade": -2.59,
+  "tested_symbols_count": 25,
+  "overall_win_rate": 23.6,
+  "overall_avg_return_per_trade": -3.01,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -21,12 +21,36 @@
       "total_losses": 11
     },
     {
+      "symbol": "AMAL.NS",
+      "total_trades": 3,
+      "win_rate": 0.0,
+      "avg_return": -15.27,
+      "total_wins": 0,
+      "total_losses": 3
+    },
+    {
       "symbol": "ANANTRAJ.NS",
       "total_trades": 12,
       "win_rate": 41.7,
       "avg_return": -1.78,
       "total_wins": 5,
       "total_losses": 7
+    },
+    {
+      "symbol": "ANTHEM.NS",
+      "total_trades": 16,
+      "win_rate": 25.0,
+      "avg_return": -1.16,
+      "total_wins": 4,
+      "total_losses": 12
+    },
+    {
+      "symbol": "ARIHANTCAP.NS",
+      "total_trades": 15,
+      "win_rate": 26.7,
+      "avg_return": -0.15,
+      "total_wins": 4,
+      "total_losses": 11
     },
     {
       "symbol": "ASIANTILES.NS",
@@ -45,20 +69,20 @@
       "total_losses": 6
     },
     {
-      "symbol": "ATHERENERG.NS",
-      "total_trades": 20,
-      "win_rate": 55.0,
-      "avg_return": 7.38,
-      "total_wins": 11,
-      "total_losses": 9
-    },
-    {
       "symbol": "AWL.NS",
       "total_trades": 7,
       "win_rate": 14.3,
       "avg_return": -4.81,
       "total_wins": 1,
       "total_losses": 6
+    },
+    {
+      "symbol": "AZAD.NS",
+      "total_trades": 22,
+      "win_rate": 40.9,
+      "avg_return": 1.59,
+      "total_wins": 9,
+      "total_losses": 13
     },
     {
       "symbol": "BAJAJHFL.NS",
@@ -85,12 +109,20 @@
       "total_losses": 4
     },
     {
-      "symbol": "BANCOINDIA.NS",
-      "total_trades": 10,
-      "win_rate": 30.0,
-      "avg_return": -2.95,
-      "total_wins": 3,
-      "total_losses": 7
+      "symbol": "BALUFORGE.NS",
+      "total_trades": 12,
+      "win_rate": 16.7,
+      "avg_return": -5.35,
+      "total_wins": 2,
+      "total_losses": 10
+    },
+    {
+      "symbol": "BANDHANBNK.NS",
+      "total_trades": 17,
+      "win_rate": 29.4,
+      "avg_return": -1.31,
+      "total_wins": 5,
+      "total_losses": 12
     },
     {
       "symbol": "BBL.NS",
@@ -99,6 +131,14 @@
       "avg_return": -4.63,
       "total_wins": 2,
       "total_losses": 10
+    },
+    {
+      "symbol": "BEL.NS",
+      "total_trades": 5,
+      "win_rate": 0.0,
+      "avg_return": -5.71,
+      "total_wins": 0,
+      "total_losses": 5
     },
     {
       "symbol": "BHARATCOAL.NS",
@@ -163,22 +203,6 @@
       "avg_return": 2.56,
       "total_wins": 9,
       "total_losses": 9
-    },
-    {
-      "symbol": "COCHINSHIP.NS",
-      "total_trades": 9,
-      "win_rate": 0.0,
-      "avg_return": -8.1,
-      "total_wins": 0,
-      "total_losses": 9
-    },
-    {
-      "symbol": "DCAL.NS",
-      "total_trades": 7,
-      "win_rate": 14.3,
-      "avg_return": -5.22,
-      "total_wins": 1,
-      "total_losses": 6
     }
   ]
 }
