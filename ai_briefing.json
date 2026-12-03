@@ -1,60 +1,60 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "BULLISH BIAS",
+  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
   "nifty_support": 25400,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed down 0.04% with Brent Crude hovering around $86.54.",
-    "Universe breadth shows 77 advancing vs 114 declining stocks across 192 scanned equities.",
+    "US Markets closed down 0.04% with Brent Crude hovering around $86.47.",
+    "Universe breadth shows 89 advancing vs 102 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
       "symbol": "DEEPAKNTR",
       "name": "Deepak Nitrite Ltd",
-      "current_price": 1600.4,
+      "current_price": 1598.2,
       "trigger": 1633.16,
-      "target1": 1719.3,
-      "sl": 1514.79,
+      "target1": 1716.23,
+      "sl": 1513.22,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,633.16 with Accumulation structure.",
-      "change_pct": 2.45
+      "change_pct": 2.3
     },
     {
       "symbol": "FORTIS",
       "name": "Fortis Healthcare Ltd",
-      "current_price": 856.6,
+      "current_price": 857.05,
       "trigger": 840.68,
-      "target1": 937.03,
-      "sl": 798.69,
+      "target1": 937.71,
+      "sl": 798.98,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9840.68 with Accumulation structure.",
-      "change_pct": 6.28
+      "change_pct": 6.33
     },
     {
       "symbol": "CYIENT",
       "name": "Cyient Ltd",
-      "current_price": 1318.0,
+      "current_price": 1318.9,
       "trigger": 1257.41,
-      "target1": 1558.9,
-      "sl": 1144.55,
+      "target1": 1560.39,
+      "sl": 1145.03,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,257.41 with Accumulation structure.",
-      "change_pct": 7.52
+      "change_pct": 7.6
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on SBI Cards and Payment Services Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 08:31 AM",
+  "timestamp": "03 Dec 2026, 08:46 AM",
   "date_tag": "2026-12-03",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25594.2,
-      "change_pct": -0.3,
+      "price": 25607.45,
+      "change_pct": -0.24,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83391.43,
-      "change_pct": -0.29,
+      "price": 83354.14,
+      "change_pct": -0.33,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 86.54,
-      "change_pct": -0.52,
+      "price": 86.47,
+      "change_pct": -0.6,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 77,
-    "declines": 114,
+    "advances": 89,
+    "declines": 102,
     "total": 192
   }
 }
