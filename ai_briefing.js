@@ -1,11 +1,11 @@
 window.AI_BRIEFING = {
-  "stance": "DEFENSIVE CAUTION",
-  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $84.00.",
-    "Universe breadth shows 49 advancing vs 143 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.92.",
+    "Universe breadth shows 55 advancing vs 137 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
@@ -20,41 +20,41 @@ window.AI_BRIEFING = {
       "change_pct": 20.67
     },
     {
-      "symbol": "MCX",
-      "name": "Multi Commodity Exchange",
-      "current_price": 4060.7,
-      "trigger": 4108.9,
-      "target1": 4796.52,
-      "sl": 3530.91,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b94,108.90 with Accumulation structure.",
-      "change_pct": -0.23
-    },
-    {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 233.66,
+      "current_price": 234.82,
       "trigger": 233.87,
-      "target1": 250.22,
-      "sl": 221.74,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9233.87 with Accumulation structure.",
-      "change_pct": 1.78
+      "target1": 252.08,
+      "sl": 222.39,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9233.87 with Accumulation structure.",
+      "change_pct": 2.29
+    },
+    {
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Company Ltd",
+      "current_price": 1680.0,
+      "trigger": 1697.39,
+      "target1": 1875.6,
+      "sl": 1539.17,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b91,697.39 with Accumulation structure.",
+      "change_pct": 2.0
     }
   ],
-  "risk_warning": "Defensive alert on Bajaj Finance Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Vishal Mega Mart Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 06:31 AM",
+  "timestamp": "04 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25695.85,
-      "change_pct": 0.18,
+      "price": 25704.55,
+      "change_pct": 0.22,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83983.03,
-      "change_pct": 0.74,
+      "price": 83842.42,
+      "change_pct": 0.57,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.0,
-      "change_pct": -0.43,
+      "price": 83.92,
+      "change_pct": -0.52,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.05,
-      "change_pct": 0.07,
+      "price": 93.04,
+      "change_pct": 0.06,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 49,
-    "declines": 143,
+    "advances": 55,
+    "declines": 137,
     "total": 192
   }
 };
