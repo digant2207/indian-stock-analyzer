@@ -4,7 +4,7 @@
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $82.79.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $82.73.",
     "Universe breadth shows 61 advancing vs 131 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 10:16 AM",
+  "timestamp": "04 Dec 2026, 10:31 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.79,
-      "change_pct": -1.86,
+      "price": 82.73,
+      "change_pct": -1.93,
       "status": "down"
     },
     "USD/INR": {
