@@ -4,20 +4,30 @@
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $82.82.",
-    "Universe breadth shows 63 advancing vs 129 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $82.79.",
+    "Universe breadth shows 61 advancing vs 131 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
+      "symbol": "INOXINDIA",
+      "name": "INOX India Ltd",
+      "current_price": 2310.2,
+      "trigger": 2340.67,
+      "target1": 2716.62,
+      "sl": 2017.58,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
+      "change_pct": 3.11
+    },
+    {
       "symbol": "SIGMAADV",
       "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1060.85,
+      "current_price": 1058.55,
       "trigger": 1076.9,
-      "target1": 1267.78,
-      "sl": 911.86,
+      "target1": 1264.35,
+      "sl": 910.37,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,076.90 with Accumulation structure.",
-      "change_pct": 5.0
+      "change_pct": 4.77
     },
     {
       "symbol": "SAKSOFT",
@@ -28,21 +38,11 @@
       "sl": 123.02,
       "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9138.56 with Accumulation structure.",
       "change_pct": 19.99
-    },
-    {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 526.0,
-      "trigger": 518.58,
-      "target1": 629.83,
-      "sl": 451.24,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9518.58 with Accumulation structure.",
-      "change_pct": 1.94
     }
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 10:01 AM",
+  "timestamp": "04 Dec 2026, 10:16 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83885.32,
-      "change_pct": 0.62,
+      "price": 83796.94,
+      "change_pct": 0.52,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.82,
-      "change_pct": -1.83,
+      "price": 82.79,
+      "change_pct": -1.86,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.96,
+      "price": 92.97,
       "change_pct": -0.02,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 63,
-    "declines": 129,
+    "advances": 61,
+    "declines": 131,
     "total": 192
   }
 }
