@@ -4,8 +4,8 @@ window.AI_BRIEFING = {
   "nifty_support": 25550,
   "nifty_resistance": 26000,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.48.",
-    "Universe breadth shows 71 advancing vs 120 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.56.",
+    "Universe breadth shows 61 advancing vs 131 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 26,000."
   ],
   "top_setups": [
@@ -22,38 +22,38 @@ window.AI_BRIEFING = {
     {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Ltd",
-      "current_price": 2568.6,
+      "current_price": 2563.0,
       "trigger": 2605.1,
-      "target1": 2995.16,
-      "sl": 2261.48,
+      "target1": 2987.72,
+      "sl": 2257.2,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b92,605.10 with Accumulation structure.",
-      "change_pct": -0.11
+      "change_pct": -0.33
     },
     {
       "symbol": "BEL",
       "name": "Bharat Electronics Ltd",
-      "current_price": 420.65,
+      "current_price": 420.5,
       "trigger": 429.66,
-      "target1": 454.7,
-      "sl": 396.14,
+      "target1": 454.49,
+      "sl": 396.03,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9429.66 with Accumulation structure.",
-      "change_pct": -0.84
+      "change_pct": -0.87
     }
   ],
   "risk_warning": "Defensive alert on Bajaj Finance Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 05:31 AM",
+  "timestamp": "04 Dec 2026, 05:46 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25774.55,
-      "change_pct": 0.49,
+      "price": 25775.85,
+      "change_pct": 0.5,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84066.93,
+      "price": 84070.63,
       "change_pct": 0.84,
       "status": "up"
     },
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.48,
-      "change_pct": -1.04,
+      "price": 83.56,
+      "change_pct": -0.95,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.87,
-      "change_pct": -0.12,
+      "price": 92.93,
+      "change_pct": -0.05,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 71,
-    "declines": 120,
+    "advances": 61,
+    "declines": 131,
     "total": 192
   }
 };
