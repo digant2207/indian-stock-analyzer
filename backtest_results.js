@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 23.6,
-  "overall_avg_return_per_trade": -3.01,
+  "overall_win_rate": 22.5,
+  "overall_avg_return_per_trade": -3.23,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -189,20 +189,20 @@ window.backtestData = {
       "total_losses": 3
     },
     {
+      "symbol": "CDSL.NS",
+      "total_trades": 9,
+      "win_rate": 22.2,
+      "avg_return": -2.8,
+      "total_wins": 2,
+      "total_losses": 7
+    },
+    {
       "symbol": "CERA.NS",
       "total_trades": 7,
       "win_rate": 57.1,
       "avg_return": 1.38,
       "total_wins": 4,
       "total_losses": 3
-    },
-    {
-      "symbol": "CHEMCON.NS",
-      "total_trades": 18,
-      "win_rate": 50.0,
-      "avg_return": 2.56,
-      "total_wins": 9,
-      "total_losses": 9
     }
   ]
 };
