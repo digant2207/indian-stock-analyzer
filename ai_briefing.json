@@ -4,20 +4,20 @@
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.10.",
-    "Universe breadth shows 59 advancing vs 130 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $82.90.",
+    "Universe breadth shows 58 advancing vs 133 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2339.2,
+      "current_price": 2341.0,
       "trigger": 2340.67,
-      "target1": 2758.13,
-      "sl": 2037.57,
+      "target1": 2760.76,
+      "sl": 2038.77,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
-      "change_pct": 4.4
+      "change_pct": 4.48
     },
     {
       "symbol": "SAKSOFT",
@@ -42,19 +42,19 @@
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 09:16 AM",
+  "timestamp": "04 Dec 2026, 09:31 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25705.9,
-      "change_pct": 0.22,
+      "price": 25711.45,
+      "change_pct": 0.25,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83744.51,
-      "change_pct": 0.45,
+      "price": 83827.72,
+      "change_pct": 0.55,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.1,
-      "change_pct": -1.49,
+      "price": 82.9,
+      "change_pct": -1.73,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 59,
-    "declines": 130,
+    "advances": 58,
+    "declines": 133,
     "total": 192
   }
 }
