@@ -2,32 +2,32 @@
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25500,
-  "nifty_resistance": 25900,
+  "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.33.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.40.",
     "Universe breadth shows 57 advancing vs 135 declining stocks across 192 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
+    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2347.8,
+      "current_price": 2342.0,
       "trigger": 2340.67,
-      "target1": 2770.73,
-      "sl": 2043.29,
+      "target1": 2762.22,
+      "sl": 2039.44,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
-      "change_pct": 4.78
+      "change_pct": 4.53
     },
     {
       "symbol": "CYIENT",
       "name": "Cyient Ltd",
-      "current_price": 1310.4,
+      "current_price": 1310.0,
       "trigger": 1257.41,
-      "target1": 1546.39,
-      "sl": 1140.49,
+      "target1": 1545.74,
+      "sl": 1140.27,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b91,257.41 with Accumulation structure.",
-      "change_pct": 6.9
+      "change_pct": 6.87
     },
     {
       "symbol": "SAKSOFT",
@@ -42,19 +42,19 @@
   ],
   "risk_warning": "Defensive alert on Bajaj Finance Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 08:16 AM",
+  "timestamp": "04 Dec 2026, 08:31 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25715.8,
-      "change_pct": 0.26,
+      "price": 25721.65,
+      "change_pct": 0.29,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83861.88,
-      "change_pct": 0.59,
+      "price": 83883.73,
+      "change_pct": 0.62,
       "status": "up"
     },
     "S&P 500": {
@@ -71,15 +71,15 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.33,
-      "change_pct": -1.22,
+      "price": 83.4,
+      "change_pct": -1.14,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.98,
-      "change_pct": -0.01,
-      "status": "down"
+      "price": 92.99,
+      "change_pct": 0.0,
+      "status": "up"
     }
   },
   "market_breadth": {
