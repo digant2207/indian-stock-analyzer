@@ -1,14 +1,24 @@
 window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25550,
+  "nifty_support": 25600,
   "nifty_resistance": 26000,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.56.",
-    "Universe breadth shows 61 advancing vs 131 declining stocks across 192 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 26,000."
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.76.",
+    "Universe breadth shows 60 advancing vs 131 declining stocks across 192 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
   ],
   "top_setups": [
+    {
+      "symbol": "IDFCFIRSTB",
+      "name": "IDFC First Bank Ltd",
+      "current_price": 87.82,
+      "trigger": 89.17,
+      "target1": 95.86,
+      "sl": 82.03,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b989.17 with Accumulation structure.",
+      "change_pct": 2.8
+    },
     {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
@@ -20,41 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": 20.67
     },
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs Ltd",
-      "current_price": 2563.0,
-      "trigger": 2605.1,
-      "target1": 2987.72,
-      "sl": 2257.2,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b92,605.10 with Accumulation structure.",
-      "change_pct": -0.33
-    },
-    {
-      "symbol": "BEL",
-      "name": "Bharat Electronics Ltd",
-      "current_price": 420.5,
-      "trigger": 429.66,
-      "target1": 454.49,
-      "sl": 396.03,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9429.66 with Accumulation structure.",
-      "change_pct": -0.87
+      "symbol": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "current_price": 234.8,
+      "trigger": 233.87,
+      "target1": 252.05,
+      "sl": 222.38,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9233.87 with Accumulation structure.",
+      "change_pct": 2.28
     }
   ],
-  "risk_warning": "Defensive alert on Bajaj Finance Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Bajaj Finance Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 05:46 AM",
+  "timestamp": "04 Dec 2026, 06:01 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25775.85,
-      "change_pct": 0.5,
+      "price": 25795.95,
+      "change_pct": 0.57,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84070.63,
-      "change_pct": 0.84,
+      "price": 84106.2,
+      "change_pct": 0.89,
       "status": "up"
     },
     "S&P 500": {
@@ -71,19 +71,19 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.56,
-      "change_pct": -0.95,
+      "price": 83.76,
+      "change_pct": -0.71,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.93,
-      "change_pct": -0.05,
-      "status": "down"
+      "price": 92.99,
+      "change_pct": 0.0,
+      "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 61,
+    "advances": 60,
     "declines": 131,
     "total": 192
   }
