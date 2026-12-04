@@ -1,14 +1,24 @@
 window.AI_BRIEFING = {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.92.",
-    "Universe breadth shows 55 advancing vs 137 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.99.",
+    "Universe breadth shows 51 advancing vs 141 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
+    {
+      "symbol": "INOXINDIA",
+      "name": "INOX India Ltd",
+      "current_price": 2348.7,
+      "trigger": 2340.67,
+      "target1": 2772.06,
+      "sl": 2043.88,
+      "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
+      "change_pct": 4.82
+    },
     {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
@@ -22,39 +32,29 @@ window.AI_BRIEFING = {
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 234.82,
+      "current_price": 236.08,
       "trigger": 233.87,
-      "target1": 252.08,
-      "sl": 222.39,
+      "target1": 254.14,
+      "sl": 223.07,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9233.87 with Accumulation structure.",
-      "change_pct": 2.29
-    },
-    {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1680.0,
-      "trigger": 1697.39,
-      "target1": 1875.6,
-      "sl": 1539.17,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b91,697.39 with Accumulation structure.",
-      "change_pct": 2.0
+      "change_pct": 2.84
     }
   ],
-  "risk_warning": "Defensive alert on Vishal Mega Mart Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zenith Exports Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 06:46 AM",
+  "timestamp": "04 Dec 2026, 07:01 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25704.55,
-      "change_pct": 0.22,
+      "price": 25691.4,
+      "change_pct": 0.17,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83842.42,
-      "change_pct": 0.57,
+      "price": 83888.03,
+      "change_pct": 0.62,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.92,
-      "change_pct": -0.52,
+      "price": 83.99,
+      "change_pct": -0.44,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.04,
-      "change_pct": 0.06,
+      "price": 92.99,
+      "change_pct": 0.0,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 55,
-    "declines": 137,
+    "advances": 51,
+    "declines": 141,
     "total": 192
   }
 };
