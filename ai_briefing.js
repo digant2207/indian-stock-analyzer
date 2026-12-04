@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25450,
-  "nifty_resistance": 25850,
+  "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.59.",
-    "Universe breadth shows 61 advancing vs 129 declining stocks across 192 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.55.",
+    "Universe breadth shows 61 advancing vs 131 declining stocks across 192 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
-      "current_price": 135.56,
+      "current_price": 137.89,
       "trigger": 138.56,
-      "target1": 159.5,
-      "sl": 118.33,
+      "target1": 163.08,
+      "sl": 119.75,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9138.56 with Accumulation structure.",
-      "change_pct": 15.79
+      "change_pct": 17.78
     },
     {
-      "symbol": "BEL",
-      "name": "Bharat Electronics Ltd",
-      "current_price": 420.15,
-      "trigger": 429.66,
-      "target1": 454.01,
-      "sl": 395.77,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9429.66 with Accumulation structure.",
-      "change_pct": -0.95
+      "symbol": "LAURUSLABS",
+      "name": "Laurus Labs Ltd",
+      "current_price": 2570.5,
+      "trigger": 2605.1,
+      "target1": 2997.7,
+      "sl": 2262.92,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b92,605.10 with Accumulation structure.",
+      "change_pct": -0.04
     },
     {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 231.37,
-      "trigger": 233.87,
-      "target1": 246.71,
-      "sl": 220.33,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9233.87 with Accumulation structure.",
-      "change_pct": 0.78
+      "symbol": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "current_price": 3474.2,
+      "trigger": 3532.05,
+      "target1": 4153.75,
+      "sl": 2984.92,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b93,532.05 with Accumulation structure.",
+      "change_pct": 0.49
     }
   ],
-  "risk_warning": "Defensive alert on L&T Finance Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on L&T Finance Ltd, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 04:31 AM",
+  "timestamp": "04 Dec 2026, 04:44 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25634.3,
-      "change_pct": -0.06,
-      "status": "down"
+      "price": 25670.5,
+      "change_pct": 0.09,
+      "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83498.54,
-      "change_pct": 0.16,
+      "price": 83489.8,
+      "change_pct": 0.15,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.59,
-      "change_pct": -3.91,
+      "price": 83.55,
+      "change_pct": -3.95,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.99,
-      "change_pct": 0.0,
-      "status": "up"
+      "price": 92.89,
+      "change_pct": -0.11,
+      "status": "down"
     }
   },
   "market_breadth": {
     "advances": 61,
-    "declines": 129,
+    "declines": 131,
     "total": 192
   }
 };
