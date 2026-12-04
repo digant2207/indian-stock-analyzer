@@ -4,8 +4,8 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed down 0.04% with Brent Crude hovering around $85.65.",
-    "Universe breadth shows 102 advancing vs 89 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.81.",
+    "Universe breadth shows 95 advancing vs 96 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
@@ -30,20 +30,20 @@ window.AI_BRIEFING = {
       "change_pct": 1.6
     },
     {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare",
-      "current_price": 625.7,
-      "trigger": 626.25,
-      "target1": 702.87,
-      "sl": 570.14,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9626.25 with Accumulation structure.",
-      "change_pct": 1.75
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd",
+      "current_price": 1593.7,
+      "trigger": 1633.16,
+      "target1": 1710.03,
+      "sl": 1509.94,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,633.16 with Accumulation structure.",
+      "change_pct": 2.02
     }
   ],
-  "risk_warning": "Defensive alert on Onmobile Global Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on SBI Cards and Payment Services Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "03 Dec 2026, 11:16 AM",
-  "date_tag": "2026-12-03",
+  "timestamp": "04 Dec 2026, 03:25 AM",
+  "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -59,32 +59,32 @@ window.AI_BRIEFING = {
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7401.26,
-      "change_pct": -0.04,
-      "status": "down"
+      "price": 7405.98,
+      "change_pct": 0.06,
+      "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 24689.01,
-      "change_pct": -0.45,
-      "status": "down"
+      "price": 24773.02,
+      "change_pct": 0.34,
+      "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 85.65,
-      "change_pct": -1.54,
+      "price": 83.81,
+      "change_pct": -3.66,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.96,
-      "change_pct": 0.47,
-      "status": "up"
+      "price": 92.87,
+      "change_pct": -0.12,
+      "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 102,
-    "declines": 89,
+    "advances": 95,
+    "declines": 96,
     "total": 192
   }
 };
