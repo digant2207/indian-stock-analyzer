@@ -2,11 +2,11 @@ window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25550,
-  "nifty_resistance": 25950,
+  "nifty_resistance": 26000,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.54.",
-    "Universe breadth shows 76 advancing vs 116 declining stocks across 192 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.53.",
+    "Universe breadth shows 77 advancing vs 115 declining stocks across 192 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 26,000."
   ],
   "top_setups": [
     {
@@ -22,39 +22,39 @@ window.AI_BRIEFING = {
     {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Ltd",
-      "current_price": 2566.5,
+      "current_price": 2568.8,
       "trigger": 2605.1,
-      "target1": 2992.36,
-      "sl": 2259.88,
+      "target1": 2995.43,
+      "sl": 2261.63,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b92,605.10 with Accumulation structure.",
-      "change_pct": -0.19
+      "change_pct": -0.1
     },
     {
-      "symbol": "SHAILY",
-      "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3472.5,
-      "trigger": 3532.05,
-      "target1": 4151.47,
-      "sl": 2983.65,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b93,532.05 with Accumulation structure.",
-      "change_pct": 0.44
+      "symbol": "BEL",
+      "name": "Bharat Electronics Ltd",
+      "current_price": 422.05,
+      "trigger": 429.66,
+      "target1": 456.64,
+      "sl": 397.14,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9429.66 with Accumulation structure.",
+      "change_pct": -0.51
     }
   ],
-  "risk_warning": "Defensive alert on Bajaj Finance Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on SBI Cards and Payment Services Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 05:11 AM",
+  "timestamp": "04 Dec 2026, 05:16 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25761.75,
-      "change_pct": 0.44,
+      "price": 25776.35,
+      "change_pct": 0.5,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83665.79,
-      "change_pct": 0.36,
+      "price": 83693.7,
+      "change_pct": 0.39,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.54,
-      "change_pct": -0.97,
+      "price": 83.53,
+      "change_pct": -0.98,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.86,
-      "change_pct": -0.13,
+      "price": 92.79,
+      "change_pct": -0.21,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 76,
-    "declines": 116,
+    "advances": 77,
+    "declines": 115,
     "total": 192
   }
 };
