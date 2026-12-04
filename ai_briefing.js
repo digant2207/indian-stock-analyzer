@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $83.20.",
-    "Universe breadth shows 59 advancing vs 133 declining stocks across 192 scanned equities.",
+    "US Markets closed up 0.06% with Brent Crude hovering around $83.12.",
+    "Universe breadth shows 60 advancing vs 131 declining stocks across 192 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2327.6,
+      "current_price": 2343.8,
       "trigger": 2340.67,
-      "target1": 2741.35,
-      "sl": 2029.7,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
-      "change_pct": 3.88
-    },
-    {
-      "symbol": "CYIENT",
-      "name": "Cyient Ltd",
-      "current_price": 1330.5,
-      "trigger": 1257.41,
-      "target1": 1579.73,
-      "sl": 1151.06,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,257.41 with Accumulation structure.",
-      "change_pct": 8.54
+      "target1": 2764.86,
+      "sl": 2040.64,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
+      "change_pct": 4.61
     },
     {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
       "current_price": 141.27,
       "trigger": 138.56,
-      "target1": 168.51,
-      "sl": 121.66,
+      "target1": 166.62,
+      "sl": 123.02,
       "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9138.56 with Accumulation structure.",
-      "change_pct": 20.67
+      "change_pct": 19.99
+    },
+    {
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 516.0,
+      "trigger": 518.58,
+      "target1": 615.05,
+      "sl": 444.69,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b9518.58 with Accumulation structure.",
+      "change_pct": 0.0
     }
   ],
-  "risk_warning": "Defensive alert on Bajaj Finance Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 08:46 AM",
+  "timestamp": "04 Dec 2026, 09:01 AM",
   "date_tag": "2026-12-04",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25714.1,
-      "change_pct": 0.26,
+      "price": 25682.2,
+      "change_pct": 0.13,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83885.59,
-      "change_pct": 0.62,
+      "price": 83861.46,
+      "change_pct": 0.59,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.2,
-      "change_pct": -1.38,
+      "price": 83.12,
+      "change_pct": -1.47,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.99,
-      "change_pct": -0.0,
+      "price": 93.01,
+      "change_pct": 0.03,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 59,
-    "declines": 133,
+    "advances": 60,
+    "declines": 131,
     "total": 192
   }
 };
