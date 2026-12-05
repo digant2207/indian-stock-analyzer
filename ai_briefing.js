@@ -1,10 +1,10 @@
 window.AI_BRIEFING = {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed up 0.06% with Brent Crude hovering around $82.25.",
+    "US Markets closed down 1.47% with Brent Crude hovering around $83.15.",
     "Universe breadth shows 63 advancing vs 132 declining stocks across 195 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
@@ -42,8 +42,8 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "04 Dec 2026, 01:59 PM",
-  "date_tag": "2026-12-04",
+  "timestamp": "05 Dec 2026, 10:59 AM",
+  "date_tag": "2026-12-05",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -59,27 +59,27 @@ window.AI_BRIEFING = {
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7405.98,
-      "change_pct": 0.06,
-      "status": "up"
+      "price": 7297.07,
+      "change_pct": -1.47,
+      "status": "down"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 24773.02,
-      "change_pct": 0.34,
-      "status": "up"
+      "price": 24186.78,
+      "change_pct": -2.37,
+      "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.25,
-      "change_pct": -2.5,
+      "price": 83.15,
+      "change_pct": -1.43,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.97,
-      "change_pct": -0.02,
-      "status": "down"
+      "price": 92.98,
+      "change_pct": 0.79,
+      "status": "up"
     }
   },
   "market_breadth": {
