@@ -5,20 +5,10 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25900,
   "executive_bullets": [
     "US Markets closed down 1.47% with Brent Crude hovering around $83.15.",
-    "Universe breadth shows 63 advancing vs 132 declining stocks across 195 scanned equities.",
+    "Universe breadth shows 63 advancing vs 133 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
-    {
-      "symbol": "KRN",
-      "name": "KRN Heat Exchanger and Refrigeration Ltd",
-      "current_price": 1069.7,
-      "trigger": 1064.6,
-      "target1": 1204.81,
-      "sl": 972.42,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b91,064.60 with Accumulation structure.",
-      "change_pct": 0.98
-    },
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
@@ -38,12 +28,22 @@ window.AI_BRIEFING = {
       "sl": 910.37,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,076.90 with Accumulation structure.",
       "change_pct": 4.77
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Ltd",
+      "current_price": 141.27,
+      "trigger": 138.56,
+      "target1": 166.62,
+      "sl": 123.02,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9138.56 with Accumulation structure.",
+      "change_pct": 19.99
     }
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "05 Dec 2026, 10:59 AM",
-  "date_tag": "2026-12-05",
+  "timestamp": "06 Dec 2026, 10:40 AM",
+  "date_tag": "2026-12-06",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -84,7 +84,7 @@ window.AI_BRIEFING = {
   },
   "market_breadth": {
     "advances": 63,
-    "declines": 132,
-    "total": 195
+    "declines": 133,
+    "total": 196
   }
 };

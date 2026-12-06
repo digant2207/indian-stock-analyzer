@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 22.5,
-  "overall_avg_return_per_trade": -3.23,
+  "overall_win_rate": 22.1,
+  "overall_avg_return_per_trade": -2.8,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -19,6 +19,22 @@ window.backtestData = {
       "avg_return": 2.25,
       "total_wins": 8,
       "total_losses": 11
+    },
+    {
+      "symbol": "AEGISVOPAK.NS",
+      "total_trades": 15,
+      "win_rate": 33.3,
+      "avg_return": 3.65,
+      "total_wins": 5,
+      "total_losses": 10
+    },
+    {
+      "symbol": "AEROFLEX.NS",
+      "total_trades": 23,
+      "win_rate": 34.8,
+      "avg_return": 5.61,
+      "total_wins": 8,
+      "total_losses": 15
     },
     {
       "symbol": "AMAL.NS",
@@ -186,22 +202,6 @@ window.backtestData = {
       "win_rate": 0.0,
       "avg_return": -6.19,
       "total_wins": 0,
-      "total_losses": 3
-    },
-    {
-      "symbol": "CDSL.NS",
-      "total_trades": 9,
-      "win_rate": 22.2,
-      "avg_return": -2.8,
-      "total_wins": 2,
-      "total_losses": 7
-    },
-    {
-      "symbol": "CERA.NS",
-      "total_trades": 7,
-      "win_rate": 57.1,
-      "avg_return": 1.38,
-      "total_wins": 4,
       "total_losses": 3
     }
   ]

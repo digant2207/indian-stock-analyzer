@@ -1,6 +1,8 @@
 symbol,name,sector,cap_type,tracking_notes
 ACE.NS,Action Construction Equipment Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,016.97"
 ACMESOLAR.NS,Acme Solar Holdings Ltd,Spark Watchlist,Equity,Spark Sheet: ₹346.44
+AEGISVOPAK.NS,Aegis Vopak Terminals Ltd,Spark Watchlist,Equity,Spark Sheet: ₹243.35
+AEROFLEX.NS,Aeroflex Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹410.26
 AMAL.NS,Amal Ltd,Spark Watchlist,Equity,Spark Sheet: ₹690.55
 ANANTRAJ.NS,Anant Raj Ltd,Spark Watchlist,Equity,Spark Sheet: ₹533.71
 ANTHEM.NS,Anthem Biosciences Limited,Spark Watchlist,Equity,Spark Sheet: ₹803.56
@@ -34,13 +36,13 @@ DELTACORP.NS,Delta Corp Ltd,Spark Watchlist,Equity,Spark Sheet: ₹66.74
 DEN.NS,DEN Networks Ltd,Spark Watchlist,Equity,Spark Sheet: ₹27.16
 DHANBANK.NS,Dhanlaxmi Bank Ltd,Spark Watchlist,Equity,Spark Sheet: ₹31.01
 DLF.NS,DLF Ltd,Spark Watchlist,Equity,Spark Sheet: ₹640.66
+EBGNG.NS,GNG Electronics Ltd,Spark Watchlist,Equity,Spark Sheet: ₹519.70
 EDELWEISS.NS,Edelweiss Financial Services Ltd,Spark Watchlist,Equity,Spark Sheet: ₹120.99
 ELECON.NS,Elecon Engineering Company Ltd,Spark Watchlist,Equity,Spark Sheet: ₹455.24
 ELEVATE.NS,Elevate Campuses Ltd,Spark Watchlist,Equity,Spark Sheet: ₹309.04
 ENGINERSIN.NS,Engineers India Ltd,Spark Watchlist,Equity,Spark Sheet: ₹247.51
 EXIDEIND.NS,Exide Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹381.82
 FCL.NS,Fineotex Chemical Ltd,Spark Watchlist,Equity,Spark Sheet: ₹38.97
-FIEMIND.NS,Fiem Industries Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,136.82"
 GAEL.NS,Gujarat Ambuja Exports Ltd,Spark Watchlist,Equity,Spark Sheet: ₹154.63
 GENUSPOWER.NS,Genus Power Infrastructures Ltd,Spark Watchlist,Equity,Spark Sheet: ₹294.55
 GESHIP.NS,Great Eastern Shipping Company Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,446.13"
@@ -54,12 +56,12 @@ HAL.NS,Hindustan Aeronautics Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹4,519.4
 HAPPSTMNDS.NS,Happiest Minds Technologies Ltd,Spark Watchlist,Equity,Spark Sheet: ₹357.52
 HBLENGINE.NS,HBL Engineering Ltd,Spark Watchlist,Equity,Spark Sheet: ₹748.57
 HDFCBANK.NS,HDFC Bank Ltd,Spark Watchlist,Equity,Spark Sheet: ₹777.48
-HDIL.NS,Housing Development & Infrastructure,Spark Watchlist,Equity,Spark Sheet: ₹1.71
 HEROMOTOCO.NS,Hero Motocorp Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹5,258.45"
 HINDCOPPER.NS,Hindustan Copper Ltd,Spark Watchlist,Equity,Spark Sheet: ₹506.58
 HINDZINC.NS,Hindustan Zinc Ltd,Spark Watchlist,Equity,Spark Sheet: ₹568.77
 HMAAGRO.NS,HMA Agro Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹24.55
 HPL.NS,HPL Electric & Power Ltd,Spark Watchlist,Equity,Spark Sheet: ₹315.44
+HSCL.NS,Himadri Speciality Chemical Ltd,Spark Watchlist,Equity,Spark Sheet: ₹602.39
 IFCI.NS,IFCI Ltd,Spark Watchlist,Equity,Spark Sheet: ₹67.87
 IGARASHI.NS,Igarashi Motors India Ltd,Spark Watchlist,Equity,Spark Sheet: ₹392.45
 IKIO.NS,IKIO Technologies Ltd,Spark Watchlist,Equity,Spark Sheet: ₹172.88
@@ -82,7 +84,6 @@ KAUSHALYA.NS,Kaushalya Infrastructure Dev Corp Ltd,Spark Watchlist,Equity,Spark 
 KICL.NS,Kalyani Investment Company Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹4,934.42"
 KINGFA.NS,Kingfa Science and Technolgy (India) Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹5,374.15"
 KOKUYOCMLN.NS,Kokuyo Camlin Ltd,Spark Watchlist,Equity,Spark Sheet: ₹81.27
-KRN.NS,KRN Heat Exchanger and Refrigeration Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,170.69"
 KROSS.NS,Kross Ltd,Spark Watchlist,Equity,Spark Sheet: ₹216.03
 KUANTUM.NS,Kuantum Papers Ltd,Spark Watchlist,Equity,Spark Sheet: ₹76.82
 LAURUSLABS.NS,Laurus Labs Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,607.12"
@@ -92,8 +93,8 @@ LTF.NS,L&T Finance Ltd,Spark Watchlist,Equity,Spark Sheet: ₹286.23
 LUMAXIND.NS,Lumax Industries Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹5,496.67"
 MAZDOCK.NS,Mazagon Dock Shipbuilders Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,319.15"
 MGL.NS,Mahanagar Gas Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,092.27"
+MOTHERSON.NS,Samvardhana Motherson International Ltd,Spark Watchlist,Equity,Spark Sheet: ₹144.95
 MTNL.NS,Mahanagar Telephone Nigam Ltd,Spark Watchlist,Equity,Spark Sheet: ₹27.39
-MUTHOOTFIN.NS,Muthoot Finance Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹3,065.03"
 NATCOPHARM.NS,Natco Pharma Ltd,Spark Watchlist,Equity,Spark Sheet: ₹917.97
 NATIONALUM.NS,National Aluminium Co Ltd,Spark Watchlist,Equity,Spark Sheet: ₹366.26
 NCLIND.NS,Ncl Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹176.32
@@ -101,30 +102,30 @@ NDRAUTO.NS,NDR Auto Components Ltd,Spark Watchlist,Equity,Spark Sheet: ₹758.42
 NHPC.NS,NHPC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹77.00
 NMDC.NS,NMDC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹81.48
 NSLNISP.NS,NMDC Steel Ltd,Spark Watchlist,Equity,Spark Sheet: ₹41.79
-NTPC.NS,NTPC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹352.69
+NTPC.NS,NTPC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹352.82
 NYKAA.NS,Fsn E-Commerce Ventures Ltd,Spark Watchlist,Equity,Spark Sheet: ₹303.81
 OLECTRA.NS,Olectra Greentech Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,181.97"
-ONGC.NS,Oil and Natural Gas Corporation Ltd,Spark Watchlist,Equity,Spark Sheet: ₹252.49
+ONGC.NS,Oil and Natural Gas Corporation Ltd,Spark Watchlist,Equity,Spark Sheet: ₹252.63
 ONMOBILE.NS,Onmobile Global Ltd,Spark Watchlist,Equity,Spark Sheet: ₹54.01
 ORICONENT.NS,Oricon Enterprises Ltd,Spark Watchlist,Equity,Spark Sheet: ₹58.81
-PIIND.NS,PI Industries Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,595.70"
+PIIND.NS,PI Industries Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,600.43"
 PNB.NS,Punjab National Bank,Spark Watchlist,Equity,Spark Sheet: ₹116.21
 PNBGILTS.NS,PNB Gilts Ltd,Spark Watchlist,Equity,Spark Sheet: ₹78.48
 POLYCAB.NS,Polycab India Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹8,463.46"
-PREMEXPLN.NS,Premier Explosives Ltd,Spark Watchlist,Equity,Spark Sheet: ₹602.92
-RAINBOW.NS,Rainbow Children's Medicare Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,327.50"
+PREMEXPLN.NS,Premier Explosives Ltd,Spark Watchlist,Equity,Spark Sheet: ₹603.02
+RAINBOW.NS,Rainbow Children's Medicare Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,327.42"
 RAJOOENG.NS,Rajoo Engineers Ltd,Spark Watchlist,Equity,Spark Sheet: ₹56.05
-RCF.NS,Rashtriya Chemicals and Fertilizers Ltd,Spark Watchlist,Equity,Spark Sheet: ₹119.65
+RCF.NS,Rashtriya Chemicals and Fertilizers Ltd,Spark Watchlist,Equity,Spark Sheet: ₹119.74
 RCOM.NS,Reliance Communications Ltd,Spark Watchlist,Equity,Spark Sheet: ₹0.88
 REDINGTON.NS,Redington Ltd,Spark Watchlist,Equity,Spark Sheet: ₹293.65
 RELIANCE.NS,Reliance Industries Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,321.12"
 RIIL.NS,Reliance Industrial Infrastructure Ltd,Spark Watchlist,Equity,Spark Sheet: ₹737.26
-RML.NS,Rane (Madras) Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,044.06"
+RML.NS,Rane (Madras) Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,043.55"
 RPOWER.NS,Reliance Power Ltd,Spark Watchlist,Equity,Spark Sheet: ₹23.40
-RVNL.NS,Rail Vikas Nigam Ltd,Spark Watchlist,Equity,Spark Sheet: ₹240.17
+RVNL.NS,Rail Vikas Nigam Ltd,Spark Watchlist,Equity,Spark Sheet: ₹240.44
 SAKSOFT.NS,Saksoft Ltd,Spark Watchlist,Equity,Spark Sheet: ₹146.08
-SANSTAR.NS,Sanstar Ltd,Spark Watchlist,Equity,Spark Sheet: ₹101.02
-SARDAEN.NS,Sarda Energy & Minerals Ltd,Spark Watchlist,Equity,Spark Sheet: ₹512.78
+SANSTAR.NS,Sanstar Ltd,Spark Watchlist,Equity,Spark Sheet: ₹101.06
+SARDAEN.NS,Sarda Energy & Minerals Ltd,Spark Watchlist,Equity,Spark Sheet: ₹513.01
 SBICARD.NS,SBI Cards and Payment Services Ltd,Spark Watchlist,Equity,Spark Sheet: ₹636.52
 SHAILY.NS,Shaily Engineering Plastics Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,785.89"
 SHAKTIPUMP.NS,Shakti Pumps (India) Ltd,Spark Watchlist,Equity,Spark Sheet: ₹495.45
@@ -134,27 +135,26 @@ SHARDAMOTR.NS,Sharda Motor Industries Ltd,Spark Watchlist,Equity,Spark Sheet: �
 SHRENIK.NS,Shrenik Ltd,Spark Watchlist,Equity,Spark Sheet: ₹0.34
 SHYAMCENT.NS,Shyam Century Ferrous Ltd,Spark Watchlist,Equity,Spark Sheet: ₹5.05
 SIGACHI.NS,Sigachi Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹24.93
-SIGMAADV.NS,Sigma Advanced Systems Ltd,Spark Watchlist,Equity,Spark Sheet: ₹556.80
+SIGMAADV.NS,Sigma Advanced Systems Ltd,Spark Watchlist,Equity,Spark Sheet: ₹554.55
 SIMBHALS.NS,Simbhaoli Sugars Ltd,Spark Watchlist,Equity,Spark Sheet: ₹7.40
-SJVN.NS,SJVN Ltd,Spark Watchlist,Equity,Spark Sheet: ₹67.46
+SJVN.NS,SJVN Ltd,Spark Watchlist,Equity,Spark Sheet: ₹67.52
 SONACOMS.NS,Sona Blw Precision Forgings Ltd,Spark Watchlist,Equity,Spark Sheet: ₹690.83
 SOTL.NS,Savita Oil Technologies Ltd,Spark Watchlist,Equity,Spark Sheet: ₹546.54
 SPARC.NS,Sun Pharma Advanced Research Co Ltd,Spark Watchlist,Equity,Spark Sheet: ₹183.87
 SPIC.NS,Southern Petrochemical Industries CorpLd,Spark Watchlist,Equity,Spark Sheet: ₹65.95
 STAR.NS,Strides Pharma Science Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,031.09"
 SUMEETINDS.NS,Sumeet Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹19.93
-SUMMITSEC.NS,Summit Securities Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,496.16"
 SUZLON.NS,Suzlon Energy Ltd,Spark Watchlist,Equity,Spark Sheet: ₹46.55
-SYNGENE.NS,Syngene International Ltd,Spark Watchlist,Equity,Spark Sheet: ₹418.66
+SYNGENE.NS,Syngene International Ltd,Spark Watchlist,Equity,Spark Sheet: ₹418.50
 TARIL.NS,Transformers and Rectifiers (India) Ltd,Spark Watchlist,Equity,Spark Sheet: ₹304.42
 TATACONSUM.NS,Tata Consumer Products Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,089.14"
 TATAPOWER.NS,Tata Power Company Ltd,Spark Watchlist,Equity,Spark Sheet: ₹380.17
 UNIVPHOTO.NS,Universus Photo Imagings Ltd,Spark Watchlist,Equity,Spark Sheet: ₹438.66
 UTKARSHBNK.NS,Utkarsh Small Finance Bank Ltd,Spark Watchlist,Equity,Spark Sheet: ₹13.48
-VIJAYA.NS,Vijaya Diagnostic Centre Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,290.37"
-VMM.NS,Vishal Mega Mart Ltd,Spark Watchlist,Equity,Spark Sheet: ₹109.58
+VIJAYA.NS,Vijaya Diagnostic Centre Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,288.83"
+VMM.NS,Vishal Mega Mart Ltd,Spark Watchlist,Equity,Spark Sheet: ₹109.68
 WAAREEENER.NS,Waaree Energies Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,797.10"
-WIPRO.NS,Wipro Ltd,Spark Watchlist,Equity,Spark Sheet: ₹187.92
+WIPRO.NS,Wipro Ltd,Spark Watchlist,Equity,Spark Sheet: ₹187.90
 YESBANK.NS,Yes Bank Ltd,Spark Watchlist,Equity,Spark Sheet: ₹20.97
-ZENITHEXPO.NS,Zenith Exports Ltd,Spark Watchlist,Equity,Spark Sheet: ₹198.66
-ZFCVINDIA.NS,ZF Commercial Vehl Cntrl Sytm India Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,397.27"
+ZENITHEXPO.NS,Zenith Exports Ltd,Spark Watchlist,Equity,Spark Sheet: ₹198.83
+ZFCVINDIA.NS,ZF Commercial Vehl Cntrl Sytm India Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,398.69"
