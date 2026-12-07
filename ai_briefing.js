@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25550,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $84.26.",
-    "Universe breadth shows 89 advancing vs 107 declining stocks across 196 scanned equities.",
+    "US Markets closed down 1.47% with Brent Crude hovering around $84.33.",
+    "Universe breadth shows 92 advancing vs 102 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi Ltd",
-      "current_price": 4108.7,
+      "current_price": 4118.3,
       "trigger": 3975.84,
-      "target1": 4493.41,
-      "sl": 3831.71,
-      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
-      "change_pct": 7.84
+      "target1": 4510.07,
+      "sl": 3836.23,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
+      "change_pct": 8.09
     },
     {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Ltd",
-      "current_price": 155.21,
-      "trigger": 141.98,
-      "target1": 194.95,
-      "sl": 126.6,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9141.98 with Accumulation structure.",
-      "change_pct": 9.87
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare",
+      "current_price": 627.0,
+      "trigger": 632.36,
+      "target1": 719.88,
+      "sl": 560.13,
+      "rationale": "High Technical Score (34.0/100), 0.0% to Buy Trigger \u20b9632.36 with Accumulation structure.",
+      "change_pct": 1.08
     },
     {
-      "symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd",
-      "current_price": 307.7,
-      "trigger": 309.02,
-      "target1": 347.49,
-      "sl": 279.05,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b9309.02 with Accumulation structure.",
-      "change_pct": 2.06
+      "symbol": "KPITTECH",
+      "name": "KPIT Technologies",
+      "current_price": 548.75,
+      "trigger": 559.92,
+      "target1": 584.36,
+      "sl": 523.11,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b9559.92 with Accumulation structure.",
+      "change_pct": 7.3
     }
   ],
   "risk_warning": "Defensive alert on Blue Jet Healthcare Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 06:01 AM",
+  "timestamp": "07 Dec 2026, 06:16 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25752.1,
+      "price": 25752.2,
       "change_pct": 0.21,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84023.26,
-      "change_pct": 0.27,
+      "price": 83931.64,
+      "change_pct": 0.16,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.26,
-      "change_pct": 1.33,
+      "price": 84.33,
+      "change_pct": 1.42,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.72,
-      "change_pct": 0.51,
+      "price": 92.68,
+      "change_pct": 0.47,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 89,
-    "declines": 107,
+    "advances": 92,
+    "declines": 102,
     "total": 196
   }
 };
