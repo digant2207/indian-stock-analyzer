@@ -5,56 +5,56 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25950,
   "executive_bullets": [
     "US Markets closed down 1.47% with Brent Crude hovering around $84.47.",
-    "Universe breadth shows 93 advancing vs 102 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
+      "symbol": "ANTHEM",
+      "name": "Anthem Biosciences Limited",
+      "current_price": 1083.8,
+      "trigger": 1051.0,
+      "target1": 1264.29,
+      "sl": 953.85,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,051.00 with Accumulation structure.",
+      "change_pct": 3.97
+    },
+    {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi Ltd",
-      "current_price": 4123.0,
+      "current_price": 4121.0,
       "trigger": 3975.84,
-      "target1": 4518.25,
-      "sl": 3838.42,
+      "target1": 4514.77,
+      "sl": 3837.49,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
-      "change_pct": 8.22
+      "change_pct": 8.16
     },
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 627.15,
+      "current_price": 627.0,
       "trigger": 632.36,
-      "target1": 720.09,
-      "sl": 560.23,
+      "target1": 719.88,
+      "sl": 560.13,
       "rationale": "High Technical Score (34.0/100), 0.0% to Buy Trigger \u20b9632.36 with Accumulation structure.",
-      "change_pct": 1.1
-    },
-    {
-      "symbol": "ANTHEM",
-      "name": "Anthem Biosciences Limited",
-      "current_price": 1086.1,
-      "trigger": 1051.0,
-      "target1": 1267.83,
-      "sl": 955.26,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,051.00 with Accumulation structure.",
-      "change_pct": 4.19
+      "change_pct": 1.08
     }
   ],
-  "risk_warning": "Defensive alert on Blue Jet Healthcare Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Blue Jet Healthcare Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 07:16 AM",
+  "timestamp": "07 Dec 2026, 07:31 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25767.95,
-      "change_pct": 0.27,
+      "price": 25756.0,
+      "change_pct": 0.22,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83884.48,
-      "change_pct": 0.1,
+      "price": 83979.98,
+      "change_pct": 0.22,
       "status": "up"
     },
     "S&P 500": {
@@ -77,14 +77,14 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.83,
-      "change_pct": 0.63,
+      "price": 92.82,
+      "change_pct": 0.62,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 93,
-    "declines": 102,
+    "advances": 85,
+    "declines": 110,
     "total": 196
   }
 };
