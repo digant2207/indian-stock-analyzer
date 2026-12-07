@@ -4,57 +4,57 @@
   "nifty_support": 25550,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $84.65.",
-    "Universe breadth shows 87 advancing vs 109 declining stocks across 196 scanned equities.",
+    "US Markets closed down 1.47% with Brent Crude hovering around $84.71.",
+    "Universe breadth shows 89 advancing vs 106 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi Ltd",
-      "current_price": 4048.5,
+      "current_price": 4052.4,
       "trigger": 3975.84,
-      "target1": 4391.4,
-      "sl": 3801.61,
+      "target1": 4397.87,
+      "sl": 3803.66,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
-      "change_pct": 6.26
+      "change_pct": 6.36
+    },
+    {
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare",
+      "current_price": 629.8,
+      "trigger": 632.36,
+      "target1": 723.89,
+      "sl": 562.05,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9632.36 with Accumulation structure.",
+      "change_pct": 1.53
     },
     {
       "symbol": "ANTHEM",
       "name": "Anthem Biosciences Limited",
-      "current_price": 1091.5,
+      "current_price": 1092.7,
       "trigger": 1051.0,
-      "target1": 1276.2,
-      "sl": 958.52,
+      "target1": 1278.08,
+      "sl": 959.23,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,051.00 with Accumulation structure.",
-      "change_pct": 4.71
-    },
-    {
-      "symbol": "DIXON",
-      "name": "Dixon Technologies India",
-      "current_price": 13420.0,
-      "trigger": 13682.31,
-      "target1": 14280.25,
-      "sl": 12800.62,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b913,682.31 with Accumulation structure.",
-      "change_pct": 4.97
+      "change_pct": 4.83
     }
   ],
   "risk_warning": "Defensive alert on Blue Jet Healthcare Ltd, Shanthi Gears Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 08:46 AM",
+  "timestamp": "07 Dec 2026, 09:01 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25752.7,
-      "change_pct": 0.21,
+      "price": 25739.45,
+      "change_pct": 0.16,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83956.31,
-      "change_pct": 0.19,
+      "price": 83943.86,
+      "change_pct": 0.18,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.65,
-      "change_pct": 1.8,
+      "price": 84.71,
+      "change_pct": 1.88,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.82,
-      "change_pct": 0.62,
+      "price": 92.84,
+      "change_pct": 0.64,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 87,
-    "declines": 109,
+    "advances": 89,
+    "declines": 106,
     "total": 196
   }
 }
