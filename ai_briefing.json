@@ -1,23 +1,33 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25550,
-  "nifty_resistance": 25950,
+  "nifty_support": 25600,
+  "nifty_resistance": 26000,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $84.31.",
-    "Universe breadth shows 94 advancing vs 99 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
+    "US Markets closed down 1.47% with Brent Crude hovering around $84.35.",
+    "Universe breadth shows 102 advancing vs 91 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
   ],
   "top_setups": [
     {
+      "symbol": "TATAELXSI",
+      "name": "Tata Elxsi Ltd",
+      "current_price": 4036.8,
+      "trigger": 3975.84,
+      "target1": 4372.14,
+      "sl": 3795.36,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
+      "change_pct": 5.95
+    },
+    {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
-      "current_price": 146.66,
+      "current_price": 153.68,
       "trigger": 141.98,
-      "target1": 180.08,
-      "sl": 122.6,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9141.98 with Accumulation structure.",
-      "change_pct": 3.82
+      "target1": 192.23,
+      "sl": 125.92,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9141.98 with Accumulation structure.",
+      "change_pct": 8.78
     },
     {
       "symbol": "UNIVPHOTO",
@@ -28,33 +38,23 @@
       "sl": 451.24,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9518.58 with Accumulation structure.",
       "change_pct": 1.94
-    },
-    {
-      "symbol": "ACE",
-      "name": "Action Construction Equipment Ltd",
-      "current_price": 1357.8,
-      "trigger": 1370.74,
-      "target1": 1640.89,
-      "sl": 1153.98,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 2.81
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on L&T Finance Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 04:01 AM",
+  "timestamp": "07 Dec 2026, 04:16 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25742.4,
-      "change_pct": 0.17,
+      "price": 25782.7,
+      "change_pct": 0.33,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84036.24,
-      "change_pct": 0.29,
+      "price": 83897.58,
+      "change_pct": 0.12,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.31,
-      "change_pct": 1.4,
+      "price": 84.35,
+      "change_pct": 1.44,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.9,
-      "change_pct": 0.7,
+      "price": 92.82,
+      "change_pct": 0.61,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 94,
-    "declines": 99,
+    "advances": 102,
+    "declines": 91,
     "total": 196
   }
 }
