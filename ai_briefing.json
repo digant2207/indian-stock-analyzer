@@ -4,7 +4,7 @@
   "nifty_support": 25700,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $83.56.",
+    "US Markets closed down 1.47% with Brent Crude hovering around $83.74.",
     "Universe breadth shows 109 advancing vs 87 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Blue Jet Healthcare Ltd, Shanthi Gears Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 10:46 AM",
+  "timestamp": "07 Dec 2026, 11:01 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84478.13,
-      "change_pct": 0.81,
+      "price": 84199.85,
+      "change_pct": 0.48,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.56,
-      "change_pct": 0.49,
+      "price": 83.74,
+      "change_pct": 0.71,
       "status": "up"
     },
     "USD/INR": {
