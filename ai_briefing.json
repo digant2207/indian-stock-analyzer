@@ -1,60 +1,60 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25600,
-  "nifty_resistance": 26000,
+  "nifty_support": 25550,
+  "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $84.35.",
-    "Universe breadth shows 102 advancing vs 91 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
+    "US Markets closed down 1.47% with Brent Crude hovering around $84.39.",
+    "Universe breadth shows 83 advancing vs 113 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi Ltd",
-      "current_price": 4036.8,
+      "current_price": 4090.7,
       "trigger": 3975.84,
-      "target1": 4372.14,
-      "sl": 3795.36,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
-      "change_pct": 5.95
+      "target1": 4462.45,
+      "sl": 3823.04,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
+      "change_pct": 7.37
     },
     {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
-      "current_price": 153.68,
+      "current_price": 153.1,
       "trigger": 141.98,
-      "target1": 192.23,
-      "sl": 125.92,
+      "target1": 191.21,
+      "sl": 125.66,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9141.98 with Accumulation structure.",
-      "change_pct": 8.78
+      "change_pct": 8.37
     },
     {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 526.0,
-      "trigger": 518.58,
-      "target1": 629.83,
-      "sl": 451.24,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9518.58 with Accumulation structure.",
-      "change_pct": 1.94
+      "symbol": "DELTACORP",
+      "name": "Delta Corp Ltd",
+      "current_price": 88.77,
+      "trigger": 88.68,
+      "target1": 108.39,
+      "sl": 74.65,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b988.68 with Accumulation structure.",
+      "change_pct": 14.93
     }
   ],
   "risk_warning": "Defensive alert on L&T Finance Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 04:16 AM",
+  "timestamp": "07 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25782.7,
-      "change_pct": 0.33,
+      "price": 25744.05,
+      "change_pct": 0.18,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83897.58,
-      "change_pct": 0.12,
+      "price": 84063.08,
+      "change_pct": 0.32,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.35,
-      "change_pct": 1.44,
+      "price": 84.39,
+      "change_pct": 1.49,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.82,
-      "change_pct": 0.61,
+      "price": 92.84,
+      "change_pct": 0.64,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 102,
-    "declines": 91,
+    "advances": 83,
+    "declines": 113,
     "total": 196
   }
 }
