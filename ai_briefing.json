@@ -4,11 +4,21 @@
   "nifty_support": 25550,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $84.37.",
-    "Universe breadth shows 123 advancing vs 69 declining stocks across 196 scanned equities.",
+    "US Markets closed down 1.47% with Brent Crude hovering around $84.31.",
+    "Universe breadth shows 94 advancing vs 99 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Ltd",
+      "current_price": 146.66,
+      "trigger": 141.98,
+      "target1": 180.08,
+      "sl": 122.6,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9141.98 with Accumulation structure.",
+      "change_pct": 3.82
+    },
     {
       "symbol": "UNIVPHOTO",
       "name": "Universus Photo Imagings Ltd",
@@ -20,41 +30,31 @@
       "change_pct": 1.94
     },
     {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1679.0,
-      "trigger": 1697.39,
-      "target1": 1895.04,
-      "sl": 1523.45,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,697.39 with Accumulation structure.",
-      "change_pct": -0.28
-    },
-    {
-      "symbol": "COFORGE",
-      "name": "Coforge Ltd",
-      "current_price": 2163.0,
-      "trigger": 2189.97,
-      "target1": 2319.21,
-      "sl": 2050.53,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b92,189.97 with Accumulation structure.",
-      "change_pct": 1.93
+      "symbol": "ACE",
+      "name": "Action Construction Equipment Ltd",
+      "current_price": 1357.8,
+      "trigger": 1370.74,
+      "target1": 1640.89,
+      "sl": 1153.98,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
+      "change_pct": 2.81
     }
   ],
-  "risk_warning": "Defensive alert on Zenith Exports Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on PNB Gilts Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 03:46 AM",
+  "timestamp": "07 Dec 2026, 04:01 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25746.5,
-      "change_pct": 0.19,
+      "price": 25742.4,
+      "change_pct": 0.17,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83796.94,
-      "change_pct": 0.52,
+      "price": 84036.24,
+      "change_pct": 0.29,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.37,
-      "change_pct": 1.47,
+      "price": 84.31,
+      "change_pct": 1.4,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.86,
-      "change_pct": 0.67,
+      "price": 92.9,
+      "change_pct": 0.7,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 123,
-    "declines": 69,
+    "advances": 94,
+    "declines": 99,
     "total": 196
   }
 }
