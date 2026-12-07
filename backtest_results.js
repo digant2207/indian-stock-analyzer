@@ -198,11 +198,11 @@ window.backtestData = {
     },
     {
       "symbol": "CANBK.NS",
-      "total_trades": 3,
+      "total_trades": 2,
       "win_rate": 0.0,
-      "avg_return": -6.19,
+      "avg_return": -6.2,
       "total_wins": 0,
-      "total_losses": 3
+      "total_losses": 2
     }
   ]
 };

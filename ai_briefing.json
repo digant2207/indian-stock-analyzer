@@ -1,54 +1,54 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25500,
-  "nifty_resistance": 25900,
+  "nifty_support": 25550,
+  "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed down 1.47% with Brent Crude hovering around $84.23.",
-    "Universe breadth shows 63 advancing vs 133 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
+    "US Markets closed down 1.47% with Brent Crude hovering around $84.37.",
+    "Universe breadth shows 123 advancing vs 69 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
-      "symbol": "INOXINDIA",
-      "name": "INOX India Ltd",
-      "current_price": 2310.2,
-      "trigger": 2340.67,
-      "target1": 2716.62,
-      "sl": 2017.58,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,340.67 with Accumulation structure.",
-      "change_pct": 3.11
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 526.0,
+      "trigger": 518.58,
+      "target1": 629.83,
+      "sl": 451.24,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9518.58 with Accumulation structure.",
+      "change_pct": 1.94
     },
     {
-      "symbol": "SIGMAADV",
-      "name": "Sigma Advanced Systems Ltd",
-      "current_price": 1058.55,
-      "trigger": 1076.9,
-      "target1": 1264.35,
-      "sl": 910.37,
-      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,076.90 with Accumulation structure.",
-      "change_pct": 4.77
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Company Ltd",
+      "current_price": 1679.0,
+      "trigger": 1697.39,
+      "target1": 1895.04,
+      "sl": 1523.45,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,697.39 with Accumulation structure.",
+      "change_pct": -0.28
     },
     {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Ltd",
-      "current_price": 141.27,
-      "trigger": 138.56,
-      "target1": 166.62,
-      "sl": 123.02,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9138.56 with Accumulation structure.",
-      "change_pct": 19.99
+      "symbol": "COFORGE",
+      "name": "Coforge Ltd",
+      "current_price": 2163.0,
+      "trigger": 2189.97,
+      "target1": 2319.21,
+      "sl": 2050.53,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b92,189.97 with Accumulation structure.",
+      "change_pct": 1.93
     }
   ],
-  "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zenith Exports Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "07 Dec 2026, 03:31 AM",
+  "timestamp": "07 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-07",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25698.9,
-      "change_pct": 0.2,
+      "price": 25746.5,
+      "change_pct": 0.19,
       "status": "up"
     },
     "Sensex": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 84.23,
-      "change_pct": 1.3,
+      "price": 84.37,
+      "change_pct": 1.47,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.93,
-      "change_pct": 0.74,
+      "price": 92.86,
+      "change_pct": 0.67,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 63,
-    "declines": 133,
+    "advances": 123,
+    "declines": 69,
     "total": 196
   }
 }
