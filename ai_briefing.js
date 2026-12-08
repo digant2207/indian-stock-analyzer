@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25800,
-  "nifty_resistance": 26200,
+  "nifty_support": 25850,
+  "nifty_resistance": 26250,
   "executive_bullets": [
-    "US Markets closed down 1.02% with Brent Crude hovering around $81.19.",
-    "Universe breadth shows 118 advancing vs 76 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,800 | Resistance cap at 26,200."
+    "US Markets closed down 1.02% with Brent Crude hovering around $81.26.",
+    "Universe breadth shows 125 advancing vs 71 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,850 | Resistance cap at 26,250."
   ],
   "top_setups": [
     {
       "symbol": "FORTIS",
       "name": "Fortis Healthcare Ltd",
-      "current_price": 892.25,
+      "current_price": 889.25,
       "trigger": 884.32,
-      "target1": 992.91,
-      "sl": 819.77,
+      "target1": 988.08,
+      "sl": 818.09,
       "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b9884.32 with Accumulation structure.",
-      "change_pct": 3.69
+      "change_pct": 3.34
     },
     {
       "symbol": "SAKSOFT",
       "name": "Saksoft Ltd",
-      "current_price": 150.35,
+      "current_price": 150.0,
       "trigger": 141.98,
-      "target1": 186.4,
-      "sl": 124.4,
+      "target1": 185.79,
+      "sl": 124.23,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9141.98 with Accumulation structure.",
-      "change_pct": 6.43
+      "change_pct": 6.18
     },
     {
       "symbol": "BHARATFORG",
       "name": "Bharat Forge Ltd",
-      "current_price": 1975.9,
+      "current_price": 2009.8,
       "trigger": 1859.71,
-      "target1": 2237.59,
-      "sl": 1787.48,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b91,859.71 with Accumulation structure.",
-      "change_pct": 7.27
+      "target1": 2296.76,
+      "sl": 1803.19,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,859.71 with Accumulation structure.",
+      "change_pct": 9.11
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Chambal Fertilisers, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "08 Dec 2026, 04:31 AM",
+  "timestamp": "08 Dec 2026, 04:46 AM",
   "date_tag": "2026-12-08",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25986.8,
-      "change_pct": 0.25,
+      "price": 26048.5,
+      "change_pct": 0.49,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84669.9,
-      "change_pct": 0.23,
+      "price": 84701.65,
+      "change_pct": 0.26,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.19,
-      "change_pct": -2.36,
+      "price": 81.26,
+      "change_pct": -2.27,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.57,
-      "change_pct": -0.44,
+      "price": 92.48,
+      "change_pct": -0.53,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 118,
-    "declines": 76,
+    "advances": 125,
+    "declines": 71,
     "total": 196
   }
 };
