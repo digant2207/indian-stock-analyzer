@@ -1,55 +1,55 @@
 window.AI_BRIEFING = {
-  "stance": "DEFENSIVE CAUTION",
-  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "stance": "BULLISH BIAS",
+  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
   "nifty_support": 25700,
-  "nifty_resistance": 26150,
+  "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed down 1.02% with Brent Crude hovering around $81.20.",
-    "Universe breadth shows 87 advancing vs 109 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
+    "US Markets closed down 1.02% with Brent Crude hovering around $81.28.",
+    "Universe breadth shows 130 advancing vs 66 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare",
-      "current_price": 631.2,
-      "trigger": 632.36,
-      "target1": 725.92,
-      "sl": 563.0,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9632.36 with Accumulation structure.",
-      "change_pct": 1.76
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 526.0,
+      "trigger": 518.58,
+      "target1": 629.83,
+      "sl": 451.24,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9518.58 with Accumulation structure.",
+      "change_pct": 1.94
     },
     {
-      "symbol": "TATAELXSI",
-      "name": "Tata Elxsi Ltd",
-      "current_price": 4071.0,
-      "trigger": 3975.84,
-      "target1": 4429.0,
-      "sl": 3813.24,
-      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b93,975.84 with Accumulation structure.",
-      "change_pct": 6.85
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Company Ltd",
+      "current_price": 1731.5,
+      "trigger": 1731.31,
+      "target1": 2002.2,
+      "sl": 1536.6,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b91,731.31 with Accumulation structure.",
+      "change_pct": 0.51
     },
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs Ltd",
-      "current_price": 2752.0,
-      "trigger": 2605.1,
-      "target1": 3236.28,
-      "sl": 2403.32,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b92,605.10 with Accumulation structure.",
-      "change_pct": 6.17
+      "symbol": "VIJAYA",
+      "name": "Vijaya Diagnostic Centre Ltd",
+      "current_price": 1647.1,
+      "trigger": 1662.52,
+      "target1": 1822.1,
+      "sl": 1521.1,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,662.52 with Accumulation structure.",
+      "change_pct": 0.89
     }
   ],
-  "risk_warning": "Defensive alert on Blue Jet Healthcare Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zenith Exports Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "08 Dec 2026, 03:31 AM",
+  "timestamp": "08 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-08",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25921.2,
-      "change_pct": 0.87,
-      "status": "up"
+      "price": 25904.95,
+      "change_pct": -0.06,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.2,
-      "change_pct": -2.35,
+      "price": 81.28,
+      "change_pct": -2.25,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.55,
-      "change_pct": -0.46,
+      "price": 92.49,
+      "change_pct": -0.52,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 87,
-    "declines": 109,
+    "advances": 130,
+    "declines": 66,
     "total": 196
   }
 };
