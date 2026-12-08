@@ -4,7 +4,7 @@
   "nifty_support": 25750,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 1.02% with Brent Crude hovering around $82.04.",
+    "US Markets closed down 1.02% with Brent Crude hovering around $82.25.",
     "Universe breadth shows 101 advancing vs 92 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
   ],
@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Bajaj Housing Finance Ltd, International Conveyors Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "08 Dec 2026, 10:46 AM",
+  "timestamp": "08 Dec 2026, 11:01 AM",
   "date_tag": "2026-12-08",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.04,
-      "change_pct": 0.55,
+      "price": 82.25,
+      "change_pct": 0.81,
       "status": "up"
     },
     "USD/INR": {
