@@ -1,6 +1,6 @@
 window.nifty250Data = {
   "summary": {
-    "last_updated": "2026-12-08 04:46 PM IST",
+    "last_updated": "2026-12-08 07:01 PM IST",
     "total_stocks_scanned": 57,
     "strong_buys_count": 30,
     "swing_breakouts_count": 7,
@@ -28908,7 +28908,7 @@ window.nifty250Data = {
       "macd_signal": 23.43,
       "macd_hist": -3.75,
       "vol_surge_ratio": 0.8,
-      "pe_ratio": 258.17,
+      "pe_ratio": 262.01,
       "forward_pe": 176.48,
       "peg_ratio": 20.09,
       "pb_ratio": 8.44,
