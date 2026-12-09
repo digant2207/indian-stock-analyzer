@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25750,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed up 0.48% with Brent Crude hovering around $82.13.",
-    "Universe breadth shows 94 advancing vs 102 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.48% with Brent Crude hovering around $82.06.",
+    "Universe breadth shows 97 advancing vs 98 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
   ],
   "top_setups": [
     {
       "symbol": "GRSE",
       "name": "Garden Reach Shipbuilders & Enginers Ltd",
-      "current_price": 2269.0,
+      "current_price": 2261.9,
       "trigger": 2278.75,
-      "target1": 2570.53,
-      "sl": 2051.9,
+      "target1": 2560.75,
+      "sl": 2046.73,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b92,278.75 with Accumulation structure.",
-      "change_pct": 2.73
+      "change_pct": 2.41
     },
     {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi Ltd",
-      "current_price": 4077.4,
+      "current_price": 4090.0,
       "trigger": 4163.31,
-      "target1": 4445.62,
-      "sl": 3812.28,
+      "target1": 4465.44,
+      "sl": 3819.68,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b94,163.31 with Accumulation structure.",
-      "change_pct": 3.83
+      "change_pct": 4.15
     },
     {
       "symbol": "KPITTECH",
       "name": "KPIT Technologies",
-      "current_price": 569.5,
+      "current_price": 570.2,
       "trigger": 559.92,
-      "target1": 626.23,
-      "sl": 528.66,
+      "target1": 627.47,
+      "sl": 528.96,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9559.92 with Accumulation structure.",
-      "change_pct": 3.94
+      "change_pct": 4.07
     }
   ],
-  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "09 Dec 2026, 06:16 AM",
+  "timestamp": "09 Dec 2026, 06:31 AM",
   "date_tag": "2026-12-09",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25952.95,
-      "change_pct": 0.07,
+      "price": 25944.15,
+      "change_pct": 0.03,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84497.56,
-      "change_pct": 0.11,
+      "price": 84633.85,
+      "change_pct": 0.27,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.13,
-      "change_pct": -0.19,
+      "price": 82.06,
+      "change_pct": -0.28,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 94,
-    "declines": 102,
+    "advances": 97,
+    "declines": 98,
     "total": 196
   }
 };
