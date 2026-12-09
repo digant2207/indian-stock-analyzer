@@ -1,12 +1,12 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25800,
-  "nifty_resistance": 26200,
+  "nifty_support": 25850,
+  "nifty_resistance": 26250,
   "executive_bullets": [
-    "US Markets closed up 0.48% with Brent Crude hovering around $82.41.",
-    "Universe breadth shows 121 advancing vs 73 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,800 | Resistance cap at 26,200."
+    "US Markets closed up 0.48% with Brent Crude hovering around $82.40.",
+    "Universe breadth shows 115 advancing vs 80 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,850 | Resistance cap at 26,250."
   ],
   "top_setups": [
     {
@@ -20,41 +20,41 @@ window.AI_BRIEFING = {
       "change_pct": -0.2
     },
     {
-      "symbol": "ACE",
-      "name": "Action Construction Equipment Ltd",
-      "current_price": 1354.4,
-      "trigger": 1370.74,
-      "target1": 1613.81,
-      "sl": 1167.63,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 1.66
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd",
+      "current_price": 1624.6,
+      "trigger": 1633.16,
+      "target1": 1763.52,
+      "sl": 1524.57,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,633.16 with Accumulation structure.",
+      "change_pct": 0.68
     },
     {
-      "symbol": "MCX",
-      "name": "Multi Commodity Exchange",
-      "current_price": 4113.9,
-      "trigger": 4145.98,
-      "target1": 4928.88,
-      "sl": 3527.11,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b94,145.98 with Accumulation structure.",
-      "change_pct": -0.05
+      "symbol": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "current_price": 240.91,
+      "trigger": 243.37,
+      "target1": 271.01,
+      "sl": 219.24,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9243.37 with Accumulation structure.",
+      "change_pct": 1.78
     }
   ],
-  "risk_warning": "Defensive alert on Poonawalla Fincorp, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zenith Exports Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "09 Dec 2026, 04:01 AM",
+  "timestamp": "09 Dec 2026, 04:16 AM",
   "date_tag": "2026-12-09",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25986.5,
-      "change_pct": 0.2,
+      "price": 26034.2,
+      "change_pct": 0.38,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84767.01,
-      "change_pct": 0.43,
+      "price": 84718.13,
+      "change_pct": 0.37,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.41,
-      "change_pct": 1.01,
+      "price": 82.4,
+      "change_pct": 0.99,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.55,
-      "change_pct": -0.19,
+      "price": 92.6,
+      "change_pct": -0.14,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 121,
-    "declines": 73,
+    "advances": 115,
+    "declines": 80,
     "total": 196
   }
 };
