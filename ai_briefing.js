@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25750,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 0.21% with Brent Crude hovering around $82.41.",
+    "US Markets closed down 0.26% with Brent Crude hovering around $82.06.",
     "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Oricon Enterprises Ltd, Kross Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "09 Dec 2026, 05:34 PM",
+  "timestamp": "09 Dec 2026, 05:54 PM",
   "date_tag": "2026-12-09",
   "global_cues": {
     "Nifty 50": {
@@ -59,21 +59,21 @@ window.AI_BRIEFING = {
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7242.11,
-      "change_pct": -0.21,
+      "price": 7237.93,
+      "change_pct": -0.26,
       "status": "down"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23980.77,
-      "change_pct": -0.19,
+      "price": 23976.3,
+      "change_pct": -0.21,
       "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.41,
-      "change_pct": 0.15,
-      "status": "up"
+      "price": 82.06,
+      "change_pct": -0.28,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
