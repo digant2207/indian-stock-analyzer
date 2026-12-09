@@ -1,17 +1,17 @@
 window.nifty250Data = {
   "summary": {
-    "last_updated": "2026-12-09 01:46 PM IST",
+    "last_updated": "2026-12-09 02:01 PM IST",
     "total_stocks_scanned": 57,
-    "strong_buys_count": 28,
+    "strong_buys_count": 27,
     "swing_breakouts_count": 3,
     "intraday_setups_count": 2,
     "high_debt_warnings": 8,
-    "breakouts_done_today": 8,
+    "breakouts_done_today": 7,
     "wyckoff_accumulation_count": 13,
     "wyckoff_markup_count": 0,
     "wyckoff_phase_c_springs": 0,
     "wyckoff_phase_d_breakouts": 13,
-    "wyckoff_distribution_count": 16
+    "wyckoff_distribution_count": 15
   },
   "top_15_stocks": [
     {
@@ -495,33 +495,33 @@ window.nifty250Data = {
           "open": 2458.6,
           "high": 2531.6,
           "low": 2444.8,
-          "close": 2525.3,
-          "volume": 625661
+          "close": 2523.5,
+          "volume": 642723
         }
       ],
       "name": "Mphasis Ltd",
       "sector": "IT Services",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 US Banking Tech",
-      "current_price": 2525.3,
+      "current_price": 2523.5,
       "prev_close": 2458.6,
-      "day_change_pct": 2.71,
+      "day_change_pct": 2.64,
       "52w_high": 2897.32,
       "52w_low": 1960.44,
-      "pct_from_52w_high": -12.84,
-      "pct_from_52w_low": 28.81,
-      "sma_20": 2440.35,
-      "sma_50": 2429.62,
-      "sma_200": 2306.77,
-      "rsi_14": 56.5,
-      "macd_val": 3.56,
-      "macd_signal": -0.33,
-      "macd_hist": 3.89,
-      "vol_surge_ratio": 0.97,
-      "pe_ratio": 24.31,
-      "forward_pe": 19.6,
+      "pct_from_52w_high": -12.9,
+      "pct_from_52w_low": 28.72,
+      "sma_20": 2440.26,
+      "sma_50": 2429.59,
+      "sma_200": 2306.76,
+      "rsi_14": 56.4,
+      "macd_val": 3.42,
+      "macd_signal": -0.36,
+      "macd_hist": 3.78,
+      "vol_surge_ratio": 0.99,
+      "pe_ratio": 24.3,
+      "forward_pe": 19.59,
       "peg_ratio": 2.8,
-      "pb_ratio": 4.47,
+      "pb_ratio": 4.46,
       "roe": 19.6,
       "profit_margins": 11.6,
       "operating_margins": 15.0,
@@ -533,7 +533,7 @@ window.nifty250Data = {
       "q_pat_growth": 19.6,
       "free_cash_flow": -5613890048.0,
       "target_mean_price": 2791.67,
-      "analyst_upside_pct": 10.5,
+      "analyst_upside_pct": 10.6,
       "recommendation_key": "Buy",
       "dividend_yield": 250.0,
       "promoter_holding": 31.1,
@@ -565,9 +565,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2381.23,
-      "swing_target_1": 2725.4,
-      "swing_target_2": 2861.47,
+      "swing_stoploss": 2379.92,
+      "swing_target_1": 2722.91,
+      "swing_target_2": 2858.51,
       "rationale": [
         "YoY Revenue up 17.4%",
         "YoY Profit up 19.6%",
@@ -583,9 +583,9 @@ window.nifty250Data = {
       "wyckoff_creek": 2580.05,
       "wyckoff_ice": 2301.99,
       "wyckoff_breakout": 2580.05,
-      "wyckoff_dist_to_breakout_pct": 2.17,
+      "wyckoff_dist_to_breakout_pct": 2.24,
       "wyckoff_stoploss": 2255.95,
-      "wyckoff_stoploss_pct": 10.67,
+      "wyckoff_stoploss_pct": 10.6,
       "wyckoff_target_1": 2858.11,
       "wyckoff_target_2": 3136.17,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -593,587 +593,6 @@ window.nifty250Data = {
         "Phase B Cause Building inside Trading Range: \u20b92301.99 (Ice) to \u20b92580.05 (Creek).",
         "Consolidation inside 278.06 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "TATAELXSI.NS",
-      "clean_symbol": "TATAELXSI",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 3384.0,
-          "high": 3456.9,
-          "low": 3370.0,
-          "close": 3409.0,
-          "volume": 208936
-        },
-        {
-          "time": "2026-09-11",
-          "open": 3400.2,
-          "high": 3411.0,
-          "low": 3373.7,
-          "close": 3383.0,
-          "volume": 112924
-        },
-        {
-          "time": "2026-09-15",
-          "open": 3450.0,
-          "high": 3532.1,
-          "low": 3418.1,
-          "close": 3440.0,
-          "volume": 424602
-        },
-        {
-          "time": "2026-09-16",
-          "open": 3434.0,
-          "high": 3441.9,
-          "low": 3355.1,
-          "close": 3373.0,
-          "volume": 185990
-        },
-        {
-          "time": "2026-09-17",
-          "open": 3373.0,
-          "high": 3405.0,
-          "low": 3343.5,
-          "close": 3381.8,
-          "volume": 123676
-        },
-        {
-          "time": "2026-09-18",
-          "open": 3399.0,
-          "high": 3399.0,
-          "low": 3266.7,
-          "close": 3266.7,
-          "volume": 297430
-        },
-        {
-          "time": "2026-09-21",
-          "open": 3306.9,
-          "high": 3318.0,
-          "low": 3266.7,
-          "close": 3287.0,
-          "volume": 336930
-        },
-        {
-          "time": "2026-09-22",
-          "open": 3295.0,
-          "high": 3295.0,
-          "low": 3200.0,
-          "close": 3220.0,
-          "volume": 523177
-        },
-        {
-          "time": "2026-09-23",
-          "open": 3220.0,
-          "high": 3253.0,
-          "low": 3210.0,
-          "close": 3212.0,
-          "volume": 159930
-        },
-        {
-          "time": "2026-09-24",
-          "open": 3212.0,
-          "high": 3235.0,
-          "low": 3169.0,
-          "close": 3183.8,
-          "volume": 220867
-        },
-        {
-          "time": "2026-09-25",
-          "open": 3190.0,
-          "high": 3201.0,
-          "low": 3144.0,
-          "close": 3186.9,
-          "volume": 177199
-        },
-        {
-          "time": "2026-09-28",
-          "open": 3190.0,
-          "high": 3212.6,
-          "low": 3161.7,
-          "close": 3191.0,
-          "volume": 162425
-        },
-        {
-          "time": "2026-09-29",
-          "open": 3190.0,
-          "high": 3211.7,
-          "low": 3106.1,
-          "close": 3211.7,
-          "volume": 522063
-        },
-        {
-          "time": "2026-09-30",
-          "open": 3150.0,
-          "high": 3203.0,
-          "low": 3085.0,
-          "close": 3088.9,
-          "volume": 356864
-        },
-        {
-          "time": "2026-10-01",
-          "open": 3099.9,
-          "high": 3164.4,
-          "low": 3046.2,
-          "close": 3092.8,
-          "volume": 333513
-        },
-        {
-          "time": "2026-10-05",
-          "open": 3130.5,
-          "high": 3148.4,
-          "low": 3070.1,
-          "close": 3105.0,
-          "volume": 237392
-        },
-        {
-          "time": "2026-10-06",
-          "open": 3110.1,
-          "high": 3119.9,
-          "low": 3078.1,
-          "close": 3093.0,
-          "volume": 196732
-        },
-        {
-          "time": "2026-10-07",
-          "open": 3100.0,
-          "high": 3134.0,
-          "low": 3077.3,
-          "close": 3082.5,
-          "volume": 178378
-        },
-        {
-          "time": "2026-10-08",
-          "open": 3090.0,
-          "high": 3141.4,
-          "low": 2996.0,
-          "close": 2996.0,
-          "volume": 244061
-        },
-        {
-          "time": "2026-10-09",
-          "open": 3014.9,
-          "high": 3165.0,
-          "low": 3010.6,
-          "close": 3130.0,
-          "volume": 627867
-        },
-        {
-          "time": "2026-10-12",
-          "open": 3139.8,
-          "high": 3290.0,
-          "low": 3139.8,
-          "close": 3257.0,
-          "volume": 794936
-        },
-        {
-          "time": "2026-10-13",
-          "open": 3256.0,
-          "high": 3429.0,
-          "low": 3245.1,
-          "close": 3426.7,
-          "volume": 1037830
-        },
-        {
-          "time": "2026-10-14",
-          "open": 3467.1,
-          "high": 3710.0,
-          "low": 3467.1,
-          "close": 3623.1,
-          "volume": 3980591
-        },
-        {
-          "time": "2026-10-15",
-          "open": 3649.0,
-          "high": 3717.0,
-          "low": 3633.9,
-          "close": 3700.0,
-          "volume": 1114438
-        },
-        {
-          "time": "2026-10-16",
-          "open": 3690.0,
-          "high": 3854.8,
-          "low": 3682.1,
-          "close": 3850.1,
-          "volume": 1323988
-        },
-        {
-          "time": "2026-10-19",
-          "open": 3858.0,
-          "high": 3867.2,
-          "low": 3765.3,
-          "close": 3790.0,
-          "volume": 477758
-        },
-        {
-          "time": "2026-10-21",
-          "open": 3808.0,
-          "high": 3873.0,
-          "low": 3794.6,
-          "close": 3848.6,
-          "volume": 386322
-        },
-        {
-          "time": "2026-10-22",
-          "open": 3845.7,
-          "high": 3899.0,
-          "low": 3813.8,
-          "close": 3846.8,
-          "volume": 501611
-        },
-        {
-          "time": "2026-10-23",
-          "open": 3880.2,
-          "high": 3915.0,
-          "low": 3692.8,
-          "close": 3700.0,
-          "volume": 368842
-        },
-        {
-          "time": "2026-10-26",
-          "open": 3649.4,
-          "high": 3740.0,
-          "low": 3646.4,
-          "close": 3724.0,
-          "volume": 226493
-        },
-        {
-          "time": "2026-10-27",
-          "open": 3724.0,
-          "high": 3769.7,
-          "low": 3671.0,
-          "close": 3723.4,
-          "volume": 285740
-        },
-        {
-          "time": "2026-10-28",
-          "open": 3679.9,
-          "high": 3774.0,
-          "low": 3642.9,
-          "close": 3755.0,
-          "volume": 249486
-        },
-        {
-          "time": "2026-10-29",
-          "open": 3755.0,
-          "high": 3838.1,
-          "low": 3747.7,
-          "close": 3804.0,
-          "volume": 161196
-        },
-        {
-          "time": "2026-10-30",
-          "open": 3809.0,
-          "high": 3848.4,
-          "low": 3777.2,
-          "close": 3790.0,
-          "volume": 203914
-        },
-        {
-          "time": "2026-11-02",
-          "open": 3801.3,
-          "high": 3835.1,
-          "low": 3757.0,
-          "close": 3783.8,
-          "volume": 132993
-        },
-        {
-          "time": "2026-11-03",
-          "open": 3800.0,
-          "high": 3835.8,
-          "low": 3708.0,
-          "close": 3716.8,
-          "volume": 172133
-        },
-        {
-          "time": "2026-11-04",
-          "open": 3736.5,
-          "high": 3785.8,
-          "low": 3701.0,
-          "close": 3755.0,
-          "volume": 218257
-        },
-        {
-          "time": "2026-11-05",
-          "open": 3803.4,
-          "high": 3953.0,
-          "low": 3795.0,
-          "close": 3920.0,
-          "volume": 447280
-        },
-        {
-          "time": "2026-11-06",
-          "open": 3942.2,
-          "high": 3967.9,
-          "low": 3838.1,
-          "close": 3855.0,
-          "volume": 339824
-        },
-        {
-          "time": "2026-11-09",
-          "open": 3870.0,
-          "high": 3906.9,
-          "low": 3794.0,
-          "close": 3889.9,
-          "volume": 194163
-        },
-        {
-          "time": "2026-11-11",
-          "open": 3910.0,
-          "high": 3958.0,
-          "low": 3854.3,
-          "close": 3865.0,
-          "volume": 165829
-        },
-        {
-          "time": "2026-11-12",
-          "open": 3865.0,
-          "high": 3901.1,
-          "low": 3823.3,
-          "close": 3862.0,
-          "volume": 137078
-        },
-        {
-          "time": "2026-11-13",
-          "open": 3863.0,
-          "high": 3895.0,
-          "low": 3819.3,
-          "close": 3835.0,
-          "volume": 135388
-        },
-        {
-          "time": "2026-11-16",
-          "open": 3836.9,
-          "high": 3872.1,
-          "low": 3717.1,
-          "close": 3750.0,
-          "volume": 161302
-        },
-        {
-          "time": "2026-11-17",
-          "open": 3758.0,
-          "high": 3770.0,
-          "low": 3695.1,
-          "close": 3710.7,
-          "volume": 109382
-        },
-        {
-          "time": "2026-11-18",
-          "open": 3714.0,
-          "high": 3722.3,
-          "low": 3656.0,
-          "close": 3670.0,
-          "volume": 103994
-        },
-        {
-          "time": "2026-11-19",
-          "open": 3680.0,
-          "high": 3727.9,
-          "low": 3638.7,
-          "close": 3725.0,
-          "volume": 156144
-        },
-        {
-          "time": "2026-11-20",
-          "open": 3700.0,
-          "high": 3939.0,
-          "low": 3680.1,
-          "close": 3850.0,
-          "volume": 843476
-        },
-        {
-          "time": "2026-11-23",
-          "open": 3859.8,
-          "high": 3912.1,
-          "low": 3822.4,
-          "close": 3822.4,
-          "volume": 243795
-        },
-        {
-          "time": "2026-11-25",
-          "open": 3876.4,
-          "high": 3917.8,
-          "low": 3811.0,
-          "close": 3819.4,
-          "volume": 136218
-        },
-        {
-          "time": "2026-11-26",
-          "open": 3850.1,
-          "high": 3898.3,
-          "low": 3809.8,
-          "close": 3860.7,
-          "volume": 187767
-        },
-        {
-          "time": "2026-11-27",
-          "open": 3860.7,
-          "high": 3947.0,
-          "low": 3812.1,
-          "close": 3877.3,
-          "volume": 310920
-        },
-        {
-          "time": "2026-11-30",
-          "open": 3859.5,
-          "high": 3948.8,
-          "low": 3810.1,
-          "close": 3905.2,
-          "volume": 284336
-        },
-        {
-          "time": "2026-12-01",
-          "open": 3940.1,
-          "high": 3942.9,
-          "low": 3842.6,
-          "close": 3870.0,
-          "volume": 225159
-        },
-        {
-          "time": "2026-12-02",
-          "open": 3870.0,
-          "high": 3907.5,
-          "low": 3828.9,
-          "close": 3835.0,
-          "volume": 149706
-        },
-        {
-          "time": "2026-12-03",
-          "open": 3877.0,
-          "high": 3892.4,
-          "low": 3740.0,
-          "close": 3744.0,
-          "volume": 158754
-        },
-        {
-          "time": "2026-12-04",
-          "open": 3775.5,
-          "high": 3898.1,
-          "low": 3760.1,
-          "close": 3810.0,
-          "volume": 467175
-        },
-        {
-          "time": "2026-12-07",
-          "open": 3812.0,
-          "high": 4155.0,
-          "low": 3812.0,
-          "close": 4071.0,
-          "volume": 3382710
-        },
-        {
-          "time": "2026-12-08",
-          "open": 4070.0,
-          "high": 4070.0,
-          "low": 3888.0,
-          "close": 3927.0,
-          "volume": 1149444
-        },
-        {
-          "time": "2026-12-09",
-          "open": 3945.0,
-          "high": 4179.9,
-          "low": 3936.0,
-          "close": 4164.0,
-          "volume": 1588164
-        }
-      ],
-      "name": "Tata Elxsi Ltd",
-      "sector": "Design & Tech",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Automotive ER&D",
-      "current_price": 4164.0,
-      "prev_close": 3927.0,
-      "day_change_pct": 6.04,
-      "52w_high": 5845.18,
-      "52w_low": 2996.0,
-      "pct_from_52w_high": -28.76,
-      "pct_from_52w_low": 38.99,
-      "sma_20": 3848.68,
-      "sma_50": 3658.21,
-      "sma_200": 3888.38,
-      "rsi_14": 65.6,
-      "macd_val": 79.29,
-      "macd_signal": 61.94,
-      "macd_hist": 17.35,
-      "vol_surge_ratio": 3.15,
-      "pe_ratio": 40.13,
-      "forward_pe": 29.38,
-      "peg_ratio": 4.82,
-      "pb_ratio": 8.9,
-      "roe": 23.9,
-      "profit_margins": 16.6,
-      "operating_margins": 20.9,
-      "debt_to_equity": 0.05,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 15.0,
-      "earnings_growth_yoy": 10.0,
-      "q_sales_growth": 15.0,
-      "q_pat_growth": 10.0,
-      "free_cash_flow": 7228850688.0,
-      "target_mean_price": 3564.93,
-      "analyst_upside_pct": -14.4,
-      "recommendation_key": "Hold",
-      "dividend_yield": 184.0,
-      "promoter_holding": 44.9,
-      "institutional_holding": 14.5,
-      "public_holding": 40.6,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 1,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 4163.31,
-      "sell_trigger_level": 3631.42,
-      "dist_from_prev_close": 6.02,
-      "is_breakout_done_today": 1,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+15.0%)",
-        "High Return on Equity (23.9% ROE)",
-        "Healthy Low Debt (D/E 0.05)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 3.1x Volume Surge"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 31.0,
-      "technical_score": 47.0,
-      "composite_score": 82,
-      "long_term_signal": "STRONG BUY",
-      "swing_signal": "BREAKOUT BUY",
-      "intraday_signal": "HIGH VOLATILITY BREAKOUT",
-      "swing_stoploss": 3859.82,
-      "swing_target_1": 4586.47,
-      "swing_target_2": 4873.75,
-      "rationale": [
-        "YoY Revenue up 15.0%",
-        "20-Day Range Breakout with 3.1x volume",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 184.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase D",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 4184.82,
-      "wyckoff_ice": 3631.42,
-      "wyckoff_breakout": 4193.19,
-      "wyckoff_dist_to_breakout_pct": 0.7,
-      "wyckoff_stoploss": 3667.73,
-      "wyckoff_stoploss_pct": 11.92,
-      "wyckoff_target_1": 4738.22,
-      "wyckoff_target_2": 5291.62,
-      "wyckoff_signal": "JAC BREAKOUT BUY",
-      "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b94184.82).",
-        "Volume surge 3.1x confirms institutional demand absorption.",
-        "Cause of 553.4 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -1655,35 +1074,35 @@ window.nifty250Data = {
         {
           "time": "2026-12-09",
           "open": 1622.0,
-          "high": 1642.4,
+          "high": 1645.0,
           "low": 1610.9,
-          "close": 1638.0,
-          "volume": 109395
+          "close": 1643.6,
+          "volume": 121806
         }
       ],
       "name": "Deepak Nitrite Ltd",
       "sector": "Specialty Chemicals",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Phenol & Nitrites",
-      "current_price": 1638.0,
+      "current_price": 1643.6,
       "prev_close": 1613.6,
-      "day_change_pct": 1.51,
+      "day_change_pct": 1.86,
       "52w_high": 1889.27,
       "52w_low": 1274.18,
-      "pct_from_52w_high": -13.3,
-      "pct_from_52w_low": 28.55,
-      "sma_20": 1566.43,
-      "sma_50": 1551.55,
-      "sma_200": 1611.94,
-      "rsi_14": 64.3,
-      "macd_val": 12.85,
-      "macd_signal": 2.17,
-      "macd_hist": 10.68,
-      "vol_surge_ratio": 0.68,
-      "pe_ratio": 21.03,
-      "forward_pe": 24.78,
+      "pct_from_52w_high": -13.0,
+      "pct_from_52w_low": 28.99,
+      "sma_20": 1566.71,
+      "sma_50": 1551.66,
+      "sma_200": 1611.97,
+      "rsi_14": 65.0,
+      "macd_val": 13.3,
+      "macd_signal": 2.26,
+      "macd_hist": 11.04,
+      "vol_surge_ratio": 0.75,
+      "pe_ratio": 21.1,
+      "forward_pe": 24.87,
       "peg_ratio": 21.33,
-      "pb_ratio": 3.45,
+      "pb_ratio": 3.46,
       "roe": 17.6,
       "profit_margins": 10.9,
       "operating_margins": 15.5,
@@ -1695,7 +1114,7 @@ window.nifty250Data = {
       "q_pat_growth": 234.8,
       "free_cash_flow": -4088049920.0,
       "target_mean_price": 1818.22,
-      "analyst_upside_pct": 11.0,
+      "analyst_upside_pct": 10.6,
       "recommendation_key": "None",
       "dividend_yield": 46.0,
       "promoter_holding": 49.9,
@@ -1726,9 +1145,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1532.87,
-      "swing_target_1": 1784.01,
-      "swing_target_2": 1883.3,
+      "swing_stoploss": 1536.17,
+      "swing_target_1": 1792.8,
+      "swing_target_2": 1894.26,
       "rationale": [
         "YoY Revenue up 61.8%",
         "YoY Profit up 234.8%",
@@ -1741,19 +1160,19 @@ window.nifty250Data = {
       "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 1646.19,
+      "wyckoff_creek": 1651.82,
       "wyckoff_ice": 1487.02,
-      "wyckoff_breakout": 1649.48,
+      "wyckoff_breakout": 1655.12,
       "wyckoff_dist_to_breakout_pct": 0.7,
       "wyckoff_stoploss": 1501.89,
-      "wyckoff_stoploss_pct": 8.31,
-      "wyckoff_target_1": 1805.36,
-      "wyckoff_target_2": 1964.53,
+      "wyckoff_stoploss_pct": 8.62,
+      "wyckoff_target_1": 1816.62,
+      "wyckoff_target_2": 1981.42,
       "wyckoff_signal": "JAC BREAKOUT BUY",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b91646.19).",
-        "Volume surge 0.7x confirms institutional demand absorption.",
-        "Cause of 159.17 pts horizontal accumulation ready to unlock upward effect."
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b91651.82).",
+        "Volume surge 0.8x confirms institutional demand absorption.",
+        "Cause of 164.8 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -2236,34 +1655,34 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 20180.0,
           "high": 20620.0,
-          "low": 20110.0,
-          "close": 20135.0,
-          "volume": 80747
+          "low": 20085.0,
+          "close": 20140.0,
+          "volume": 83156
         }
       ],
       "name": "Solar Industries India",
       "sector": "Industrial Explosives",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Defense Ammunition",
-      "current_price": 20135.0,
+      "current_price": 20140.0,
       "prev_close": 20250.0,
-      "day_change_pct": -0.57,
+      "day_change_pct": -0.54,
       "52w_high": 22700.0,
       "52w_low": 11639.12,
-      "pct_from_52w_high": -11.3,
-      "pct_from_52w_low": 72.99,
-      "sma_20": 19336.0,
-      "sma_50": 19397.22,
-      "sma_200": 17694.81,
+      "pct_from_52w_high": -11.28,
+      "pct_from_52w_low": 73.04,
+      "sma_20": 19336.25,
+      "sma_50": 19397.32,
+      "sma_200": 17694.84,
       "rsi_14": 57.4,
-      "macd_val": 271.67,
-      "macd_signal": 127.8,
-      "macd_hist": 143.87,
-      "vol_surge_ratio": 0.7,
-      "pe_ratio": 79.71,
-      "forward_pe": 55.28,
+      "macd_val": 272.07,
+      "macd_signal": 127.88,
+      "macd_hist": 144.19,
+      "vol_surge_ratio": 0.72,
+      "pe_ratio": 79.73,
+      "forward_pe": 55.3,
       "peg_ratio": 1.72,
-      "pb_ratio": 23.74,
+      "pb_ratio": 23.75,
       "roe": 35.1,
       "profit_margins": 17.7,
       "operating_margins": 25.6,
@@ -2307,9 +1726,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 17804.4,
-      "swing_target_1": 23371.94,
-      "swing_target_2": 25573.06,
+      "swing_stoploss": 17808.69,
+      "swing_target_1": 23377.93,
+      "swing_target_2": 25579.72,
       "rationale": [
         "YoY Revenue up 69.0%",
         "YoY Profit up 78.9%",
@@ -2325,9 +1744,9 @@ window.nifty250Data = {
       "wyckoff_creek": 20781.48,
       "wyckoff_ice": 18013.9,
       "wyckoff_breakout": 20781.48,
-      "wyckoff_dist_to_breakout_pct": 3.21,
+      "wyckoff_dist_to_breakout_pct": 3.19,
       "wyckoff_stoploss": 17653.62,
-      "wyckoff_stoploss_pct": 12.32,
+      "wyckoff_stoploss_pct": 12.35,
       "wyckoff_target_1": 23549.06,
       "wyckoff_target_2": 26316.64,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -2335,588 +1754,6 @@ window.nifty250Data = {
         "Phase B Cause Building inside Trading Range: \u20b918013.9 (Ice) to \u20b920781.48 (Creek).",
         "Consolidation inside 2767.58 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "COFORGE.NS",
-      "clean_symbol": "COFORGE",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 1842.0,
-          "high": 1878.0,
-          "low": 1821.0,
-          "close": 1833.1,
-          "volume": 2691550
-        },
-        {
-          "time": "2026-09-11",
-          "open": 1807.3,
-          "high": 1858.6,
-          "low": 1807.3,
-          "close": 1846.5,
-          "volume": 2687329
-        },
-        {
-          "time": "2026-09-15",
-          "open": 1887.3,
-          "high": 1893.6,
-          "low": 1765.6,
-          "close": 1775.5,
-          "volume": 4583784
-        },
-        {
-          "time": "2026-09-16",
-          "open": 1775.0,
-          "high": 1784.4,
-          "low": 1717.0,
-          "close": 1766.7,
-          "volume": 3593943
-        },
-        {
-          "time": "2026-09-17",
-          "open": 1766.8,
-          "high": 1797.4,
-          "low": 1759.4,
-          "close": 1793.0,
-          "volume": 1305465
-        },
-        {
-          "time": "2026-09-18",
-          "open": 1793.0,
-          "high": 1841.0,
-          "low": 1754.2,
-          "close": 1841.0,
-          "volume": 2489460
-        },
-        {
-          "time": "2026-09-21",
-          "open": 1809.0,
-          "high": 1819.4,
-          "low": 1791.0,
-          "close": 1814.0,
-          "volume": 1932416
-        },
-        {
-          "time": "2026-09-22",
-          "open": 1814.0,
-          "high": 1818.0,
-          "low": 1784.4,
-          "close": 1803.0,
-          "volume": 1220431
-        },
-        {
-          "time": "2026-09-23",
-          "open": 1812.0,
-          "high": 1817.4,
-          "low": 1774.1,
-          "close": 1782.4,
-          "volume": 1473720
-        },
-        {
-          "time": "2026-09-24",
-          "open": 1762.0,
-          "high": 1803.4,
-          "low": 1758.1,
-          "close": 1785.9,
-          "volume": 1123720
-        },
-        {
-          "time": "2026-09-25",
-          "open": 1786.9,
-          "high": 1793.6,
-          "low": 1767.1,
-          "close": 1784.0,
-          "volume": 803153
-        },
-        {
-          "time": "2026-09-28",
-          "open": 1786.0,
-          "high": 1786.0,
-          "low": 1767.5,
-          "close": 1773.0,
-          "volume": 1102782
-        },
-        {
-          "time": "2026-09-29",
-          "open": 1784.0,
-          "high": 1813.8,
-          "low": 1722.0,
-          "close": 1722.0,
-          "volume": 1932111
-        },
-        {
-          "time": "2026-09-30",
-          "open": 1757.6,
-          "high": 1824.4,
-          "low": 1749.1,
-          "close": 1749.1,
-          "volume": 3113656
-        },
-        {
-          "time": "2026-10-01",
-          "open": 1764.8,
-          "high": 1831.0,
-          "low": 1763.6,
-          "close": 1826.0,
-          "volume": 3419070
-        },
-        {
-          "time": "2026-10-05",
-          "open": 1842.3,
-          "high": 1888.0,
-          "low": 1793.8,
-          "close": 1852.0,
-          "volume": 3693526
-        },
-        {
-          "time": "2026-10-06",
-          "open": 1859.0,
-          "high": 1868.0,
-          "low": 1816.6,
-          "close": 1849.7,
-          "volume": 1921707
-        },
-        {
-          "time": "2026-10-07",
-          "open": 1843.0,
-          "high": 1857.9,
-          "low": 1822.2,
-          "close": 1822.2,
-          "volume": 1016382
-        },
-        {
-          "time": "2026-10-08",
-          "open": 1826.0,
-          "high": 1870.6,
-          "low": 1804.5,
-          "close": 1814.3,
-          "volume": 1849205
-        },
-        {
-          "time": "2026-10-09",
-          "open": 1839.3,
-          "high": 1884.1,
-          "low": 1839.0,
-          "close": 1867.9,
-          "volume": 2303224
-        },
-        {
-          "time": "2026-10-12",
-          "open": 1880.0,
-          "high": 1884.9,
-          "low": 1837.2,
-          "close": 1846.6,
-          "volume": 1259800
-        },
-        {
-          "time": "2026-10-13",
-          "open": 1866.1,
-          "high": 1943.5,
-          "low": 1852.2,
-          "close": 1929.0,
-          "volume": 3817796
-        },
-        {
-          "time": "2026-10-14",
-          "open": 1940.0,
-          "high": 1964.9,
-          "low": 1917.7,
-          "close": 1928.0,
-          "volume": 2743437
-        },
-        {
-          "time": "2026-10-15",
-          "open": 1948.2,
-          "high": 1970.0,
-          "low": 1924.7,
-          "close": 1934.3,
-          "volume": 2618693
-        },
-        {
-          "time": "2026-10-16",
-          "open": 1942.0,
-          "high": 1951.9,
-          "low": 1900.6,
-          "close": 1951.9,
-          "volume": 2071569
-        },
-        {
-          "time": "2026-10-19",
-          "open": 1951.0,
-          "high": 1964.7,
-          "low": 1916.4,
-          "close": 1925.0,
-          "volume": 1309638
-        },
-        {
-          "time": "2026-10-21",
-          "open": 1937.6,
-          "high": 1969.0,
-          "low": 1931.1,
-          "close": 1951.0,
-          "volume": 2042275
-        },
-        {
-          "time": "2026-10-22",
-          "open": 1955.0,
-          "high": 1986.6,
-          "low": 1900.3,
-          "close": 1908.8,
-          "volume": 3515729
-        },
-        {
-          "time": "2026-10-23",
-          "open": 1925.0,
-          "high": 1992.4,
-          "low": 1890.0,
-          "close": 1900.5,
-          "volume": 3541636
-        },
-        {
-          "time": "2026-10-26",
-          "open": 1844.2,
-          "high": 1997.6,
-          "low": 1812.2,
-          "close": 1993.0,
-          "volume": 4823894
-        },
-        {
-          "time": "2026-10-27",
-          "open": 1979.0,
-          "high": 2008.8,
-          "low": 1953.0,
-          "close": 1997.0,
-          "volume": 3797861
-        },
-        {
-          "time": "2026-10-28",
-          "open": 1939.0,
-          "high": 1977.8,
-          "low": 1903.8,
-          "close": 1961.9,
-          "volume": 2200011
-        },
-        {
-          "time": "2026-10-29",
-          "open": 1975.0,
-          "high": 1978.5,
-          "low": 1939.0,
-          "close": 1962.0,
-          "volume": 1564321
-        },
-        {
-          "time": "2026-10-30",
-          "open": 1972.0,
-          "high": 2061.8,
-          "low": 1972.0,
-          "close": 2045.0,
-          "volume": 6125295
-        },
-        {
-          "time": "2026-11-02",
-          "open": 2065.0,
-          "high": 2112.2,
-          "low": 2053.3,
-          "close": 2099.0,
-          "volume": 3610145
-        },
-        {
-          "time": "2026-11-03",
-          "open": 2104.9,
-          "high": 2110.0,
-          "low": 2047.7,
-          "close": 2060.8,
-          "volume": 1491915
-        },
-        {
-          "time": "2026-11-04",
-          "open": 2054.8,
-          "high": 2079.0,
-          "low": 2019.1,
-          "close": 2060.0,
-          "volume": 1860741
-        },
-        {
-          "time": "2026-11-05",
-          "open": 2089.0,
-          "high": 2119.0,
-          "low": 2070.2,
-          "close": 2079.0,
-          "volume": 2076464
-        },
-        {
-          "time": "2026-11-06",
-          "open": 2100.0,
-          "high": 2127.9,
-          "low": 2056.0,
-          "close": 2076.0,
-          "volume": 2434671
-        },
-        {
-          "time": "2026-11-09",
-          "open": 2062.0,
-          "high": 2062.7,
-          "low": 2014.1,
-          "close": 2047.0,
-          "volume": 1161029
-        },
-        {
-          "time": "2026-11-11",
-          "open": 2065.0,
-          "high": 2069.9,
-          "low": 2001.0,
-          "close": 2017.5,
-          "volume": 1467997
-        },
-        {
-          "time": "2026-11-12",
-          "open": 2017.5,
-          "high": 2039.0,
-          "low": 1983.1,
-          "close": 2034.0,
-          "volume": 2207021
-        },
-        {
-          "time": "2026-11-13",
-          "open": 2030.0,
-          "high": 2073.8,
-          "low": 2024.9,
-          "close": 2028.0,
-          "volume": 1658288
-        },
-        {
-          "time": "2026-11-16",
-          "open": 2036.8,
-          "high": 2054.1,
-          "low": 1977.1,
-          "close": 2010.0,
-          "volume": 1520884
-        },
-        {
-          "time": "2026-11-17",
-          "open": 2012.0,
-          "high": 2064.0,
-          "low": 1992.2,
-          "close": 2041.0,
-          "volume": 1950951
-        },
-        {
-          "time": "2026-11-18",
-          "open": 2040.5,
-          "high": 2059.9,
-          "low": 2017.2,
-          "close": 2049.0,
-          "volume": 2580284
-        },
-        {
-          "time": "2026-11-19",
-          "open": 2045.0,
-          "high": 2054.1,
-          "low": 2011.2,
-          "close": 2041.0,
-          "volume": 3451297
-        },
-        {
-          "time": "2026-11-20",
-          "open": 2036.0,
-          "high": 2177.8,
-          "low": 2027.0,
-          "close": 2086.7,
-          "volume": 9300662
-        },
-        {
-          "time": "2026-11-23",
-          "open": 2108.0,
-          "high": 2155.0,
-          "low": 2105.1,
-          "close": 2142.3,
-          "volume": 4442752
-        },
-        {
-          "time": "2026-11-25",
-          "open": 2168.0,
-          "high": 2185.6,
-          "low": 2046.1,
-          "close": 2060.0,
-          "volume": 3923087
-        },
-        {
-          "time": "2026-11-26",
-          "open": 2086.0,
-          "high": 2120.2,
-          "low": 1945.6,
-          "close": 2000.0,
-          "volume": 7477323
-        },
-        {
-          "time": "2026-11-27",
-          "open": 2020.0,
-          "high": 2091.0,
-          "low": 2020.0,
-          "close": 2071.0,
-          "volume": 4777153
-        },
-        {
-          "time": "2026-11-30",
-          "open": 2098.7,
-          "high": 2099.9,
-          "low": 1982.0,
-          "close": 2099.9,
-          "volume": 34584171
-        },
-        {
-          "time": "2026-12-01",
-          "open": 2070.1,
-          "high": 2097.3,
-          "low": 2040.0,
-          "close": 2082.0,
-          "volume": 3263561
-        },
-        {
-          "time": "2026-12-02",
-          "open": 2062.0,
-          "high": 2084.3,
-          "low": 2039.6,
-          "close": 2063.0,
-          "volume": 1539674
-        },
-        {
-          "time": "2026-12-03",
-          "open": 2068.0,
-          "high": 2096.0,
-          "low": 2043.3,
-          "close": 2065.0,
-          "volume": 2092437
-        },
-        {
-          "time": "2026-12-04",
-          "open": 2076.0,
-          "high": 2123.7,
-          "low": 2069.9,
-          "close": 2122.0,
-          "volume": 3104205
-        },
-        {
-          "time": "2026-12-07",
-          "open": 2135.0,
-          "high": 2252.0,
-          "low": 2133.0,
-          "close": 2252.0,
-          "volume": 4625963
-        },
-        {
-          "time": "2026-12-08",
-          "open": 2249.8,
-          "high": 2279.7,
-          "low": 2209.0,
-          "close": 2268.5,
-          "volume": 2283462
-        },
-        {
-          "time": "2026-12-09",
-          "open": 2269.4,
-          "high": 2280.0,
-          "low": 2240.1,
-          "close": 2267.6,
-          "volume": 934604
-        }
-      ],
-      "name": "Coforge Ltd",
-      "sector": "IT Services",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Travel & Banking Tech",
-      "current_price": 2267.6,
-      "prev_close": 2268.5,
-      "day_change_pct": -0.04,
-      "52w_high": 2280.0,
-      "52w_low": 1005.76,
-      "pct_from_52w_high": -0.54,
-      "pct_from_52w_low": 125.46,
-      "sma_20": 2090.03,
-      "sma_50": 1990.33,
-      "sma_200": 1597.24,
-      "rsi_14": 70.1,
-      "macd_val": 60.94,
-      "macd_signal": 43.49,
-      "macd_hist": 17.45,
-      "vol_surge_ratio": 0.19,
-      "pe_ratio": 44.49,
-      "forward_pe": 30.17,
-      "peg_ratio": 1.8,
-      "pb_ratio": 4.49,
-      "roe": 13.3,
-      "profit_margins": 9.7,
-      "operating_margins": 15.7,
-      "debt_to_equity": 0.27,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 54.8,
-      "earnings_growth_yoy": 19.2,
-      "q_sales_growth": 54.8,
-      "q_pat_growth": 19.2,
-      "free_cash_flow": 19515250688.0,
-      "target_mean_price": 2216.44,
-      "analyst_upside_pct": -2.3,
-      "recommendation_key": "Buy",
-      "dividend_yield": 71.0,
-      "promoter_holding": 22.6,
-      "institutional_holding": 55.6,
-      "public_holding": 21.8,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 1,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 2284.26,
-      "sell_trigger_level": 1941.71,
-      "dist_from_prev_close": 0.69,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+54.8%)",
-        "Robust YoY Profit Expansion (+19.2%)",
-        "Healthy Low Debt (D/E 0.27)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 0.2x Volume Surge"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 32.0,
-      "technical_score": 42.0,
-      "composite_score": 78,
-      "long_term_signal": "STRONG BUY",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2042.41,
-      "swing_target_1": 2580.37,
-      "swing_target_2": 2793.05,
-      "rationale": [
-        "YoY Revenue up 54.8%",
-        "YoY Profit up 19.2%",
-        "Trading near 52-Week High",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 71.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase D",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Last Point of Support (LPS / Backup)",
-      "wyckoff_creek": 2284.26,
-      "wyckoff_ice": 1941.71,
-      "wyckoff_breakout": 2295.68,
-      "wyckoff_dist_to_breakout_pct": 1.24,
-      "wyckoff_stoploss": 1980.54,
-      "wyckoff_stoploss_pct": 12.66,
-      "wyckoff_target_1": 2626.81,
-      "wyckoff_target_2": 2969.36,
-      "wyckoff_signal": "LPS PULLBACK BUY",
-      "wyckoff_rationale": [
-        "Last Point of Support (LPS) successfully holding above Creek (\u20b92284.26).",
-        "Low-volume pullback demonstrates floating supply is exhausted.",
-        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -3400,33 +2237,33 @@ window.nifty250Data = {
           "open": 4050.0,
           "high": 4175.0,
           "low": 4025.3,
-          "close": 4102.5,
-          "volume": 2772149
+          "close": 4103.7,
+          "volume": 2802031
         }
       ],
       "name": "BSE Ltd",
       "sector": "Financial Exchange",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Option Volume Growth",
-      "current_price": 4102.5,
+      "current_price": 4103.7,
       "prev_close": 4048.0,
-      "day_change_pct": 1.35,
+      "day_change_pct": 1.38,
       "52w_high": 4435.12,
       "52w_low": 2523.35,
-      "pct_from_52w_high": -7.5,
-      "pct_from_52w_low": 62.58,
-      "sma_20": 3940.32,
-      "sma_50": 3605.44,
-      "sma_200": 3499.72,
-      "rsi_14": 65.0,
-      "macd_val": 133.92,
-      "macd_signal": 133.04,
-      "macd_hist": 0.88,
-      "vol_surge_ratio": 0.79,
-      "pe_ratio": 54.83,
-      "forward_pe": 42.87,
+      "pct_from_52w_high": -7.47,
+      "pct_from_52w_low": 62.63,
+      "sma_20": 3940.38,
+      "sma_50": 3605.46,
+      "sma_200": 3499.73,
+      "rsi_14": 65.1,
+      "macd_val": 134.02,
+      "macd_signal": 133.06,
+      "macd_hist": 0.96,
+      "vol_surge_ratio": 0.8,
+      "pe_ratio": 54.85,
+      "forward_pe": 42.94,
       "peg_ratio": 0.72,
-      "pb_ratio": 18.3,
+      "pb_ratio": 18.31,
       "roe": 38.7,
       "profit_margins": 49.8,
       "operating_margins": 78.5,
@@ -3470,9 +2307,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 3740.86,
-      "swing_target_1": 4604.77,
-      "swing_target_2": 4946.32,
+      "swing_stoploss": 3741.83,
+      "swing_target_1": 4606.3,
+      "swing_target_2": 4948.06,
       "rationale": [
         "YoY Revenue up 35.9%",
         "YoY Profit up 44.8%",
@@ -3488,9 +2325,9 @@ window.nifty250Data = {
       "wyckoff_creek": 4173.13,
       "wyckoff_ice": 3686.61,
       "wyckoff_breakout": 4181.48,
-      "wyckoff_dist_to_breakout_pct": 1.93,
+      "wyckoff_dist_to_breakout_pct": 1.9,
       "wyckoff_stoploss": 3723.48,
-      "wyckoff_stoploss_pct": 9.24,
+      "wyckoff_stoploss_pct": 9.27,
       "wyckoff_target_1": 4659.65,
       "wyckoff_target_2": 5146.17,
       "wyckoff_signal": "JAC BREAKOUT BUY",
@@ -3498,6 +2335,588 @@ window.nifty250Data = {
         "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b94173.13).",
         "Volume surge 0.8x confirms institutional demand absorption.",
         "Cause of 486.52 pts horizontal accumulation ready to unlock upward effect."
+      ]
+    },
+    {
+      "symbol": "COFORGE.NS",
+      "clean_symbol": "COFORGE",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 1842.0,
+          "high": 1878.0,
+          "low": 1821.0,
+          "close": 1833.1,
+          "volume": 2691550
+        },
+        {
+          "time": "2026-09-11",
+          "open": 1807.3,
+          "high": 1858.6,
+          "low": 1807.3,
+          "close": 1846.5,
+          "volume": 2687329
+        },
+        {
+          "time": "2026-09-15",
+          "open": 1887.3,
+          "high": 1893.6,
+          "low": 1765.6,
+          "close": 1775.5,
+          "volume": 4583784
+        },
+        {
+          "time": "2026-09-16",
+          "open": 1775.0,
+          "high": 1784.4,
+          "low": 1717.0,
+          "close": 1766.7,
+          "volume": 3593943
+        },
+        {
+          "time": "2026-09-17",
+          "open": 1766.8,
+          "high": 1797.4,
+          "low": 1759.4,
+          "close": 1793.0,
+          "volume": 1305465
+        },
+        {
+          "time": "2026-09-18",
+          "open": 1793.0,
+          "high": 1841.0,
+          "low": 1754.2,
+          "close": 1841.0,
+          "volume": 2489460
+        },
+        {
+          "time": "2026-09-21",
+          "open": 1809.0,
+          "high": 1819.4,
+          "low": 1791.0,
+          "close": 1814.0,
+          "volume": 1932416
+        },
+        {
+          "time": "2026-09-22",
+          "open": 1814.0,
+          "high": 1818.0,
+          "low": 1784.4,
+          "close": 1803.0,
+          "volume": 1220431
+        },
+        {
+          "time": "2026-09-23",
+          "open": 1812.0,
+          "high": 1817.4,
+          "low": 1774.1,
+          "close": 1782.4,
+          "volume": 1473720
+        },
+        {
+          "time": "2026-09-24",
+          "open": 1762.0,
+          "high": 1803.4,
+          "low": 1758.1,
+          "close": 1785.9,
+          "volume": 1123720
+        },
+        {
+          "time": "2026-09-25",
+          "open": 1786.9,
+          "high": 1793.6,
+          "low": 1767.1,
+          "close": 1784.0,
+          "volume": 803153
+        },
+        {
+          "time": "2026-09-28",
+          "open": 1786.0,
+          "high": 1786.0,
+          "low": 1767.5,
+          "close": 1773.0,
+          "volume": 1102782
+        },
+        {
+          "time": "2026-09-29",
+          "open": 1784.0,
+          "high": 1813.8,
+          "low": 1722.0,
+          "close": 1722.0,
+          "volume": 1932111
+        },
+        {
+          "time": "2026-09-30",
+          "open": 1757.6,
+          "high": 1824.4,
+          "low": 1749.1,
+          "close": 1749.1,
+          "volume": 3113656
+        },
+        {
+          "time": "2026-10-01",
+          "open": 1764.8,
+          "high": 1831.0,
+          "low": 1763.6,
+          "close": 1826.0,
+          "volume": 3419070
+        },
+        {
+          "time": "2026-10-05",
+          "open": 1842.3,
+          "high": 1888.0,
+          "low": 1793.8,
+          "close": 1852.0,
+          "volume": 3693526
+        },
+        {
+          "time": "2026-10-06",
+          "open": 1859.0,
+          "high": 1868.0,
+          "low": 1816.6,
+          "close": 1849.7,
+          "volume": 1921707
+        },
+        {
+          "time": "2026-10-07",
+          "open": 1843.0,
+          "high": 1857.9,
+          "low": 1822.2,
+          "close": 1822.2,
+          "volume": 1016382
+        },
+        {
+          "time": "2026-10-08",
+          "open": 1826.0,
+          "high": 1870.6,
+          "low": 1804.5,
+          "close": 1814.3,
+          "volume": 1849205
+        },
+        {
+          "time": "2026-10-09",
+          "open": 1839.3,
+          "high": 1884.1,
+          "low": 1839.0,
+          "close": 1867.9,
+          "volume": 2303224
+        },
+        {
+          "time": "2026-10-12",
+          "open": 1880.0,
+          "high": 1884.9,
+          "low": 1837.2,
+          "close": 1846.6,
+          "volume": 1259800
+        },
+        {
+          "time": "2026-10-13",
+          "open": 1866.1,
+          "high": 1943.5,
+          "low": 1852.2,
+          "close": 1929.0,
+          "volume": 3817796
+        },
+        {
+          "time": "2026-10-14",
+          "open": 1940.0,
+          "high": 1964.9,
+          "low": 1917.7,
+          "close": 1928.0,
+          "volume": 2743437
+        },
+        {
+          "time": "2026-10-15",
+          "open": 1948.2,
+          "high": 1970.0,
+          "low": 1924.7,
+          "close": 1934.3,
+          "volume": 2618693
+        },
+        {
+          "time": "2026-10-16",
+          "open": 1942.0,
+          "high": 1951.9,
+          "low": 1900.6,
+          "close": 1951.9,
+          "volume": 2071569
+        },
+        {
+          "time": "2026-10-19",
+          "open": 1951.0,
+          "high": 1964.7,
+          "low": 1916.4,
+          "close": 1925.0,
+          "volume": 1309638
+        },
+        {
+          "time": "2026-10-21",
+          "open": 1937.6,
+          "high": 1969.0,
+          "low": 1931.1,
+          "close": 1951.0,
+          "volume": 2042275
+        },
+        {
+          "time": "2026-10-22",
+          "open": 1955.0,
+          "high": 1986.6,
+          "low": 1900.3,
+          "close": 1908.8,
+          "volume": 3515729
+        },
+        {
+          "time": "2026-10-23",
+          "open": 1925.0,
+          "high": 1992.4,
+          "low": 1890.0,
+          "close": 1900.5,
+          "volume": 3541636
+        },
+        {
+          "time": "2026-10-26",
+          "open": 1844.2,
+          "high": 1997.6,
+          "low": 1812.2,
+          "close": 1993.0,
+          "volume": 4823894
+        },
+        {
+          "time": "2026-10-27",
+          "open": 1979.0,
+          "high": 2008.8,
+          "low": 1953.0,
+          "close": 1997.0,
+          "volume": 3797861
+        },
+        {
+          "time": "2026-10-28",
+          "open": 1939.0,
+          "high": 1977.8,
+          "low": 1903.8,
+          "close": 1961.9,
+          "volume": 2200011
+        },
+        {
+          "time": "2026-10-29",
+          "open": 1975.0,
+          "high": 1978.5,
+          "low": 1939.0,
+          "close": 1962.0,
+          "volume": 1564321
+        },
+        {
+          "time": "2026-10-30",
+          "open": 1972.0,
+          "high": 2061.8,
+          "low": 1972.0,
+          "close": 2045.0,
+          "volume": 6125295
+        },
+        {
+          "time": "2026-11-02",
+          "open": 2065.0,
+          "high": 2112.2,
+          "low": 2053.3,
+          "close": 2099.0,
+          "volume": 3610145
+        },
+        {
+          "time": "2026-11-03",
+          "open": 2104.9,
+          "high": 2110.0,
+          "low": 2047.7,
+          "close": 2060.8,
+          "volume": 1491915
+        },
+        {
+          "time": "2026-11-04",
+          "open": 2054.8,
+          "high": 2079.0,
+          "low": 2019.1,
+          "close": 2060.0,
+          "volume": 1860741
+        },
+        {
+          "time": "2026-11-05",
+          "open": 2089.0,
+          "high": 2119.0,
+          "low": 2070.2,
+          "close": 2079.0,
+          "volume": 2076464
+        },
+        {
+          "time": "2026-11-06",
+          "open": 2100.0,
+          "high": 2127.9,
+          "low": 2056.0,
+          "close": 2076.0,
+          "volume": 2434671
+        },
+        {
+          "time": "2026-11-09",
+          "open": 2062.0,
+          "high": 2062.7,
+          "low": 2014.1,
+          "close": 2047.0,
+          "volume": 1161029
+        },
+        {
+          "time": "2026-11-11",
+          "open": 2065.0,
+          "high": 2069.9,
+          "low": 2001.0,
+          "close": 2017.5,
+          "volume": 1467997
+        },
+        {
+          "time": "2026-11-12",
+          "open": 2017.5,
+          "high": 2039.0,
+          "low": 1983.1,
+          "close": 2034.0,
+          "volume": 2207021
+        },
+        {
+          "time": "2026-11-13",
+          "open": 2030.0,
+          "high": 2073.8,
+          "low": 2024.9,
+          "close": 2028.0,
+          "volume": 1658288
+        },
+        {
+          "time": "2026-11-16",
+          "open": 2036.8,
+          "high": 2054.1,
+          "low": 1977.1,
+          "close": 2010.0,
+          "volume": 1520884
+        },
+        {
+          "time": "2026-11-17",
+          "open": 2012.0,
+          "high": 2064.0,
+          "low": 1992.2,
+          "close": 2041.0,
+          "volume": 1950951
+        },
+        {
+          "time": "2026-11-18",
+          "open": 2040.5,
+          "high": 2059.9,
+          "low": 2017.2,
+          "close": 2049.0,
+          "volume": 2580284
+        },
+        {
+          "time": "2026-11-19",
+          "open": 2045.0,
+          "high": 2054.1,
+          "low": 2011.2,
+          "close": 2041.0,
+          "volume": 3451297
+        },
+        {
+          "time": "2026-11-20",
+          "open": 2036.0,
+          "high": 2177.8,
+          "low": 2027.0,
+          "close": 2086.7,
+          "volume": 9300662
+        },
+        {
+          "time": "2026-11-23",
+          "open": 2108.0,
+          "high": 2155.0,
+          "low": 2105.1,
+          "close": 2142.3,
+          "volume": 4442752
+        },
+        {
+          "time": "2026-11-25",
+          "open": 2168.0,
+          "high": 2185.6,
+          "low": 2046.1,
+          "close": 2060.0,
+          "volume": 3923087
+        },
+        {
+          "time": "2026-11-26",
+          "open": 2086.0,
+          "high": 2120.2,
+          "low": 1945.6,
+          "close": 2000.0,
+          "volume": 7477323
+        },
+        {
+          "time": "2026-11-27",
+          "open": 2020.0,
+          "high": 2091.0,
+          "low": 2020.0,
+          "close": 2071.0,
+          "volume": 4777153
+        },
+        {
+          "time": "2026-11-30",
+          "open": 2098.7,
+          "high": 2099.9,
+          "low": 1982.0,
+          "close": 2099.9,
+          "volume": 34584171
+        },
+        {
+          "time": "2026-12-01",
+          "open": 2070.1,
+          "high": 2097.3,
+          "low": 2040.0,
+          "close": 2082.0,
+          "volume": 3263561
+        },
+        {
+          "time": "2026-12-02",
+          "open": 2062.0,
+          "high": 2084.3,
+          "low": 2039.6,
+          "close": 2063.0,
+          "volume": 1539674
+        },
+        {
+          "time": "2026-12-03",
+          "open": 2068.0,
+          "high": 2096.0,
+          "low": 2043.3,
+          "close": 2065.0,
+          "volume": 2092437
+        },
+        {
+          "time": "2026-12-04",
+          "open": 2076.0,
+          "high": 2123.7,
+          "low": 2069.9,
+          "close": 2122.0,
+          "volume": 3104205
+        },
+        {
+          "time": "2026-12-07",
+          "open": 2135.0,
+          "high": 2252.0,
+          "low": 2133.0,
+          "close": 2252.0,
+          "volume": 4625963
+        },
+        {
+          "time": "2026-12-08",
+          "open": 2249.8,
+          "high": 2279.7,
+          "low": 2209.0,
+          "close": 2268.5,
+          "volume": 2283462
+        },
+        {
+          "time": "2026-12-09",
+          "open": 2269.4,
+          "high": 2280.0,
+          "low": 2240.1,
+          "close": 2264.0,
+          "volume": 965358
+        }
+      ],
+      "name": "Coforge Ltd",
+      "sector": "IT Services",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Travel & Banking Tech",
+      "current_price": 2264.0,
+      "prev_close": 2268.5,
+      "day_change_pct": -0.2,
+      "52w_high": 2280.0,
+      "52w_low": 1005.76,
+      "pct_from_52w_high": -0.7,
+      "pct_from_52w_low": 125.1,
+      "sma_20": 2089.84,
+      "sma_50": 1990.26,
+      "sma_200": 1597.22,
+      "rsi_14": 69.6,
+      "macd_val": 60.65,
+      "macd_signal": 43.43,
+      "macd_hist": 17.22,
+      "vol_surge_ratio": 0.2,
+      "pe_ratio": 44.42,
+      "forward_pe": 30.13,
+      "peg_ratio": 1.8,
+      "pb_ratio": 4.49,
+      "roe": 13.3,
+      "profit_margins": 9.7,
+      "operating_margins": 15.7,
+      "debt_to_equity": 0.27,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 54.8,
+      "earnings_growth_yoy": 19.2,
+      "q_sales_growth": 54.8,
+      "q_pat_growth": 19.2,
+      "free_cash_flow": 19515250688.0,
+      "target_mean_price": 2216.44,
+      "analyst_upside_pct": -2.1,
+      "recommendation_key": "Buy",
+      "dividend_yield": 71.0,
+      "promoter_holding": 22.6,
+      "institutional_holding": 55.6,
+      "public_holding": 21.8,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 1,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 2284.26,
+      "sell_trigger_level": 1941.71,
+      "dist_from_prev_close": 0.69,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+54.8%)",
+        "Robust YoY Profit Expansion (+19.2%)",
+        "Healthy Low Debt (D/E 0.27)",
+        "Trading Above 200-Day EMA Long-term Uptrend",
+        "Breakout Momentum with 0.2x Volume Surge"
+      ],
+      "weaknesses": [
+        "No Major Red Flags Detected"
+      ],
+      "fundamental_score": 32.0,
+      "technical_score": 40.0,
+      "composite_score": 76,
+      "long_term_signal": "STRONG BUY",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 2040.06,
+      "swing_target_1": 2575.02,
+      "swing_target_2": 2786.52,
+      "rationale": [
+        "YoY Revenue up 54.8%",
+        "YoY Profit up 19.2%",
+        "Trading near 52-Week High",
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 71.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase D",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Last Point of Support (LPS / Backup)",
+      "wyckoff_creek": 2284.26,
+      "wyckoff_ice": 1941.71,
+      "wyckoff_breakout": 2295.68,
+      "wyckoff_dist_to_breakout_pct": 1.4,
+      "wyckoff_stoploss": 1980.54,
+      "wyckoff_stoploss_pct": 12.52,
+      "wyckoff_target_1": 2626.81,
+      "wyckoff_target_2": 2969.36,
+      "wyckoff_signal": "LPS PULLBACK BUY",
+      "wyckoff_rationale": [
+        "Last Point of Support (LPS) successfully holding above Creek (\u20b92284.26).",
+        "Low-volume pullback demonstrates floating supply is exhausted.",
+        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -3981,33 +3400,33 @@ window.nifty250Data = {
           "open": 907.2,
           "high": 934.1,
           "low": 905.0,
-          "close": 920.1,
-          "volume": 3262848
+          "close": 921.2,
+          "volume": 3317263
         }
       ],
       "name": "Indian Hotels Co",
       "sector": "Hospitality & Tourism",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Taj Hotels Expansion",
-      "current_price": 920.1,
+      "current_price": 921.2,
       "prev_close": 904.5,
-      "day_change_pct": 1.72,
+      "day_change_pct": 1.85,
       "52w_high": 934.1,
       "52w_low": 562.49,
-      "pct_from_52w_high": -1.5,
-      "pct_from_52w_low": 63.58,
-      "sma_20": 898.17,
-      "sma_50": 822.62,
-      "sma_200": 717.43,
-      "rsi_14": 65.2,
-      "macd_val": 23.3,
-      "macd_signal": 26.85,
-      "macd_hist": -3.55,
-      "vol_surge_ratio": 0.88,
-      "pe_ratio": 59.25,
-      "forward_pe": 47.69,
+      "pct_from_52w_high": -1.38,
+      "pct_from_52w_low": 63.77,
+      "sma_20": 898.23,
+      "sma_50": 822.64,
+      "sma_200": 717.44,
+      "rsi_14": 65.5,
+      "macd_val": 23.39,
+      "macd_signal": 26.87,
+      "macd_hist": -3.48,
+      "vol_surge_ratio": 0.89,
+      "pe_ratio": 59.32,
+      "forward_pe": 47.75,
       "peg_ratio": 0.65,
-      "pb_ratio": 9.6,
+      "pb_ratio": 9.61,
       "roe": 16.5,
       "profit_margins": 20.6,
       "operating_margins": 28.6,
@@ -4019,7 +3438,7 @@ window.nifty250Data = {
       "q_pat_growth": 23.0,
       "free_cash_flow": 17164762112.0,
       "target_mean_price": 890.59,
-      "analyst_upside_pct": -3.2,
+      "analyst_upside_pct": -3.3,
       "recommendation_key": "Buy",
       "dividend_yield": 36.0,
       "promoter_holding": 39.4,
@@ -4051,9 +3470,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 889.51,
-      "swing_target_1": 962.58,
-      "swing_target_2": 991.47,
+      "swing_stoploss": 890.3,
+      "swing_target_1": 964.11,
+      "swing_target_2": 993.29,
       "rationale": [
         "YoY Revenue up 20.8%",
         "YoY Profit up 23.0%",
@@ -4070,9 +3489,9 @@ window.nifty250Data = {
       "wyckoff_creek": 927.6,
       "wyckoff_ice": 863.67,
       "wyckoff_breakout": 929.46,
-      "wyckoff_dist_to_breakout_pct": 1.02,
+      "wyckoff_dist_to_breakout_pct": 0.9,
       "wyckoff_stoploss": 872.31,
-      "wyckoff_stoploss_pct": 5.19,
+      "wyckoff_stoploss_pct": 5.31,
       "wyckoff_target_1": 991.53,
       "wyckoff_target_2": 1055.46,
       "wyckoff_signal": "JAC BREAKOUT BUY",
@@ -4563,33 +3982,33 @@ window.nifty250Data = {
           "open": 4103.0,
           "high": 4178.9,
           "low": 4050.0,
-          "close": 4113.0,
-          "volume": 1901263
+          "close": 4111.6,
+          "volume": 1931452
         }
       ],
       "name": "Multi Commodity Exchange",
       "sector": "Exchange",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Options Volume",
-      "current_price": 4113.0,
+      "current_price": 4111.6,
       "prev_close": 4116.0,
-      "day_change_pct": -0.07,
+      "day_change_pct": -0.11,
       "52w_high": 4178.9,
       "52w_low": 1945.23,
-      "pct_from_52w_high": -1.58,
-      "pct_from_52w_low": 111.44,
-      "sma_20": 3829.1,
-      "sma_50": 3489.19,
-      "sma_200": 3014.96,
-      "rsi_14": 67.9,
-      "macd_val": 189.17,
-      "macd_signal": 168.58,
-      "macd_hist": 20.59,
-      "vol_surge_ratio": 0.79,
-      "pe_ratio": 70.2,
-      "forward_pe": 47.65,
+      "pct_from_52w_high": -1.61,
+      "pct_from_52w_low": 111.37,
+      "sma_20": 3829.03,
+      "sma_50": 3489.16,
+      "sma_200": 3014.95,
+      "rsi_14": 67.8,
+      "macd_val": 189.06,
+      "macd_signal": 168.55,
+      "macd_hist": 20.51,
+      "vol_surge_ratio": 0.81,
+      "pe_ratio": 70.18,
+      "forward_pe": 47.63,
       "peg_ratio": 1.35,
-      "pb_ratio": 21.04,
+      "pb_ratio": 21.03,
       "roe": 44.4,
       "profit_margins": 55.9,
       "operating_margins": 73.1,
@@ -4601,7 +4020,7 @@ window.nifty250Data = {
       "q_pat_growth": 130.2,
       "free_cash_flow": 19319625728.0,
       "target_mean_price": 3950.0,
-      "analyst_upside_pct": -4.0,
+      "analyst_upside_pct": -3.9,
       "recommendation_key": "Strong Buy",
       "dividend_yield": 20.0,
       "promoter_holding": 15.0,
@@ -4633,9 +4052,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 3526.39,
-      "swing_target_1": 4927.74,
-      "swing_target_2": 5481.77,
+      "swing_stoploss": 3525.25,
+      "swing_target_1": 4925.97,
+      "swing_target_2": 5479.74,
       "rationale": [
         "YoY Revenue up 112.4%",
         "YoY Profit up 130.2%",
@@ -4651,9 +4070,9 @@ window.nifty250Data = {
       "wyckoff_creek": 4145.98,
       "wyckoff_ice": 3448.09,
       "wyckoff_breakout": 4166.71,
-      "wyckoff_dist_to_breakout_pct": 1.31,
+      "wyckoff_dist_to_breakout_pct": 1.34,
       "wyckoff_stoploss": 3517.05,
-      "wyckoff_stoploss_pct": 14.49,
+      "wyckoff_stoploss_pct": 14.46,
       "wyckoff_target_1": 4843.87,
       "wyckoff_target_2": 5541.76,
       "wyckoff_signal": "LPS PULLBACK BUY",
@@ -4664,584 +4083,582 @@ window.nifty250Data = {
       ]
     },
     {
-      "symbol": "PERSISTENT.NS",
-      "clean_symbol": "PERSISTENT",
+      "symbol": "TATAELXSI.NS",
+      "clean_symbol": "TATAELXSI",
       "candles": [
         {
-          "time": "2026-09-09",
-          "open": 5490.0,
-          "high": 5490.0,
-          "low": 5372.5,
-          "close": 5419.0,
-          "volume": 599190
-        },
-        {
           "time": "2026-09-10",
-          "open": 5404.5,
-          "high": 5560.0,
-          "low": 5370.5,
-          "close": 5509.5,
-          "volume": 516940
+          "open": 3384.0,
+          "high": 3456.9,
+          "low": 3370.0,
+          "close": 3409.0,
+          "volume": 208936
         },
         {
           "time": "2026-09-11",
-          "open": 5469.0,
-          "high": 5545.5,
-          "low": 5444.5,
-          "close": 5516.0,
-          "volume": 335360
+          "open": 3400.2,
+          "high": 3411.0,
+          "low": 3373.7,
+          "close": 3383.0,
+          "volume": 112924
         },
         {
           "time": "2026-09-15",
-          "open": 5654.0,
-          "high": 5759.0,
-          "low": 5456.5,
-          "close": 5477.5,
-          "volume": 812335
+          "open": 3450.0,
+          "high": 3532.1,
+          "low": 3418.1,
+          "close": 3440.0,
+          "volume": 424602
         },
         {
           "time": "2026-09-16",
-          "open": 5522.0,
-          "high": 5529.5,
-          "low": 5390.5,
-          "close": 5440.0,
-          "volume": 412053
+          "open": 3434.0,
+          "high": 3441.9,
+          "low": 3355.1,
+          "close": 3373.0,
+          "volume": 185990
         },
         {
           "time": "2026-09-17",
-          "open": 5410.0,
-          "high": 5502.0,
-          "low": 5405.5,
-          "close": 5473.0,
-          "volume": 233465
+          "open": 3373.0,
+          "high": 3405.0,
+          "low": 3343.5,
+          "close": 3381.8,
+          "volume": 123676
         },
         {
           "time": "2026-09-18",
-          "open": 5476.0,
-          "high": 5500.0,
-          "low": 5389.0,
-          "close": 5416.0,
-          "volume": 494682
+          "open": 3399.0,
+          "high": 3399.0,
+          "low": 3266.7,
+          "close": 3266.7,
+          "volume": 297430
         },
         {
           "time": "2026-09-21",
-          "open": 5416.0,
-          "high": 5458.0,
-          "low": 5380.5,
-          "close": 5449.0,
-          "volume": 352582
+          "open": 3306.9,
+          "high": 3318.0,
+          "low": 3266.7,
+          "close": 3287.0,
+          "volume": 336930
         },
         {
           "time": "2026-09-22",
-          "open": 5454.5,
-          "high": 5463.0,
-          "low": 5359.0,
-          "close": 5366.0,
-          "volume": 350423
+          "open": 3295.0,
+          "high": 3295.0,
+          "low": 3200.0,
+          "close": 3220.0,
+          "volume": 523177
         },
         {
           "time": "2026-09-23",
-          "open": 5400.0,
-          "high": 5413.0,
-          "low": 5213.5,
-          "close": 5240.0,
-          "volume": 388889
+          "open": 3220.0,
+          "high": 3253.0,
+          "low": 3210.0,
+          "close": 3212.0,
+          "volume": 159930
         },
         {
           "time": "2026-09-24",
-          "open": 5188.0,
-          "high": 5345.0,
-          "low": 5188.0,
-          "close": 5277.0,
-          "volume": 411640
+          "open": 3212.0,
+          "high": 3235.0,
+          "low": 3169.0,
+          "close": 3183.8,
+          "volume": 220867
         },
         {
           "time": "2026-09-25",
-          "open": 5277.0,
-          "high": 5385.0,
-          "low": 5230.0,
-          "close": 5372.0,
-          "volume": 307915
+          "open": 3190.0,
+          "high": 3201.0,
+          "low": 3144.0,
+          "close": 3186.9,
+          "volume": 177199
         },
         {
           "time": "2026-09-28",
-          "open": 5372.0,
-          "high": 5377.5,
-          "low": 5285.0,
-          "close": 5328.5,
-          "volume": 335528
+          "open": 3190.0,
+          "high": 3212.6,
+          "low": 3161.7,
+          "close": 3191.0,
+          "volume": 162425
         },
         {
           "time": "2026-09-29",
-          "open": 5328.0,
-          "high": 5348.5,
-          "low": 5162.0,
-          "close": 5162.0,
-          "volume": 294063
+          "open": 3190.0,
+          "high": 3211.7,
+          "low": 3106.1,
+          "close": 3211.7,
+          "volume": 522063
         },
         {
           "time": "2026-09-30",
-          "open": 5200.0,
-          "high": 5397.0,
-          "low": 5200.0,
-          "close": 5279.0,
-          "volume": 611251
+          "open": 3150.0,
+          "high": 3203.0,
+          "low": 3085.0,
+          "close": 3088.9,
+          "volume": 356864
         },
         {
           "time": "2026-10-01",
-          "open": 5276.0,
-          "high": 5396.0,
-          "low": 5250.5,
-          "close": 5367.0,
-          "volume": 506268
+          "open": 3099.9,
+          "high": 3164.4,
+          "low": 3046.2,
+          "close": 3092.8,
+          "volume": 333513
         },
         {
           "time": "2026-10-05",
-          "open": 5448.0,
-          "high": 5620.0,
-          "low": 5387.5,
-          "close": 5530.0,
-          "volume": 768988
+          "open": 3130.5,
+          "high": 3148.4,
+          "low": 3070.1,
+          "close": 3105.0,
+          "volume": 237392
         },
         {
           "time": "2026-10-06",
-          "open": 5520.0,
-          "high": 5553.5,
-          "low": 5463.5,
-          "close": 5521.0,
-          "volume": 266663
+          "open": 3110.1,
+          "high": 3119.9,
+          "low": 3078.1,
+          "close": 3093.0,
+          "volume": 196732
         },
         {
           "time": "2026-10-07",
-          "open": 5513.5,
-          "high": 5529.0,
-          "low": 5447.5,
-          "close": 5507.0,
-          "volume": 298344
+          "open": 3100.0,
+          "high": 3134.0,
+          "low": 3077.3,
+          "close": 3082.5,
+          "volume": 178378
         },
         {
           "time": "2026-10-08",
-          "open": 5504.5,
-          "high": 5629.0,
-          "low": 5430.0,
-          "close": 5468.0,
-          "volume": 332743
+          "open": 3090.0,
+          "high": 3141.4,
+          "low": 2996.0,
+          "close": 2996.0,
+          "volume": 244061
         },
         {
           "time": "2026-10-09",
-          "open": 5499.0,
-          "high": 5789.0,
-          "low": 5499.0,
-          "close": 5770.0,
-          "volume": 773886
+          "open": 3014.9,
+          "high": 3165.0,
+          "low": 3010.6,
+          "close": 3130.0,
+          "volume": 627867
         },
         {
           "time": "2026-10-12",
-          "open": 5770.0,
-          "high": 5830.0,
-          "low": 5736.0,
-          "close": 5787.0,
-          "volume": 332431
+          "open": 3139.8,
+          "high": 3290.0,
+          "low": 3139.8,
+          "close": 3257.0,
+          "volume": 794936
         },
         {
           "time": "2026-10-13",
-          "open": 5801.0,
-          "high": 6008.5,
-          "low": 5787.0,
-          "close": 5988.0,
-          "volume": 1012839
+          "open": 3256.0,
+          "high": 3429.0,
+          "low": 3245.1,
+          "close": 3426.7,
+          "volume": 1037830
         },
         {
           "time": "2026-10-14",
-          "open": 5988.0,
-          "high": 6078.0,
-          "low": 5882.5,
-          "close": 5898.0,
-          "volume": 632681
+          "open": 3467.1,
+          "high": 3710.0,
+          "low": 3467.1,
+          "close": 3623.1,
+          "volume": 3980591
         },
         {
           "time": "2026-10-15",
-          "open": 5955.0,
-          "high": 6010.0,
-          "low": 5791.5,
-          "close": 5840.0,
-          "volume": 1334838
+          "open": 3649.0,
+          "high": 3717.0,
+          "low": 3633.9,
+          "close": 3700.0,
+          "volume": 1114438
         },
         {
           "time": "2026-10-16",
-          "open": 5600.0,
-          "high": 5755.0,
-          "low": 5492.0,
-          "close": 5741.0,
-          "volume": 2196570
+          "open": 3690.0,
+          "high": 3854.8,
+          "low": 3682.1,
+          "close": 3850.1,
+          "volume": 1323988
         },
         {
           "time": "2026-10-19",
-          "open": 5742.0,
-          "high": 5909.0,
-          "low": 5635.0,
-          "close": 5690.0,
-          "volume": 1277186
+          "open": 3858.0,
+          "high": 3867.2,
+          "low": 3765.3,
+          "close": 3790.0,
+          "volume": 477758
         },
         {
           "time": "2026-10-21",
-          "open": 5700.0,
-          "high": 5868.0,
-          "low": 5690.0,
-          "close": 5858.5,
-          "volume": 911865
+          "open": 3808.0,
+          "high": 3873.0,
+          "low": 3794.6,
+          "close": 3848.6,
+          "volume": 386322
         },
         {
           "time": "2026-10-22",
-          "open": 5820.0,
-          "high": 5906.5,
-          "low": 5733.5,
-          "close": 5740.5,
-          "volume": 738967
+          "open": 3845.7,
+          "high": 3899.0,
+          "low": 3813.8,
+          "close": 3846.8,
+          "volume": 501611
         },
         {
           "time": "2026-10-23",
-          "open": 5810.0,
-          "high": 5914.5,
-          "low": 5674.5,
-          "close": 5727.5,
-          "volume": 1173561
+          "open": 3880.2,
+          "high": 3915.0,
+          "low": 3692.8,
+          "close": 3700.0,
+          "volume": 368842
         },
         {
           "time": "2026-10-26",
-          "open": 5600.0,
-          "high": 5873.5,
-          "low": 5600.0,
-          "close": 5850.0,
-          "volume": 458956
+          "open": 3649.4,
+          "high": 3740.0,
+          "low": 3646.4,
+          "close": 3724.0,
+          "volume": 226493
         },
         {
           "time": "2026-10-27",
-          "open": 5800.0,
-          "high": 5861.0,
-          "low": 5690.0,
-          "close": 5832.5,
-          "volume": 930218
+          "open": 3724.0,
+          "high": 3769.7,
+          "low": 3671.0,
+          "close": 3723.4,
+          "volume": 285740
         },
         {
           "time": "2026-10-28",
-          "open": 5726.0,
-          "high": 5872.5,
-          "low": 5650.0,
-          "close": 5848.0,
-          "volume": 370086
+          "open": 3679.9,
+          "high": 3774.0,
+          "low": 3642.9,
+          "close": 3755.0,
+          "volume": 249486
         },
         {
           "time": "2026-10-29",
-          "open": 5845.0,
-          "high": 5905.5,
-          "low": 5800.0,
-          "close": 5880.0,
-          "volume": 450167
+          "open": 3755.0,
+          "high": 3838.1,
+          "low": 3747.7,
+          "close": 3804.0,
+          "volume": 161196
         },
         {
           "time": "2026-10-30",
-          "open": 5884.0,
-          "high": 6048.5,
-          "low": 5884.0,
-          "close": 6048.0,
-          "volume": 1108361
+          "open": 3809.0,
+          "high": 3848.4,
+          "low": 3777.2,
+          "close": 3790.0,
+          "volume": 203914
         },
         {
           "time": "2026-11-02",
-          "open": 6000.0,
-          "high": 6104.5,
-          "low": 5952.0,
-          "close": 6051.0,
-          "volume": 835738
+          "open": 3801.3,
+          "high": 3835.1,
+          "low": 3757.0,
+          "close": 3783.8,
+          "volume": 132993
         },
         {
           "time": "2026-11-03",
-          "open": 6089.0,
-          "high": 6135.0,
-          "low": 6055.0,
-          "close": 6097.0,
-          "volume": 388562
+          "open": 3800.0,
+          "high": 3835.8,
+          "low": 3708.0,
+          "close": 3716.8,
+          "volume": 172133
         },
         {
           "time": "2026-11-04",
-          "open": 6054.0,
-          "high": 6101.0,
-          "low": 5963.0,
-          "close": 6065.0,
-          "volume": 409225
+          "open": 3736.5,
+          "high": 3785.8,
+          "low": 3701.0,
+          "close": 3755.0,
+          "volume": 218257
         },
         {
           "time": "2026-11-05",
-          "open": 6070.0,
-          "high": 6209.0,
-          "low": 6070.0,
-          "close": 6109.5,
-          "volume": 608422
+          "open": 3803.4,
+          "high": 3953.0,
+          "low": 3795.0,
+          "close": 3920.0,
+          "volume": 447280
         },
         {
           "time": "2026-11-06",
-          "open": 6175.0,
-          "high": 6240.0,
-          "low": 6033.0,
-          "close": 6053.5,
-          "volume": 534110
+          "open": 3942.2,
+          "high": 3967.9,
+          "low": 3838.1,
+          "close": 3855.0,
+          "volume": 339824
         },
         {
           "time": "2026-11-09",
-          "open": 6000.0,
-          "high": 6040.0,
-          "low": 5910.0,
-          "close": 6040.0,
-          "volume": 481139
+          "open": 3870.0,
+          "high": 3906.9,
+          "low": 3794.0,
+          "close": 3889.9,
+          "volume": 194163
         },
         {
           "time": "2026-11-11",
-          "open": 6060.0,
-          "high": 6070.0,
-          "low": 5950.0,
-          "close": 5973.5,
-          "volume": 431913
+          "open": 3910.0,
+          "high": 3958.0,
+          "low": 3854.3,
+          "close": 3865.0,
+          "volume": 165829
         },
         {
           "time": "2026-11-12",
-          "open": 5950.0,
-          "high": 6045.5,
-          "low": 5894.0,
-          "close": 6030.0,
-          "volume": 392129
+          "open": 3865.0,
+          "high": 3901.1,
+          "low": 3823.3,
+          "close": 3862.0,
+          "volume": 137078
         },
         {
           "time": "2026-11-13",
-          "open": 6007.0,
-          "high": 6103.0,
-          "low": 5982.0,
-          "close": 6003.0,
-          "volume": 346539
+          "open": 3863.0,
+          "high": 3895.0,
+          "low": 3819.3,
+          "close": 3835.0,
+          "volume": 135388
         },
         {
           "time": "2026-11-16",
-          "open": 6005.0,
-          "high": 6102.5,
-          "low": 5940.0,
-          "close": 5978.5,
-          "volume": 291101
+          "open": 3836.9,
+          "high": 3872.1,
+          "low": 3717.1,
+          "close": 3750.0,
+          "volume": 161302
         },
         {
           "time": "2026-11-17",
-          "open": 5950.0,
-          "high": 6028.0,
-          "low": 5902.5,
-          "close": 5911.0,
-          "volume": 372327
+          "open": 3758.0,
+          "high": 3770.0,
+          "low": 3695.1,
+          "close": 3710.7,
+          "volume": 109382
         },
         {
           "time": "2026-11-18",
-          "open": 5900.0,
-          "high": 5910.0,
-          "low": 5820.0,
-          "close": 5857.0,
-          "volume": 266064
+          "open": 3714.0,
+          "high": 3722.3,
+          "low": 3656.0,
+          "close": 3670.0,
+          "volume": 103994
         },
         {
           "time": "2026-11-19",
-          "open": 5870.0,
-          "high": 5888.5,
-          "low": 5768.0,
-          "close": 5880.0,
-          "volume": 440032
+          "open": 3680.0,
+          "high": 3727.9,
+          "low": 3638.7,
+          "close": 3725.0,
+          "volume": 156144
         },
         {
           "time": "2026-11-20",
-          "open": 5851.5,
-          "high": 6215.0,
-          "low": 5831.0,
-          "close": 6124.0,
-          "volume": 1791480
+          "open": 3700.0,
+          "high": 3939.0,
+          "low": 3680.1,
+          "close": 3850.0,
+          "volume": 843476
         },
         {
           "time": "2026-11-23",
-          "open": 6159.5,
-          "high": 6339.5,
-          "low": 6136.0,
-          "close": 6282.5,
-          "volume": 1271394
+          "open": 3859.8,
+          "high": 3912.1,
+          "low": 3822.4,
+          "close": 3822.4,
+          "volume": 243795
         },
         {
           "time": "2026-11-25",
-          "open": 6339.5,
-          "high": 6420.5,
-          "low": 6120.0,
-          "close": 6120.0,
-          "volume": 476846
+          "open": 3876.4,
+          "high": 3917.8,
+          "low": 3811.0,
+          "close": 3819.4,
+          "volume": 136218
         },
         {
           "time": "2026-11-26",
-          "open": 6202.0,
-          "high": 6299.5,
-          "low": 6117.0,
-          "close": 6200.0,
-          "volume": 484479
+          "open": 3850.1,
+          "high": 3898.3,
+          "low": 3809.8,
+          "close": 3860.7,
+          "volume": 187767
         },
         {
           "time": "2026-11-27",
-          "open": 6200.0,
-          "high": 6320.0,
-          "low": 6173.0,
-          "close": 6320.0,
-          "volume": 539979
+          "open": 3860.7,
+          "high": 3947.0,
+          "low": 3812.1,
+          "close": 3877.3,
+          "volume": 310920
         },
         {
           "time": "2026-11-30",
-          "open": 6315.0,
-          "high": 6441.5,
-          "low": 6200.0,
-          "close": 6441.5,
-          "volume": 778963
+          "open": 3859.5,
+          "high": 3948.8,
+          "low": 3810.1,
+          "close": 3905.2,
+          "volume": 284336
         },
         {
           "time": "2026-12-01",
-          "open": 6350.0,
-          "high": 6350.0,
-          "low": 6217.5,
-          "close": 6290.0,
-          "volume": 421320
+          "open": 3940.1,
+          "high": 3942.9,
+          "low": 3842.6,
+          "close": 3870.0,
+          "volume": 225159
         },
         {
           "time": "2026-12-02",
-          "open": 6250.0,
-          "high": 6283.5,
-          "low": 6148.0,
-          "close": 6183.0,
-          "volume": 338446
+          "open": 3870.0,
+          "high": 3907.5,
+          "low": 3828.9,
+          "close": 3835.0,
+          "volume": 149706
         },
         {
           "time": "2026-12-03",
-          "open": 6201.5,
-          "high": 6256.5,
-          "low": 6100.5,
-          "close": 6148.0,
-          "volume": 217515
+          "open": 3877.0,
+          "high": 3892.4,
+          "low": 3740.0,
+          "close": 3744.0,
+          "volume": 158754
         },
         {
           "time": "2026-12-04",
-          "open": 6190.0,
-          "high": 6239.5,
-          "low": 6144.5,
-          "close": 6160.0,
-          "volume": 267175
+          "open": 3775.5,
+          "high": 3898.1,
+          "low": 3760.1,
+          "close": 3810.0,
+          "volume": 467175
         },
         {
           "time": "2026-12-07",
-          "open": 6204.5,
-          "high": 6451.0,
-          "low": 6191.0,
-          "close": 6401.0,
-          "volume": 941805
+          "open": 3812.0,
+          "high": 4155.0,
+          "low": 3812.0,
+          "close": 4071.0,
+          "volume": 3382710
+        },
+        {
+          "time": "2026-12-08",
+          "open": 4070.0,
+          "high": 4070.0,
+          "low": 3888.0,
+          "close": 3927.0,
+          "volume": 1149444
         },
         {
           "time": "2026-12-09",
-          "open": 6457.0,
-          "high": 6505.0,
-          "low": 6375.5,
-          "close": 6463.0,
-          "volume": 302602
+          "open": 3945.0,
+          "high": 4179.9,
+          "low": 3936.0,
+          "close": 4148.6,
+          "volume": 1643417
         }
       ],
-      "name": "Persistent Systems Ltd",
-      "sector": "IT & Software",
+      "name": "Tata Elxsi Ltd",
+      "sector": "Design & Tech",
       "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 AI & Digital Services",
-      "current_price": 6463.0,
-      "prev_close": 6401.0,
-      "day_change_pct": 0.97,
-      "52w_high": 6552.65,
-      "52w_low": 4229.81,
-      "pct_from_52w_high": -1.37,
-      "pct_from_52w_low": 52.8,
-      "sma_20": 6140.3,
-      "sma_50": 5889.85,
-      "sma_200": 5313.3,
-      "rsi_14": 64.5,
-      "macd_val": 124.71,
-      "macd_signal": 112.48,
-      "macd_hist": 12.23,
-      "vol_surge_ratio": 0.56,
-      "pe_ratio": 56.53,
-      "forward_pe": 36.73,
-      "peg_ratio": 2.24,
-      "pb_ratio": 11.87,
-      "roe": 22.9,
-      "profit_margins": 10.7,
-      "operating_margins": 14.8,
-      "debt_to_equity": 0.07,
+      "tracking_notes": "Nifty 250 Automotive ER&D",
+      "current_price": 4148.6,
+      "prev_close": 3927.0,
+      "day_change_pct": 5.64,
+      "52w_high": 5845.18,
+      "52w_low": 2996.0,
+      "pct_from_52w_high": -29.03,
+      "pct_from_52w_low": 38.47,
+      "sma_20": 3847.91,
+      "sma_50": 3657.91,
+      "sma_200": 3888.3,
+      "rsi_14": 65.1,
+      "macd_val": 78.06,
+      "macd_signal": 61.69,
+      "macd_hist": 16.37,
+      "vol_surge_ratio": 3.24,
+      "pe_ratio": 39.98,
+      "forward_pe": 29.27,
+      "peg_ratio": 4.82,
+      "pb_ratio": 8.87,
+      "roe": 23.9,
+      "profit_margins": 16.6,
+      "operating_margins": 20.9,
+      "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 30.3,
-      "earnings_growth_yoy": -26.3,
-      "q_sales_growth": 30.3,
-      "q_pat_growth": -26.3,
-      "free_cash_flow": 18411606016.0,
-      "target_mean_price": 5861.86,
-      "analyst_upside_pct": -9.3,
+      "rev_growth_yoy": 15.0,
+      "earnings_growth_yoy": 10.0,
+      "q_sales_growth": 15.0,
+      "q_pat_growth": 10.0,
+      "free_cash_flow": 7228850688.0,
+      "target_mean_price": 3564.93,
+      "analyst_upside_pct": -14.1,
       "recommendation_key": "Hold",
-      "dividend_yield": 56.0,
-      "promoter_holding": 31.7,
-      "institutional_holding": 46.2,
-      "public_holding": 22.1,
+      "dividend_yield": 184.0,
+      "promoter_holding": 44.9,
+      "institutional_holding": 14.5,
+      "public_holding": 40.6,
       "pledged_pct": 0.0,
       "is_20d_high_breakout": 0,
       "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 1,
+      "is_52w_high_breakout": 0,
       "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 6463.9,
-      "sell_trigger_level": 5756.46,
-      "dist_from_prev_close": 0.98,
+      "buy_trigger_level": 4163.31,
+      "sell_trigger_level": 3631.42,
+      "dist_from_prev_close": 6.02,
       "is_breakout_done_today": 1,
       "upcoming_event_str": "None",
       "strengths": [
-        "Strong YoY Sales Growth (+30.3%)",
-        "High Return on Equity (22.9% ROE)",
-        "Healthy Low Debt (D/E 0.07)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 0.6x Volume Surge"
+        "Strong YoY Sales Growth (+15.0%)",
+        "High Return on Equity (23.9% ROE)",
+        "Healthy Low Debt (D/E 0.05)",
+        "Trading Above 200-Day EMA Long-term Uptrend"
       ],
       "weaknesses": [
-        "Earnings De-growth YoY (-26.3%)"
+        "No Major Red Flags Detected"
       ],
-      "fundamental_score": 25.0,
-      "technical_score": 46.0,
-      "composite_score": 75,
-      "long_term_signal": "STRONG BUY",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 5987.8,
-      "swing_target_1": 7123.0,
-      "swing_target_2": 7571.8,
+      "fundamental_score": 31.0,
+      "technical_score": 39.0,
+      "composite_score": 74,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "BREAKOUT BUY",
+      "intraday_signal": "MOMENTUM SCALP BUY",
+      "swing_stoploss": 3851.88,
+      "swing_target_1": 4560.7,
+      "swing_target_2": 4840.94,
       "rationale": [
-        "YoY Revenue up 30.3%",
-        "Trading near 52-Week High",
+        "YoY Revenue up 15.0%",
         "Above 200-day EMA long-term uptrend"
       ],
       "corporate_actions": [
-        "Attractive Dividend Yield: 56.00%"
+        "Attractive Dividend Yield: 184.00%"
       ],
       "events": null,
       "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 6495.31,
-      "wyckoff_ice": 5756.46,
-      "wyckoff_breakout": 6508.3,
+      "wyckoff_creek": 4169.34,
+      "wyckoff_ice": 3631.42,
+      "wyckoff_breakout": 4177.68,
       "wyckoff_dist_to_breakout_pct": 0.7,
-      "wyckoff_stoploss": 5814.02,
-      "wyckoff_stoploss_pct": 10.04,
-      "wyckoff_target_1": 7234.16,
-      "wyckoff_target_2": 7973.01,
+      "wyckoff_stoploss": 3667.73,
+      "wyckoff_stoploss_pct": 11.59,
+      "wyckoff_target_1": 4707.26,
+      "wyckoff_target_2": 5245.18,
       "wyckoff_signal": "JAC BREAKOUT BUY",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b96495.31).",
-        "Volume surge 0.6x confirms institutional demand absorption.",
-        "Cause of 738.85 pts horizontal accumulation ready to unlock upward effect."
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b94169.34).",
+        "Volume surge 3.2x confirms institutional demand absorption.",
+        "Cause of 537.92 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -5725,31 +5142,31 @@ window.nifty250Data = {
           "open": 625.0,
           "high": 633.5,
           "low": 623.0,
-          "close": 626.2,
-          "volume": 81058
+          "close": 626.95,
+          "volume": 82222
         }
       ],
       "name": "Metropolis Healthcare",
       "sector": "Diagnostics",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Pathology Labs",
-      "current_price": 626.2,
+      "current_price": 626.95,
       "prev_close": 631.2,
-      "day_change_pct": -0.79,
+      "day_change_pct": -0.67,
       "52w_high": 638.0,
       "52w_low": 410.71,
-      "pct_from_52w_high": -1.85,
-      "pct_from_52w_low": 52.47,
-      "sma_20": 586.21,
-      "sma_50": 562.34,
+      "pct_from_52w_high": -1.73,
+      "pct_from_52w_low": 52.65,
+      "sma_20": 586.24,
+      "sma_50": 562.35,
       "sma_200": 533.27,
-      "rsi_14": 69.8,
-      "macd_val": 17.83,
-      "macd_signal": 12.47,
-      "macd_hist": 5.36,
+      "rsi_14": 70.3,
+      "macd_val": 17.89,
+      "macd_signal": 12.48,
+      "macd_hist": 5.41,
       "vol_surge_ratio": 0.24,
-      "pe_ratio": 58.09,
-      "forward_pe": 39.48,
+      "pe_ratio": 58.16,
+      "forward_pe": 39.52,
       "peg_ratio": 109.23,
       "pb_ratio": 7.9,
       "roe": 14.6,
@@ -5763,7 +5180,7 @@ window.nifty250Data = {
       "q_pat_growth": 42.2,
       "free_cash_flow": 3486545920.0,
       "target_mean_price": 683.0,
-      "analyst_upside_pct": 9.1,
+      "analyst_upside_pct": 8.9,
       "recommendation_key": "None",
       "dividend_yield": 32.0,
       "promoter_holding": 47.8,
@@ -5789,14 +5206,14 @@ window.nifty250Data = {
         "No Major Red Flags Detected"
       ],
       "fundamental_score": 32.0,
-      "technical_score": 32.0,
-      "composite_score": 71,
+      "technical_score": 34.0,
+      "composite_score": 73,
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 555.25,
-      "swing_target_1": 724.74,
-      "swing_target_2": 791.75,
+      "swing_stoploss": 555.81,
+      "swing_target_1": 725.75,
+      "swing_target_2": 792.94,
       "rationale": [
         "YoY Revenue up 15.8%",
         "YoY Profit up 42.2%",
@@ -5806,22 +5223,22 @@ window.nifty250Data = {
         "Attractive Dividend Yield: 32.00%"
       ],
       "events": null,
-      "wyckoff_phase": "Phase B",
+      "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_event": "Last Point of Support (LPS / Backup)",
       "wyckoff_creek": 639.28,
       "wyckoff_ice": 555.74,
-      "wyckoff_breakout": 639.28,
-      "wyckoff_dist_to_breakout_pct": 2.09,
-      "wyckoff_stoploss": 544.63,
-      "wyckoff_stoploss_pct": 13.03,
+      "wyckoff_breakout": 642.48,
+      "wyckoff_dist_to_breakout_pct": 2.48,
+      "wyckoff_stoploss": 566.85,
+      "wyckoff_stoploss_pct": 9.59,
       "wyckoff_target_1": 722.82,
       "wyckoff_target_2": 806.36,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_signal": "LPS PULLBACK BUY",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b9555.74 (Ice) to \u20b9639.28 (Creek).",
-        "Consolidation inside 83.54 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+        "Last Point of Support (LPS) successfully holding above Creek (\u20b9639.28).",
+        "Low-volume pullback demonstrates floating supply is exhausted.",
+        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -6305,33 +5722,33 @@ window.nifty250Data = {
           "open": 9698.0,
           "high": 9799.0,
           "low": 9654.5,
-          "close": 9737.0,
-          "volume": 83247
+          "close": 9749.5,
+          "volume": 89498
         }
       ],
       "name": "Oracle Financial Services",
       "sector": "Banking Software",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Core Banking Product",
-      "current_price": 9737.0,
+      "current_price": 9749.5,
       "prev_close": 9744.0,
-      "day_change_pct": -0.07,
+      "day_change_pct": 0.06,
       "52w_high": 12540.0,
       "52w_low": 6060.86,
-      "pct_from_52w_high": -22.35,
-      "pct_from_52w_low": 60.65,
-      "sma_20": 9706.83,
-      "sma_50": 10051.05,
-      "sma_200": 9673.3,
-      "rsi_14": 48.1,
-      "macd_val": -140.5,
-      "macd_signal": -182.55,
-      "macd_hist": 42.04,
-      "vol_surge_ratio": 0.47,
-      "pe_ratio": 23.85,
-      "forward_pe": 20.97,
+      "pct_from_52w_high": -22.25,
+      "pct_from_52w_low": 60.86,
+      "sma_20": 9707.45,
+      "sma_50": 10051.3,
+      "sma_200": 9673.36,
+      "rsi_14": 48.5,
+      "macd_val": -139.51,
+      "macd_signal": -182.35,
+      "macd_hist": 42.84,
+      "vol_surge_ratio": 0.51,
+      "pe_ratio": 23.88,
+      "forward_pe": 21.0,
       "peg_ratio": 1.75,
-      "pb_ratio": 11.03,
+      "pb_ratio": 11.04,
       "roe": 47.4,
       "profit_margins": 39.4,
       "operating_margins": 53.3,
@@ -6343,7 +5760,7 @@ window.nifty250Data = {
       "q_pat_growth": 28.5,
       "free_cash_flow": 35813498880.0,
       "target_mean_price": 13055.0,
-      "analyst_upside_pct": 34.1,
+      "analyst_upside_pct": 33.9,
       "recommendation_key": "None",
       "dividend_yield": 277.0,
       "promoter_holding": 72.3,
@@ -6374,9 +5791,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 9216.14,
-      "swing_target_1": 10460.42,
-      "swing_target_2": 10952.34,
+      "swing_stoploss": 9226.84,
+      "swing_target_1": 10475.41,
+      "swing_target_2": 10969.04,
       "rationale": [
         "YoY Profit up 28.5%",
         "Above 200-day EMA long-term uptrend"
@@ -6391,9 +5808,9 @@ window.nifty250Data = {
       "wyckoff_creek": 10242.94,
       "wyckoff_ice": 9182.1,
       "wyckoff_breakout": 10242.94,
-      "wyckoff_dist_to_breakout_pct": 5.2,
+      "wyckoff_dist_to_breakout_pct": 5.06,
       "wyckoff_stoploss": 8998.46,
-      "wyckoff_stoploss_pct": 7.58,
+      "wyckoff_stoploss_pct": 7.7,
       "wyckoff_target_1": 11303.78,
       "wyckoff_target_2": 12364.62,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -6884,30 +6301,30 @@ window.nifty250Data = {
           "open": 1203.0,
           "high": 1246.7,
           "low": 1187.5,
-          "close": 1206.3,
-          "volume": 3484221
+          "close": 1206.5,
+          "volume": 3579714
         }
       ],
       "name": "PB Fintech Ltd",
       "sector": "Insurtech",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Policybazaar Growth",
-      "current_price": 1206.3,
+      "current_price": 1206.5,
       "prev_close": 1209.0,
-      "day_change_pct": -0.22,
+      "day_change_pct": -0.21,
       "52w_high": 1964.2,
       "52w_low": 916.0,
-      "pct_from_52w_high": -38.59,
-      "pct_from_52w_low": 31.69,
-      "sma_20": 1111.42,
+      "pct_from_52w_high": -38.58,
+      "pct_from_52w_low": 31.71,
+      "sma_20": 1111.43,
       "sma_50": 1063.14,
       "sma_200": 1483.92,
       "rsi_14": 62.4,
-      "macd_val": 34.68,
+      "macd_val": 34.7,
       "macd_signal": 16.64,
-      "macd_hist": 18.04,
-      "vol_surge_ratio": 0.79,
-      "pe_ratio": 69.65,
+      "macd_hist": 18.05,
+      "vol_surge_ratio": 0.81,
+      "pe_ratio": 69.66,
       "forward_pe": 42.46,
       "peg_ratio": 0.93,
       "pb_ratio": 7.18,
@@ -6922,7 +6339,7 @@ window.nifty250Data = {
       "q_pat_growth": 42.9,
       "free_cash_flow": -1908662528.0,
       "target_mean_price": 1454.22,
-      "analyst_upside_pct": 20.6,
+      "analyst_upside_pct": 20.5,
       "recommendation_key": "Buy",
       "dividend_yield": 0.0,
       "promoter_holding": 19.7,
@@ -6952,9 +6369,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1015.08,
-      "swing_target_1": 1471.88,
-      "swing_target_2": 1652.48,
+      "swing_stoploss": 1015.25,
+      "swing_target_1": 1472.13,
+      "swing_target_2": 1652.76,
       "rationale": [
         "YoY Revenue up 35.0%",
         "YoY Profit up 42.9%"
@@ -6967,9 +6384,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1221.24,
       "wyckoff_ice": 939.42,
       "wyckoff_breakout": 1227.35,
-      "wyckoff_dist_to_breakout_pct": 1.75,
+      "wyckoff_dist_to_breakout_pct": 1.73,
       "wyckoff_stoploss": 958.21,
-      "wyckoff_stoploss_pct": 20.57,
+      "wyckoff_stoploss_pct": 20.58,
       "wyckoff_target_1": 1503.06,
       "wyckoff_target_2": 1784.88,
       "wyckoff_signal": "LPS PULLBACK BUY",
@@ -7460,31 +6877,31 @@ window.nifty250Data = {
           "open": 415.05,
           "high": 430.05,
           "low": 415.05,
-          "close": 428.0,
-          "volume": 1238744
+          "close": 427.0,
+          "volume": 1255662
         }
       ],
       "name": "Apollo Tyres Ltd",
       "sector": "Auto Tyres",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Commercial Vehicle Tyres",
-      "current_price": 428.0,
+      "current_price": 427.0,
       "prev_close": 415.65,
-      "day_change_pct": 2.97,
+      "day_change_pct": 2.73,
       "52w_high": 525.32,
       "52w_low": 363.22,
-      "pct_from_52w_high": -18.53,
-      "pct_from_52w_low": 17.83,
-      "sma_20": 421.22,
-      "sma_50": 408.44,
-      "sma_200": 419.46,
-      "rsi_14": 57.7,
-      "macd_val": 2.98,
-      "macd_signal": 3.83,
-      "macd_hist": -0.85,
-      "vol_surge_ratio": 1.36,
-      "pe_ratio": 15.54,
-      "forward_pe": 13.39,
+      "pct_from_52w_high": -18.72,
+      "pct_from_52w_low": 17.56,
+      "sma_20": 421.17,
+      "sma_50": 408.42,
+      "sma_200": 419.45,
+      "rsi_14": 57.2,
+      "macd_val": 2.9,
+      "macd_signal": 3.81,
+      "macd_hist": -0.91,
+      "vol_surge_ratio": 1.38,
+      "pe_ratio": 15.5,
+      "forward_pe": 13.38,
       "peg_ratio": 1.38,
       "pb_ratio": 1.54,
       "roe": 10.5,
@@ -7498,7 +6915,7 @@ window.nifty250Data = {
       "q_pat_growth": 13.5,
       "free_cash_flow": -7419635200.0,
       "target_mean_price": 499.4,
-      "analyst_upside_pct": 16.7,
+      "analyst_upside_pct": 17.0,
       "recommendation_key": "None",
       "dividend_yield": 144.0,
       "promoter_holding": 45.4,
@@ -7528,9 +6945,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 408.48,
-      "swing_target_1": 455.11,
-      "swing_target_2": 473.54,
+      "swing_stoploss": 407.65,
+      "swing_target_1": 453.87,
+      "swing_target_2": 472.14,
       "rationale": [
         "YoY Revenue up 16.6%",
         "YoY Profit up 13.5%",
@@ -7546,9 +6963,9 @@ window.nifty250Data = {
       "wyckoff_creek": 440.68,
       "wyckoff_ice": 407.18,
       "wyckoff_breakout": 440.68,
-      "wyckoff_dist_to_breakout_pct": 2.96,
+      "wyckoff_dist_to_breakout_pct": 3.2,
       "wyckoff_stoploss": 399.04,
-      "wyckoff_stoploss_pct": 6.77,
+      "wyckoff_stoploss_pct": 6.55,
       "wyckoff_target_1": 474.18,
       "wyckoff_target_2": 507.68,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -8039,33 +7456,33 @@ window.nifty250Data = {
           "open": 721.0,
           "high": 748.35,
           "low": 721.0,
-          "close": 735.6,
-          "volume": 1941923
+          "close": 736.05,
+          "volume": 1957083
         }
       ],
       "name": "Computer Age Management",
       "sector": "Fintech Depository",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Mutual Fund RTA",
-      "current_price": 735.6,
+      "current_price": 736.05,
       "prev_close": 724.0,
-      "day_change_pct": 1.6,
+      "day_change_pct": 1.66,
       "52w_high": 834.21,
       "52w_low": 603.67,
-      "pct_from_52w_high": -11.82,
-      "pct_from_52w_low": 21.85,
-      "sma_20": 728.41,
+      "pct_from_52w_high": -11.77,
+      "pct_from_52w_low": 21.93,
+      "sma_20": 728.43,
       "sma_50": 700.38,
-      "sma_200": 727.71,
-      "rsi_14": 56.1,
-      "macd_val": 7.68,
-      "macd_signal": 8.69,
-      "macd_hist": -1.02,
+      "sma_200": 727.72,
+      "rsi_14": 56.3,
+      "macd_val": 7.71,
+      "macd_signal": 8.7,
+      "macd_hist": -0.99,
       "vol_surge_ratio": 1.09,
-      "pe_ratio": 36.02,
-      "forward_pe": 29.08,
+      "pe_ratio": 36.05,
+      "forward_pe": 29.09,
       "peg_ratio": 2.39,
-      "pb_ratio": 12.66,
+      "pb_ratio": 12.67,
       "roe": 38.2,
       "profit_margins": 32.1,
       "operating_margins": 39.4,
@@ -8077,7 +7494,7 @@ window.nifty250Data = {
       "q_pat_growth": 14.1,
       "free_cash_flow": 2857695488.0,
       "target_mean_price": 874.33,
-      "analyst_upside_pct": 18.9,
+      "analyst_upside_pct": 18.8,
       "recommendation_key": "None",
       "dividend_yield": 182.0,
       "promoter_holding": 3.1,
@@ -8107,9 +7524,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 711.69,
-      "swing_target_1": 768.8,
-      "swing_target_2": 791.38,
+      "swing_stoploss": 712.07,
+      "swing_target_1": 769.35,
+      "swing_target_2": 792.0,
       "rationale": [
         "YoY Profit up 14.1%",
         "Above 200-day EMA long-term uptrend"
@@ -8124,9 +7541,9 @@ window.nifty250Data = {
       "wyckoff_creek": 773.54,
       "wyckoff_ice": 705.09,
       "wyckoff_breakout": 773.54,
-      "wyckoff_dist_to_breakout_pct": 5.16,
+      "wyckoff_dist_to_breakout_pct": 5.09,
       "wyckoff_stoploss": 690.99,
-      "wyckoff_stoploss_pct": 6.06,
+      "wyckoff_stoploss_pct": 6.12,
       "wyckoff_target_1": 841.99,
       "wyckoff_target_2": 910.44,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -8617,30 +8034,30 @@ window.nifty250Data = {
           "open": 212.2,
           "high": 214.95,
           "low": 210.5,
-          "close": 210.84,
-          "volume": 14407449
+          "close": 210.9,
+          "volume": 14604042
         }
       ],
       "name": "Union Bank of India",
       "sector": "Public Bank",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Public Credit Growth",
-      "current_price": 210.84,
+      "current_price": 210.9,
       "prev_close": 212.2,
-      "day_change_pct": -0.64,
+      "day_change_pct": -0.61,
       "52w_high": 219.72,
       "52w_low": 141.69,
-      "pct_from_52w_high": -4.04,
-      "pct_from_52w_low": 48.8,
+      "pct_from_52w_high": -4.01,
+      "pct_from_52w_low": 48.85,
       "sma_20": 209.82,
-      "sma_50": 190.79,
+      "sma_50": 190.8,
       "sma_200": 177.83,
       "rsi_14": 58.9,
-      "macd_val": 5.65,
+      "macd_val": 5.66,
       "macd_signal": 6.75,
       "macd_hist": -1.09,
-      "vol_surge_ratio": 0.86,
-      "pe_ratio": 7.2,
+      "vol_surge_ratio": 0.87,
+      "pe_ratio": 7.32,
       "forward_pe": 7.33,
       "peg_ratio": 0.23,
       "pb_ratio": 1.13,
@@ -8686,9 +8103,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 202.91,
-      "swing_target_1": 221.85,
-      "swing_target_2": 229.34,
+      "swing_stoploss": 202.97,
+      "swing_target_1": 221.91,
+      "swing_target_2": 229.39,
       "rationale": [
         "YoY Revenue up 15.6%",
         "YoY Profit up 29.3%",
@@ -8704,15 +8121,593 @@ window.nifty250Data = {
       "wyckoff_creek": 220.16,
       "wyckoff_ice": 186.43,
       "wyckoff_breakout": 220.16,
-      "wyckoff_dist_to_breakout_pct": 4.42,
+      "wyckoff_dist_to_breakout_pct": 4.39,
       "wyckoff_stoploss": 182.7,
-      "wyckoff_stoploss_pct": 13.35,
+      "wyckoff_stoploss_pct": 13.37,
       "wyckoff_target_1": 253.89,
       "wyckoff_target_2": 287.62,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b9186.43 (Ice) to \u20b9220.16 (Creek).",
         "Consolidation inside 33.73 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "KEI.NS",
+      "clean_symbol": "KEI",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 4679.5,
+          "high": 4686.0,
+          "low": 4580.0,
+          "close": 4640.0,
+          "volume": 999943
+        },
+        {
+          "time": "2026-09-11",
+          "open": 4599.0,
+          "high": 4599.0,
+          "low": 4447.0,
+          "close": 4578.0,
+          "volume": 1138228
+        },
+        {
+          "time": "2026-09-15",
+          "open": 4570.0,
+          "high": 4574.5,
+          "low": 4449.0,
+          "close": 4500.0,
+          "volume": 371320
+        },
+        {
+          "time": "2026-09-16",
+          "open": 4484.0,
+          "high": 4544.5,
+          "low": 4468.0,
+          "close": 4506.0,
+          "volume": 306662
+        },
+        {
+          "time": "2026-09-17",
+          "open": 4498.0,
+          "high": 4561.0,
+          "low": 4463.5,
+          "close": 4560.0,
+          "volume": 218838
+        },
+        {
+          "time": "2026-09-18",
+          "open": 4560.0,
+          "high": 4650.0,
+          "low": 4532.0,
+          "close": 4650.0,
+          "volume": 573397
+        },
+        {
+          "time": "2026-09-21",
+          "open": 4619.5,
+          "high": 4630.0,
+          "low": 4586.5,
+          "close": 4596.0,
+          "volume": 221739
+        },
+        {
+          "time": "2026-09-22",
+          "open": 4648.0,
+          "high": 4657.0,
+          "low": 4548.0,
+          "close": 4575.0,
+          "volume": 182004
+        },
+        {
+          "time": "2026-09-23",
+          "open": 4575.0,
+          "high": 4760.0,
+          "low": 4574.0,
+          "close": 4722.5,
+          "volume": 808984
+        },
+        {
+          "time": "2026-09-24",
+          "open": 4700.0,
+          "high": 4706.5,
+          "low": 4627.0,
+          "close": 4636.5,
+          "volume": 224864
+        },
+        {
+          "time": "2026-09-25",
+          "open": 4636.5,
+          "high": 4712.5,
+          "low": 4624.0,
+          "close": 4673.5,
+          "volume": 140880
+        },
+        {
+          "time": "2026-09-28",
+          "open": 4653.0,
+          "high": 4668.5,
+          "low": 4510.5,
+          "close": 4516.0,
+          "volume": 219657
+        },
+        {
+          "time": "2026-09-29",
+          "open": 4500.0,
+          "high": 4521.0,
+          "low": 4457.5,
+          "close": 4461.0,
+          "volume": 622806
+        },
+        {
+          "time": "2026-09-30",
+          "open": 4504.5,
+          "high": 4536.5,
+          "low": 4450.0,
+          "close": 4455.0,
+          "volume": 182773
+        },
+        {
+          "time": "2026-10-01",
+          "open": 4455.0,
+          "high": 4558.0,
+          "low": 4424.2,
+          "close": 4502.0,
+          "volume": 320912
+        },
+        {
+          "time": "2026-10-05",
+          "open": 4539.0,
+          "high": 4652.8,
+          "low": 4510.0,
+          "close": 4638.2,
+          "volume": 275897
+        },
+        {
+          "time": "2026-10-06",
+          "open": 4626.2,
+          "high": 4639.0,
+          "low": 4557.4,
+          "close": 4557.4,
+          "volume": 413199
+        },
+        {
+          "time": "2026-10-07",
+          "open": 4560.2,
+          "high": 4688.9,
+          "low": 4495.0,
+          "close": 4677.7,
+          "volume": 220874
+        },
+        {
+          "time": "2026-10-08",
+          "open": 4668.0,
+          "high": 4728.0,
+          "low": 4578.0,
+          "close": 4580.0,
+          "volume": 176120
+        },
+        {
+          "time": "2026-10-09",
+          "open": 4610.0,
+          "high": 4626.9,
+          "low": 4534.9,
+          "close": 4585.0,
+          "volume": 172610
+        },
+        {
+          "time": "2026-10-12",
+          "open": 4626.5,
+          "high": 4705.0,
+          "low": 4608.0,
+          "close": 4654.2,
+          "volume": 230372
+        },
+        {
+          "time": "2026-10-13",
+          "open": 4650.0,
+          "high": 4650.0,
+          "low": 4502.2,
+          "close": 4640.6,
+          "volume": 335894
+        },
+        {
+          "time": "2026-10-14",
+          "open": 4658.2,
+          "high": 4705.0,
+          "low": 4549.3,
+          "close": 4648.0,
+          "volume": 265619
+        },
+        {
+          "time": "2026-10-15",
+          "open": 4641.6,
+          "high": 4754.9,
+          "low": 4540.8,
+          "close": 4571.2,
+          "volume": 375929
+        },
+        {
+          "time": "2026-10-16",
+          "open": 4610.1,
+          "high": 4642.4,
+          "low": 4480.0,
+          "close": 4482.3,
+          "volume": 280885
+        },
+        {
+          "time": "2026-10-19",
+          "open": 4494.0,
+          "high": 4520.5,
+          "low": 4420.6,
+          "close": 4442.0,
+          "volume": 210454
+        },
+        {
+          "time": "2026-10-21",
+          "open": 4454.0,
+          "high": 4454.0,
+          "low": 4218.1,
+          "close": 4230.4,
+          "volume": 258447
+        },
+        {
+          "time": "2026-10-22",
+          "open": 4099.8,
+          "high": 4099.8,
+          "low": 3744.8,
+          "close": 3873.0,
+          "volume": 3434360
+        },
+        {
+          "time": "2026-10-23",
+          "open": 3904.3,
+          "high": 3918.5,
+          "low": 3666.1,
+          "close": 3725.0,
+          "volume": 831153
+        },
+        {
+          "time": "2026-10-26",
+          "open": 3720.0,
+          "high": 3912.0,
+          "low": 3685.2,
+          "close": 3899.5,
+          "volume": 943498
+        },
+        {
+          "time": "2026-10-27",
+          "open": 3899.5,
+          "high": 3963.5,
+          "low": 3870.5,
+          "close": 3870.5,
+          "volume": 793642
+        },
+        {
+          "time": "2026-10-28",
+          "open": 3869.0,
+          "high": 3926.0,
+          "low": 3844.7,
+          "close": 3856.0,
+          "volume": 260887
+        },
+        {
+          "time": "2026-10-29",
+          "open": 3851.0,
+          "high": 3892.0,
+          "low": 3808.1,
+          "close": 3830.8,
+          "volume": 596112
+        },
+        {
+          "time": "2026-10-30",
+          "open": 3844.0,
+          "high": 3844.0,
+          "low": 3750.2,
+          "close": 3770.0,
+          "volume": 302483
+        },
+        {
+          "time": "2026-11-02",
+          "open": 3771.0,
+          "high": 3880.0,
+          "low": 3750.0,
+          "close": 3855.4,
+          "volume": 513731
+        },
+        {
+          "time": "2026-11-03",
+          "open": 3875.1,
+          "high": 3948.1,
+          "low": 3840.0,
+          "close": 3881.4,
+          "volume": 385090
+        },
+        {
+          "time": "2026-11-04",
+          "open": 3894.9,
+          "high": 3996.4,
+          "low": 3835.7,
+          "close": 3996.4,
+          "volume": 315421
+        },
+        {
+          "time": "2026-11-05",
+          "open": 4048.0,
+          "high": 4108.5,
+          "low": 3984.8,
+          "close": 4061.1,
+          "volume": 853685
+        },
+        {
+          "time": "2026-11-06",
+          "open": 4008.2,
+          "high": 4014.3,
+          "low": 3850.1,
+          "close": 3988.0,
+          "volume": 572963
+        },
+        {
+          "time": "2026-11-09",
+          "open": 4041.9,
+          "high": 4059.3,
+          "low": 3982.5,
+          "close": 4002.7,
+          "volume": 216244
+        },
+        {
+          "time": "2026-11-11",
+          "open": 4082.7,
+          "high": 4084.9,
+          "low": 4003.0,
+          "close": 4006.4,
+          "volume": 223030
+        },
+        {
+          "time": "2026-11-12",
+          "open": 4039.9,
+          "high": 4214.0,
+          "low": 3993.6,
+          "close": 4135.7,
+          "volume": 634583
+        },
+        {
+          "time": "2026-11-13",
+          "open": 4135.7,
+          "high": 4177.0,
+          "low": 4040.0,
+          "close": 4040.0,
+          "volume": 308299
+        },
+        {
+          "time": "2026-11-16",
+          "open": 4080.0,
+          "high": 4088.2,
+          "low": 3990.0,
+          "close": 4020.0,
+          "volume": 165732
+        },
+        {
+          "time": "2026-11-17",
+          "open": 4000.0,
+          "high": 4020.0,
+          "low": 3835.3,
+          "close": 3851.0,
+          "volume": 782269
+        },
+        {
+          "time": "2026-11-18",
+          "open": 3823.5,
+          "high": 3838.0,
+          "low": 3713.4,
+          "close": 3725.0,
+          "volume": 611535
+        },
+        {
+          "time": "2026-11-19",
+          "open": 3690.0,
+          "high": 3835.0,
+          "low": 3653.1,
+          "close": 3826.2,
+          "volume": 393563
+        },
+        {
+          "time": "2026-11-20",
+          "open": 3795.1,
+          "high": 3834.9,
+          "low": 3686.1,
+          "close": 3828.1,
+          "volume": 332845
+        },
+        {
+          "time": "2026-11-23",
+          "open": 3828.1,
+          "high": 3854.7,
+          "low": 3775.5,
+          "close": 3800.6,
+          "volume": 528922
+        },
+        {
+          "time": "2026-11-25",
+          "open": 3847.0,
+          "high": 3847.0,
+          "low": 3646.7,
+          "close": 3652.0,
+          "volume": 496577
+        },
+        {
+          "time": "2026-11-26",
+          "open": 3689.0,
+          "high": 3806.9,
+          "low": 3634.1,
+          "close": 3646.0,
+          "volume": 794165
+        },
+        {
+          "time": "2026-11-27",
+          "open": 3686.0,
+          "high": 3797.9,
+          "low": 3686.0,
+          "close": 3753.9,
+          "volume": 729887
+        },
+        {
+          "time": "2026-11-30",
+          "open": 3769.1,
+          "high": 3793.1,
+          "low": 3740.0,
+          "close": 3770.0,
+          "volume": 459772
+        },
+        {
+          "time": "2026-12-01",
+          "open": 3757.0,
+          "high": 3786.0,
+          "low": 3668.0,
+          "close": 3755.6,
+          "volume": 675309
+        },
+        {
+          "time": "2026-12-02",
+          "open": 3755.4,
+          "high": 3847.0,
+          "low": 3740.6,
+          "close": 3763.2,
+          "volume": 378673
+        },
+        {
+          "time": "2026-12-03",
+          "open": 3801.0,
+          "high": 3869.5,
+          "low": 3730.0,
+          "close": 3741.0,
+          "volume": 413001
+        },
+        {
+          "time": "2026-12-04",
+          "open": 3739.0,
+          "high": 3739.0,
+          "low": 3659.7,
+          "close": 3685.0,
+          "volume": 783140
+        },
+        {
+          "time": "2026-12-07",
+          "open": 3685.0,
+          "high": 3723.6,
+          "low": 3626.0,
+          "close": 3716.6,
+          "volume": 593751
+        },
+        {
+          "time": "2026-12-08",
+          "open": 3720.0,
+          "high": 3990.0,
+          "low": 3717.1,
+          "close": 3895.0,
+          "volume": 916711
+        },
+        {
+          "time": "2026-12-09",
+          "open": 3890.1,
+          "high": 3937.9,
+          "low": 3818.0,
+          "close": 3834.6,
+          "volume": 261340
+        }
+      ],
+      "name": "KEI Industries Ltd",
+      "sector": "Cables & Wires",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Power Capex",
+      "current_price": 3834.6,
+      "prev_close": 3895.0,
+      "day_change_pct": -1.55,
+      "52w_high": 5899.0,
+      "52w_low": 3626.0,
+      "pct_from_52w_high": -35.0,
+      "pct_from_52w_low": 5.75,
+      "sma_20": 3822.3,
+      "sma_50": 4087.4,
+      "sma_200": 4765.97,
+      "rsi_14": 47.1,
+      "macd_val": -85.8,
+      "macd_signal": -115.47,
+      "macd_hist": 29.66,
+      "vol_surge_ratio": 0.5,
+      "pe_ratio": 34.74,
+      "forward_pe": 27.19,
+      "peg_ratio": 1.32,
+      "pb_ratio": 5.5,
+      "roe": 15.8,
+      "profit_margins": 7.9,
+      "operating_margins": 9.9,
+      "debt_to_equity": 0.05,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 39.4,
+      "earnings_growth_yoy": 28.9,
+      "q_sales_growth": 39.4,
+      "q_pat_growth": 28.9,
+      "free_cash_flow": -12309579776.0,
+      "target_mean_price": 5067.17,
+      "analyst_upside_pct": 32.1,
+      "recommendation_key": "Buy",
+      "dividend_yield": 12.0,
+      "promoter_holding": 36.0,
+      "institutional_holding": 43.9,
+      "public_holding": 20.1,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 4222.43,
+      "sell_trigger_level": 3618.75,
+      "dist_from_prev_close": 8.41,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+39.4%)",
+        "Robust YoY Profit Expansion (+28.9%)",
+        "Healthy Low Debt (D/E 0.05)"
+      ],
+      "weaknesses": [
+        "Trading Below 200-Day EMA Trendline"
+      ],
+      "fundamental_score": 32.0,
+      "technical_score": 20.0,
+      "composite_score": 67,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 3647.68,
+      "swing_target_1": 4094.21,
+      "swing_target_2": 4270.75,
+      "rationale": [
+        "YoY Revenue up 39.4%",
+        "YoY Profit up 28.9%"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 12.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase B",
+      "wyckoff_structure": "Distribution",
+      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_creek": 4222.43,
+      "wyckoff_ice": 3618.75,
+      "wyckoff_breakout": 4222.43,
+      "wyckoff_dist_to_breakout_pct": 10.11,
+      "wyckoff_stoploss": 3546.38,
+      "wyckoff_stoploss_pct": 7.52,
+      "wyckoff_target_1": 4826.11,
+      "wyckoff_target_2": 5429.79,
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_rationale": [
+        "Phase B Cause Building inside Trading Range: \u20b93618.75 (Ice) to \u20b94222.43 (Creek).",
+        "Consolidation inside 603.68 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     }
@@ -9198,32 +9193,32 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 321.5,
           "high": 324.8,
-          "low": 319.75,
-          "close": 319.9,
-          "volume": 3884741
+          "low": 319.4,
+          "close": 319.8,
+          "volume": 4052668
         }
       ],
       "name": "Power Finance Corp",
       "sector": "Power Finance",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Power Capex Lender",
-      "current_price": 319.9,
+      "current_price": 319.8,
       "prev_close": 321.1,
-      "day_change_pct": -0.37,
+      "day_change_pct": -0.4,
       "52w_high": 470.95,
       "52w_low": 306.48,
-      "pct_from_52w_high": -32.07,
-      "pct_from_52w_low": 4.38,
-      "sma_20": 328.46,
-      "sma_50": 324.99,
+      "pct_from_52w_high": -32.09,
+      "pct_from_52w_low": 4.35,
+      "sma_20": 328.45,
+      "sma_50": 324.98,
       "sma_200": 380.01,
-      "rsi_14": 44.3,
+      "rsi_14": 44.2,
       "macd_val": -1.33,
       "macd_signal": -0.25,
-      "macd_hist": -1.08,
-      "vol_surge_ratio": 0.58,
-      "pe_ratio": 4.06,
-      "forward_pe": 4.1,
+      "macd_hist": -1.09,
+      "vol_surge_ratio": 0.6,
+      "pe_ratio": 4.05,
+      "forward_pe": 4.09,
       "peg_ratio": 0.27,
       "pb_ratio": 0.72,
       "roe": 18.7,
@@ -9267,9 +9262,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 304.6,
-      "swing_target_1": 341.15,
-      "swing_target_2": 355.6,
+      "swing_stoploss": 304.47,
+      "swing_target_1": 341.09,
+      "swing_target_2": 355.56,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -9281,17 +9276,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 344.05,
-      "wyckoff_ice": 313.5,
+      "wyckoff_ice": 313.4,
       "wyckoff_breakout": 344.05,
-      "wyckoff_dist_to_breakout_pct": 7.55,
-      "wyckoff_stoploss": 307.23,
+      "wyckoff_dist_to_breakout_pct": 7.58,
+      "wyckoff_stoploss": 307.13,
       "wyckoff_stoploss_pct": 3.96,
-      "wyckoff_target_1": 374.6,
-      "wyckoff_target_2": 405.15,
+      "wyckoff_target_1": 374.7,
+      "wyckoff_target_2": 405.35,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b9313.5 (Ice) to \u20b9344.05 (Creek).",
-        "Consolidation inside 30.55 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b9313.4 (Ice) to \u20b9344.05 (Creek).",
+        "Consolidation inside 30.65 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -9776,30 +9771,30 @@ window.nifty250Data = {
           "open": 68.9,
           "high": 69.12,
           "low": 68.4,
-          "close": 68.58,
-          "volume": 2057928
+          "close": 68.6,
+          "volume": 2090254
         }
       ],
       "name": "Zee Entertainment Enterprises",
       "sector": "Media & Entertainment",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 TV & OTT Media",
-      "current_price": 68.58,
+      "current_price": 68.6,
       "prev_close": 68.75,
-      "day_change_pct": -0.25,
+      "day_change_pct": -0.22,
       "52w_high": 115.59,
       "52w_low": 60.6,
-      "pct_from_52w_high": -40.67,
-      "pct_from_52w_low": 13.17,
-      "sma_20": 69.48,
+      "pct_from_52w_high": -40.65,
+      "pct_from_52w_low": 13.2,
+      "sma_20": 69.49,
       "sma_50": 69.82,
       "sma_200": 85.57,
-      "rsi_14": 47.9,
+      "rsi_14": 48.0,
       "macd_val": -0.63,
       "macd_signal": -0.82,
       "macd_hist": 0.18,
       "vol_surge_ratio": 0.13,
-      "pe_ratio": 36.67,
+      "pe_ratio": 37.49,
       "forward_pe": 9.97,
       "peg_ratio": 0.41,
       "pb_ratio": 0.53,
@@ -9844,9 +9839,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 63.83,
-      "swing_target_1": 75.17,
-      "swing_target_2": 79.65,
+      "swing_stoploss": 63.85,
+      "swing_target_1": 75.19,
+      "swing_target_2": 79.67,
       "rationale": [
         "YoY Revenue up 13.0%"
       ],
@@ -9855,14 +9850,14 @@ window.nifty250Data = {
       ],
       "events": null,
       "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Distribution",
+      "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 76.3,
       "wyckoff_ice": 64.71,
       "wyckoff_breakout": 76.3,
-      "wyckoff_dist_to_breakout_pct": 11.26,
+      "wyckoff_dist_to_breakout_pct": 11.22,
       "wyckoff_stoploss": 63.42,
-      "wyckoff_stoploss_pct": 7.52,
+      "wyckoff_stoploss_pct": 7.55,
       "wyckoff_target_1": 87.89,
       "wyckoff_target_2": 99.48,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -10353,33 +10348,33 @@ window.nifty250Data = {
           "open": 187.86,
           "high": 191.41,
           "low": 186.69,
-          "close": 188.28,
-          "volume": 3989895
+          "close": 188.06,
+          "volume": 4036489
         }
       ],
       "name": "Rail Vikas Nigam Ltd",
       "sector": "Rail Infra",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Railway Capex",
-      "current_price": 188.28,
+      "current_price": 188.06,
       "prev_close": 187.85,
-      "day_change_pct": 0.23,
+      "day_change_pct": 0.11,
       "52w_high": 398.2,
       "52w_low": 177.86,
-      "pct_from_52w_high": -52.72,
-      "pct_from_52w_low": 5.86,
-      "sma_20": 191.64,
+      "pct_from_52w_high": -52.77,
+      "pct_from_52w_low": 5.73,
+      "sma_20": 191.63,
       "sma_50": 192.14,
-      "sma_200": 237.01,
-      "rsi_14": 46.8,
-      "macd_val": -1.8,
+      "sma_200": 237.0,
+      "rsi_14": 46.5,
+      "macd_val": -1.82,
       "macd_signal": -1.65,
-      "macd_hist": -0.15,
+      "macd_hist": -0.17,
       "vol_surge_ratio": 0.46,
-      "pe_ratio": 42.69,
-      "forward_pe": 36.92,
+      "pe_ratio": 42.64,
+      "forward_pe": 36.87,
       "peg_ratio": 7.05,
-      "pb_ratio": 3.87,
+      "pb_ratio": 3.99,
       "roe": 9.3,
       "profit_margins": 4.5,
       "operating_margins": 4.5,
@@ -10391,7 +10386,7 @@ window.nifty250Data = {
       "q_pat_growth": 9.1,
       "free_cash_flow": -10353787904.0,
       "target_mean_price": 191.5,
-      "analyst_upside_pct": 1.7,
+      "analyst_upside_pct": 1.8,
       "recommendation_key": "None",
       "dividend_yield": 92.0,
       "promoter_holding": 72.8,
@@ -10420,9 +10415,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 180.44,
-      "swing_target_1": 199.17,
-      "swing_target_2": 206.58,
+      "swing_stoploss": 180.21,
+      "swing_target_1": 198.96,
+      "swing_target_2": 206.37,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -10436,9 +10431,9 @@ window.nifty250Data = {
       "wyckoff_creek": 220.76,
       "wyckoff_ice": 183.63,
       "wyckoff_breakout": 220.76,
-      "wyckoff_dist_to_breakout_pct": 17.25,
+      "wyckoff_dist_to_breakout_pct": 17.39,
       "wyckoff_stoploss": 179.96,
-      "wyckoff_stoploss_pct": 4.42,
+      "wyckoff_stoploss_pct": 4.31,
       "wyckoff_target_1": 257.89,
       "wyckoff_target_2": 295.02,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -10928,34 +10923,34 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 2764.0,
           "high": 2766.8,
-          "low": 2725.5,
-          "close": 2727.0,
-          "volume": 300579
+          "low": 2717.0,
+          "close": 2720.2,
+          "volume": 323187
         }
       ],
       "name": "Kaynes Technology India",
       "sector": "Electronics & Defense",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Semiconductor & Defense EMS",
-      "current_price": 2727.0,
+      "current_price": 2720.2,
       "prev_close": 2743.0,
-      "day_change_pct": -0.58,
+      "day_change_pct": -0.83,
       "52w_high": 4538.6,
       "52w_low": 2672.4,
-      "pct_from_52w_high": -39.92,
-      "pct_from_52w_low": 2.04,
-      "sma_20": 2889.74,
-      "sma_50": 3142.43,
-      "sma_200": 3494.25,
-      "rsi_14": 38.9,
-      "macd_val": -130.19,
-      "macd_signal": -135.57,
-      "macd_hist": 5.38,
-      "vol_surge_ratio": 0.16,
-      "pe_ratio": 71.16,
-      "forward_pe": 37.98,
+      "pct_from_52w_high": -40.07,
+      "pct_from_52w_low": 1.79,
+      "sma_20": 2889.4,
+      "sma_50": 3142.29,
+      "sma_200": 3494.22,
+      "rsi_14": 38.6,
+      "macd_val": -130.73,
+      "macd_signal": -135.68,
+      "macd_hist": 4.95,
+      "vol_surge_ratio": 0.17,
+      "pe_ratio": 70.2,
+      "forward_pe": 37.89,
       "peg_ratio": 3.7,
-      "pb_ratio": 3.71,
+      "pb_ratio": 3.7,
       "roe": 5.6,
       "profit_margins": 7.1,
       "operating_margins": 11.4,
@@ -10967,7 +10962,7 @@ window.nifty250Data = {
       "q_pat_growth": -63.6,
       "free_cash_flow": -26441375744.0,
       "target_mean_price": 3160.57,
-      "analyst_upside_pct": 15.9,
+      "analyst_upside_pct": 16.2,
       "recommendation_key": "Hold",
       "dividend_yield": 0.0,
       "promoter_holding": 54.9,
@@ -10997,9 +10992,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "STOPLOSS / SELL",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2511.71,
-      "swing_target_1": 3026.02,
-      "swing_target_2": 3229.35,
+      "swing_stoploss": 2504.15,
+      "swing_target_1": 3020.27,
+      "swing_target_2": 3224.31,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -11009,17 +11004,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 3506.0,
-      "wyckoff_ice": 2667.06,
+      "wyckoff_ice": 2665.8,
       "wyckoff_breakout": 3506.0,
-      "wyckoff_dist_to_breakout_pct": 28.57,
-      "wyckoff_stoploss": 2613.72,
-      "wyckoff_stoploss_pct": 4.15,
-      "wyckoff_target_1": 4344.94,
-      "wyckoff_target_2": 5183.88,
+      "wyckoff_dist_to_breakout_pct": 28.89,
+      "wyckoff_stoploss": 2612.48,
+      "wyckoff_stoploss_pct": 3.96,
+      "wyckoff_target_1": 4346.2,
+      "wyckoff_target_2": 5186.4,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b92667.06 (Ice) to \u20b93506.0 (Creek).",
-        "Consolidation inside 838.94 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b92665.8 (Ice) to \u20b93506.0 (Creek).",
+        "Consolidation inside 840.2 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -11503,9 +11498,9 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 295.75,
           "high": 297.5,
-          "low": 291.35,
+          "low": 291.2,
           "close": 291.5,
-          "volume": 1460535
+          "volume": 1526602
         }
       ],
       "name": "REC Ltd",
@@ -11526,7 +11521,7 @@ window.nifty250Data = {
       "macd_val": -0.72,
       "macd_signal": -0.29,
       "macd_hist": -0.44,
-      "vol_surge_ratio": 0.42,
+      "vol_surge_ratio": 0.44,
       "pe_ratio": 5.1,
       "forward_pe": 4.56,
       "peg_ratio": 0.51,
@@ -12084,33 +12079,33 @@ window.nifty250Data = {
           "open": 2458.6,
           "high": 2531.6,
           "low": 2444.8,
-          "close": 2525.3,
-          "volume": 625661
+          "close": 2523.5,
+          "volume": 642723
         }
       ],
       "name": "Mphasis Ltd",
       "sector": "IT Services",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 US Banking Tech",
-      "current_price": 2525.3,
+      "current_price": 2523.5,
       "prev_close": 2458.6,
-      "day_change_pct": 2.71,
+      "day_change_pct": 2.64,
       "52w_high": 2897.32,
       "52w_low": 1960.44,
-      "pct_from_52w_high": -12.84,
-      "pct_from_52w_low": 28.81,
-      "sma_20": 2440.35,
-      "sma_50": 2429.62,
-      "sma_200": 2306.77,
-      "rsi_14": 56.5,
-      "macd_val": 3.56,
-      "macd_signal": -0.33,
-      "macd_hist": 3.89,
-      "vol_surge_ratio": 0.97,
-      "pe_ratio": 24.31,
-      "forward_pe": 19.6,
+      "pct_from_52w_high": -12.9,
+      "pct_from_52w_low": 28.72,
+      "sma_20": 2440.26,
+      "sma_50": 2429.59,
+      "sma_200": 2306.76,
+      "rsi_14": 56.4,
+      "macd_val": 3.42,
+      "macd_signal": -0.36,
+      "macd_hist": 3.78,
+      "vol_surge_ratio": 0.99,
+      "pe_ratio": 24.3,
+      "forward_pe": 19.59,
       "peg_ratio": 2.8,
-      "pb_ratio": 4.47,
+      "pb_ratio": 4.46,
       "roe": 19.6,
       "profit_margins": 11.6,
       "operating_margins": 15.0,
@@ -12122,7 +12117,7 @@ window.nifty250Data = {
       "q_pat_growth": 19.6,
       "free_cash_flow": -5613890048.0,
       "target_mean_price": 2791.67,
-      "analyst_upside_pct": 10.5,
+      "analyst_upside_pct": 10.6,
       "recommendation_key": "Buy",
       "dividend_yield": 250.0,
       "promoter_holding": 31.1,
@@ -12154,9 +12149,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2381.23,
-      "swing_target_1": 2725.4,
-      "swing_target_2": 2861.47,
+      "swing_stoploss": 2379.92,
+      "swing_target_1": 2722.91,
+      "swing_target_2": 2858.51,
       "rationale": [
         "YoY Revenue up 17.4%",
         "YoY Profit up 19.6%",
@@ -12172,9 +12167,9 @@ window.nifty250Data = {
       "wyckoff_creek": 2580.05,
       "wyckoff_ice": 2301.99,
       "wyckoff_breakout": 2580.05,
-      "wyckoff_dist_to_breakout_pct": 2.17,
+      "wyckoff_dist_to_breakout_pct": 2.24,
       "wyckoff_stoploss": 2255.95,
-      "wyckoff_stoploss_pct": 10.67,
+      "wyckoff_stoploss_pct": 10.6,
       "wyckoff_target_1": 2858.11,
       "wyckoff_target_2": 3136.17,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -12182,587 +12177,6 @@ window.nifty250Data = {
         "Phase B Cause Building inside Trading Range: \u20b92301.99 (Ice) to \u20b92580.05 (Creek).",
         "Consolidation inside 278.06 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "TATAELXSI.NS",
-      "clean_symbol": "TATAELXSI",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 3384.0,
-          "high": 3456.9,
-          "low": 3370.0,
-          "close": 3409.0,
-          "volume": 208936
-        },
-        {
-          "time": "2026-09-11",
-          "open": 3400.2,
-          "high": 3411.0,
-          "low": 3373.7,
-          "close": 3383.0,
-          "volume": 112924
-        },
-        {
-          "time": "2026-09-15",
-          "open": 3450.0,
-          "high": 3532.1,
-          "low": 3418.1,
-          "close": 3440.0,
-          "volume": 424602
-        },
-        {
-          "time": "2026-09-16",
-          "open": 3434.0,
-          "high": 3441.9,
-          "low": 3355.1,
-          "close": 3373.0,
-          "volume": 185990
-        },
-        {
-          "time": "2026-09-17",
-          "open": 3373.0,
-          "high": 3405.0,
-          "low": 3343.5,
-          "close": 3381.8,
-          "volume": 123676
-        },
-        {
-          "time": "2026-09-18",
-          "open": 3399.0,
-          "high": 3399.0,
-          "low": 3266.7,
-          "close": 3266.7,
-          "volume": 297430
-        },
-        {
-          "time": "2026-09-21",
-          "open": 3306.9,
-          "high": 3318.0,
-          "low": 3266.7,
-          "close": 3287.0,
-          "volume": 336930
-        },
-        {
-          "time": "2026-09-22",
-          "open": 3295.0,
-          "high": 3295.0,
-          "low": 3200.0,
-          "close": 3220.0,
-          "volume": 523177
-        },
-        {
-          "time": "2026-09-23",
-          "open": 3220.0,
-          "high": 3253.0,
-          "low": 3210.0,
-          "close": 3212.0,
-          "volume": 159930
-        },
-        {
-          "time": "2026-09-24",
-          "open": 3212.0,
-          "high": 3235.0,
-          "low": 3169.0,
-          "close": 3183.8,
-          "volume": 220867
-        },
-        {
-          "time": "2026-09-25",
-          "open": 3190.0,
-          "high": 3201.0,
-          "low": 3144.0,
-          "close": 3186.9,
-          "volume": 177199
-        },
-        {
-          "time": "2026-09-28",
-          "open": 3190.0,
-          "high": 3212.6,
-          "low": 3161.7,
-          "close": 3191.0,
-          "volume": 162425
-        },
-        {
-          "time": "2026-09-29",
-          "open": 3190.0,
-          "high": 3211.7,
-          "low": 3106.1,
-          "close": 3211.7,
-          "volume": 522063
-        },
-        {
-          "time": "2026-09-30",
-          "open": 3150.0,
-          "high": 3203.0,
-          "low": 3085.0,
-          "close": 3088.9,
-          "volume": 356864
-        },
-        {
-          "time": "2026-10-01",
-          "open": 3099.9,
-          "high": 3164.4,
-          "low": 3046.2,
-          "close": 3092.8,
-          "volume": 333513
-        },
-        {
-          "time": "2026-10-05",
-          "open": 3130.5,
-          "high": 3148.4,
-          "low": 3070.1,
-          "close": 3105.0,
-          "volume": 237392
-        },
-        {
-          "time": "2026-10-06",
-          "open": 3110.1,
-          "high": 3119.9,
-          "low": 3078.1,
-          "close": 3093.0,
-          "volume": 196732
-        },
-        {
-          "time": "2026-10-07",
-          "open": 3100.0,
-          "high": 3134.0,
-          "low": 3077.3,
-          "close": 3082.5,
-          "volume": 178378
-        },
-        {
-          "time": "2026-10-08",
-          "open": 3090.0,
-          "high": 3141.4,
-          "low": 2996.0,
-          "close": 2996.0,
-          "volume": 244061
-        },
-        {
-          "time": "2026-10-09",
-          "open": 3014.9,
-          "high": 3165.0,
-          "low": 3010.6,
-          "close": 3130.0,
-          "volume": 627867
-        },
-        {
-          "time": "2026-10-12",
-          "open": 3139.8,
-          "high": 3290.0,
-          "low": 3139.8,
-          "close": 3257.0,
-          "volume": 794936
-        },
-        {
-          "time": "2026-10-13",
-          "open": 3256.0,
-          "high": 3429.0,
-          "low": 3245.1,
-          "close": 3426.7,
-          "volume": 1037830
-        },
-        {
-          "time": "2026-10-14",
-          "open": 3467.1,
-          "high": 3710.0,
-          "low": 3467.1,
-          "close": 3623.1,
-          "volume": 3980591
-        },
-        {
-          "time": "2026-10-15",
-          "open": 3649.0,
-          "high": 3717.0,
-          "low": 3633.9,
-          "close": 3700.0,
-          "volume": 1114438
-        },
-        {
-          "time": "2026-10-16",
-          "open": 3690.0,
-          "high": 3854.8,
-          "low": 3682.1,
-          "close": 3850.1,
-          "volume": 1323988
-        },
-        {
-          "time": "2026-10-19",
-          "open": 3858.0,
-          "high": 3867.2,
-          "low": 3765.3,
-          "close": 3790.0,
-          "volume": 477758
-        },
-        {
-          "time": "2026-10-21",
-          "open": 3808.0,
-          "high": 3873.0,
-          "low": 3794.6,
-          "close": 3848.6,
-          "volume": 386322
-        },
-        {
-          "time": "2026-10-22",
-          "open": 3845.7,
-          "high": 3899.0,
-          "low": 3813.8,
-          "close": 3846.8,
-          "volume": 501611
-        },
-        {
-          "time": "2026-10-23",
-          "open": 3880.2,
-          "high": 3915.0,
-          "low": 3692.8,
-          "close": 3700.0,
-          "volume": 368842
-        },
-        {
-          "time": "2026-10-26",
-          "open": 3649.4,
-          "high": 3740.0,
-          "low": 3646.4,
-          "close": 3724.0,
-          "volume": 226493
-        },
-        {
-          "time": "2026-10-27",
-          "open": 3724.0,
-          "high": 3769.7,
-          "low": 3671.0,
-          "close": 3723.4,
-          "volume": 285740
-        },
-        {
-          "time": "2026-10-28",
-          "open": 3679.9,
-          "high": 3774.0,
-          "low": 3642.9,
-          "close": 3755.0,
-          "volume": 249486
-        },
-        {
-          "time": "2026-10-29",
-          "open": 3755.0,
-          "high": 3838.1,
-          "low": 3747.7,
-          "close": 3804.0,
-          "volume": 161196
-        },
-        {
-          "time": "2026-10-30",
-          "open": 3809.0,
-          "high": 3848.4,
-          "low": 3777.2,
-          "close": 3790.0,
-          "volume": 203914
-        },
-        {
-          "time": "2026-11-02",
-          "open": 3801.3,
-          "high": 3835.1,
-          "low": 3757.0,
-          "close": 3783.8,
-          "volume": 132993
-        },
-        {
-          "time": "2026-11-03",
-          "open": 3800.0,
-          "high": 3835.8,
-          "low": 3708.0,
-          "close": 3716.8,
-          "volume": 172133
-        },
-        {
-          "time": "2026-11-04",
-          "open": 3736.5,
-          "high": 3785.8,
-          "low": 3701.0,
-          "close": 3755.0,
-          "volume": 218257
-        },
-        {
-          "time": "2026-11-05",
-          "open": 3803.4,
-          "high": 3953.0,
-          "low": 3795.0,
-          "close": 3920.0,
-          "volume": 447280
-        },
-        {
-          "time": "2026-11-06",
-          "open": 3942.2,
-          "high": 3967.9,
-          "low": 3838.1,
-          "close": 3855.0,
-          "volume": 339824
-        },
-        {
-          "time": "2026-11-09",
-          "open": 3870.0,
-          "high": 3906.9,
-          "low": 3794.0,
-          "close": 3889.9,
-          "volume": 194163
-        },
-        {
-          "time": "2026-11-11",
-          "open": 3910.0,
-          "high": 3958.0,
-          "low": 3854.3,
-          "close": 3865.0,
-          "volume": 165829
-        },
-        {
-          "time": "2026-11-12",
-          "open": 3865.0,
-          "high": 3901.1,
-          "low": 3823.3,
-          "close": 3862.0,
-          "volume": 137078
-        },
-        {
-          "time": "2026-11-13",
-          "open": 3863.0,
-          "high": 3895.0,
-          "low": 3819.3,
-          "close": 3835.0,
-          "volume": 135388
-        },
-        {
-          "time": "2026-11-16",
-          "open": 3836.9,
-          "high": 3872.1,
-          "low": 3717.1,
-          "close": 3750.0,
-          "volume": 161302
-        },
-        {
-          "time": "2026-11-17",
-          "open": 3758.0,
-          "high": 3770.0,
-          "low": 3695.1,
-          "close": 3710.7,
-          "volume": 109382
-        },
-        {
-          "time": "2026-11-18",
-          "open": 3714.0,
-          "high": 3722.3,
-          "low": 3656.0,
-          "close": 3670.0,
-          "volume": 103994
-        },
-        {
-          "time": "2026-11-19",
-          "open": 3680.0,
-          "high": 3727.9,
-          "low": 3638.7,
-          "close": 3725.0,
-          "volume": 156144
-        },
-        {
-          "time": "2026-11-20",
-          "open": 3700.0,
-          "high": 3939.0,
-          "low": 3680.1,
-          "close": 3850.0,
-          "volume": 843476
-        },
-        {
-          "time": "2026-11-23",
-          "open": 3859.8,
-          "high": 3912.1,
-          "low": 3822.4,
-          "close": 3822.4,
-          "volume": 243795
-        },
-        {
-          "time": "2026-11-25",
-          "open": 3876.4,
-          "high": 3917.8,
-          "low": 3811.0,
-          "close": 3819.4,
-          "volume": 136218
-        },
-        {
-          "time": "2026-11-26",
-          "open": 3850.1,
-          "high": 3898.3,
-          "low": 3809.8,
-          "close": 3860.7,
-          "volume": 187767
-        },
-        {
-          "time": "2026-11-27",
-          "open": 3860.7,
-          "high": 3947.0,
-          "low": 3812.1,
-          "close": 3877.3,
-          "volume": 310920
-        },
-        {
-          "time": "2026-11-30",
-          "open": 3859.5,
-          "high": 3948.8,
-          "low": 3810.1,
-          "close": 3905.2,
-          "volume": 284336
-        },
-        {
-          "time": "2026-12-01",
-          "open": 3940.1,
-          "high": 3942.9,
-          "low": 3842.6,
-          "close": 3870.0,
-          "volume": 225159
-        },
-        {
-          "time": "2026-12-02",
-          "open": 3870.0,
-          "high": 3907.5,
-          "low": 3828.9,
-          "close": 3835.0,
-          "volume": 149706
-        },
-        {
-          "time": "2026-12-03",
-          "open": 3877.0,
-          "high": 3892.4,
-          "low": 3740.0,
-          "close": 3744.0,
-          "volume": 158754
-        },
-        {
-          "time": "2026-12-04",
-          "open": 3775.5,
-          "high": 3898.1,
-          "low": 3760.1,
-          "close": 3810.0,
-          "volume": 467175
-        },
-        {
-          "time": "2026-12-07",
-          "open": 3812.0,
-          "high": 4155.0,
-          "low": 3812.0,
-          "close": 4071.0,
-          "volume": 3382710
-        },
-        {
-          "time": "2026-12-08",
-          "open": 4070.0,
-          "high": 4070.0,
-          "low": 3888.0,
-          "close": 3927.0,
-          "volume": 1149444
-        },
-        {
-          "time": "2026-12-09",
-          "open": 3945.0,
-          "high": 4179.9,
-          "low": 3936.0,
-          "close": 4164.0,
-          "volume": 1588164
-        }
-      ],
-      "name": "Tata Elxsi Ltd",
-      "sector": "Design & Tech",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Automotive ER&D",
-      "current_price": 4164.0,
-      "prev_close": 3927.0,
-      "day_change_pct": 6.04,
-      "52w_high": 5845.18,
-      "52w_low": 2996.0,
-      "pct_from_52w_high": -28.76,
-      "pct_from_52w_low": 38.99,
-      "sma_20": 3848.68,
-      "sma_50": 3658.21,
-      "sma_200": 3888.38,
-      "rsi_14": 65.6,
-      "macd_val": 79.29,
-      "macd_signal": 61.94,
-      "macd_hist": 17.35,
-      "vol_surge_ratio": 3.15,
-      "pe_ratio": 40.13,
-      "forward_pe": 29.38,
-      "peg_ratio": 4.82,
-      "pb_ratio": 8.9,
-      "roe": 23.9,
-      "profit_margins": 16.6,
-      "operating_margins": 20.9,
-      "debt_to_equity": 0.05,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 15.0,
-      "earnings_growth_yoy": 10.0,
-      "q_sales_growth": 15.0,
-      "q_pat_growth": 10.0,
-      "free_cash_flow": 7228850688.0,
-      "target_mean_price": 3564.93,
-      "analyst_upside_pct": -14.4,
-      "recommendation_key": "Hold",
-      "dividend_yield": 184.0,
-      "promoter_holding": 44.9,
-      "institutional_holding": 14.5,
-      "public_holding": 40.6,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 1,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 4163.31,
-      "sell_trigger_level": 3631.42,
-      "dist_from_prev_close": 6.02,
-      "is_breakout_done_today": 1,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+15.0%)",
-        "High Return on Equity (23.9% ROE)",
-        "Healthy Low Debt (D/E 0.05)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 3.1x Volume Surge"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 31.0,
-      "technical_score": 47.0,
-      "composite_score": 82,
-      "long_term_signal": "STRONG BUY",
-      "swing_signal": "BREAKOUT BUY",
-      "intraday_signal": "HIGH VOLATILITY BREAKOUT",
-      "swing_stoploss": 3859.82,
-      "swing_target_1": 4586.47,
-      "swing_target_2": 4873.75,
-      "rationale": [
-        "YoY Revenue up 15.0%",
-        "20-Day Range Breakout with 3.1x volume",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 184.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase D",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 4184.82,
-      "wyckoff_ice": 3631.42,
-      "wyckoff_breakout": 4193.19,
-      "wyckoff_dist_to_breakout_pct": 0.7,
-      "wyckoff_stoploss": 3667.73,
-      "wyckoff_stoploss_pct": 11.92,
-      "wyckoff_target_1": 4738.22,
-      "wyckoff_target_2": 5291.62,
-      "wyckoff_signal": "JAC BREAKOUT BUY",
-      "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b94184.82).",
-        "Volume surge 3.1x confirms institutional demand absorption.",
-        "Cause of 553.4 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -13244,35 +12658,35 @@ window.nifty250Data = {
         {
           "time": "2026-12-09",
           "open": 1622.0,
-          "high": 1642.4,
+          "high": 1645.0,
           "low": 1610.9,
-          "close": 1638.0,
-          "volume": 109395
+          "close": 1643.6,
+          "volume": 121806
         }
       ],
       "name": "Deepak Nitrite Ltd",
       "sector": "Specialty Chemicals",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Phenol & Nitrites",
-      "current_price": 1638.0,
+      "current_price": 1643.6,
       "prev_close": 1613.6,
-      "day_change_pct": 1.51,
+      "day_change_pct": 1.86,
       "52w_high": 1889.27,
       "52w_low": 1274.18,
-      "pct_from_52w_high": -13.3,
-      "pct_from_52w_low": 28.55,
-      "sma_20": 1566.43,
-      "sma_50": 1551.55,
-      "sma_200": 1611.94,
-      "rsi_14": 64.3,
-      "macd_val": 12.85,
-      "macd_signal": 2.17,
-      "macd_hist": 10.68,
-      "vol_surge_ratio": 0.68,
-      "pe_ratio": 21.03,
-      "forward_pe": 24.78,
+      "pct_from_52w_high": -13.0,
+      "pct_from_52w_low": 28.99,
+      "sma_20": 1566.71,
+      "sma_50": 1551.66,
+      "sma_200": 1611.97,
+      "rsi_14": 65.0,
+      "macd_val": 13.3,
+      "macd_signal": 2.26,
+      "macd_hist": 11.04,
+      "vol_surge_ratio": 0.75,
+      "pe_ratio": 21.1,
+      "forward_pe": 24.87,
       "peg_ratio": 21.33,
-      "pb_ratio": 3.45,
+      "pb_ratio": 3.46,
       "roe": 17.6,
       "profit_margins": 10.9,
       "operating_margins": 15.5,
@@ -13284,7 +12698,7 @@ window.nifty250Data = {
       "q_pat_growth": 234.8,
       "free_cash_flow": -4088049920.0,
       "target_mean_price": 1818.22,
-      "analyst_upside_pct": 11.0,
+      "analyst_upside_pct": 10.6,
       "recommendation_key": "None",
       "dividend_yield": 46.0,
       "promoter_holding": 49.9,
@@ -13315,9 +12729,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1532.87,
-      "swing_target_1": 1784.01,
-      "swing_target_2": 1883.3,
+      "swing_stoploss": 1536.17,
+      "swing_target_1": 1792.8,
+      "swing_target_2": 1894.26,
       "rationale": [
         "YoY Revenue up 61.8%",
         "YoY Profit up 234.8%",
@@ -13330,19 +12744,19 @@ window.nifty250Data = {
       "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 1646.19,
+      "wyckoff_creek": 1651.82,
       "wyckoff_ice": 1487.02,
-      "wyckoff_breakout": 1649.48,
+      "wyckoff_breakout": 1655.12,
       "wyckoff_dist_to_breakout_pct": 0.7,
       "wyckoff_stoploss": 1501.89,
-      "wyckoff_stoploss_pct": 8.31,
-      "wyckoff_target_1": 1805.36,
-      "wyckoff_target_2": 1964.53,
+      "wyckoff_stoploss_pct": 8.62,
+      "wyckoff_target_1": 1816.62,
+      "wyckoff_target_2": 1981.42,
       "wyckoff_signal": "JAC BREAKOUT BUY",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b91646.19).",
-        "Volume surge 0.7x confirms institutional demand absorption.",
-        "Cause of 159.17 pts horizontal accumulation ready to unlock upward effect."
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b91651.82).",
+        "Volume surge 0.8x confirms institutional demand absorption.",
+        "Cause of 164.8 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -13825,34 +13239,34 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 20180.0,
           "high": 20620.0,
-          "low": 20110.0,
-          "close": 20135.0,
-          "volume": 80747
+          "low": 20085.0,
+          "close": 20140.0,
+          "volume": 83156
         }
       ],
       "name": "Solar Industries India",
       "sector": "Industrial Explosives",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Defense Ammunition",
-      "current_price": 20135.0,
+      "current_price": 20140.0,
       "prev_close": 20250.0,
-      "day_change_pct": -0.57,
+      "day_change_pct": -0.54,
       "52w_high": 22700.0,
       "52w_low": 11639.12,
-      "pct_from_52w_high": -11.3,
-      "pct_from_52w_low": 72.99,
-      "sma_20": 19336.0,
-      "sma_50": 19397.22,
-      "sma_200": 17694.81,
+      "pct_from_52w_high": -11.28,
+      "pct_from_52w_low": 73.04,
+      "sma_20": 19336.25,
+      "sma_50": 19397.32,
+      "sma_200": 17694.84,
       "rsi_14": 57.4,
-      "macd_val": 271.67,
-      "macd_signal": 127.8,
-      "macd_hist": 143.87,
-      "vol_surge_ratio": 0.7,
-      "pe_ratio": 79.71,
-      "forward_pe": 55.28,
+      "macd_val": 272.07,
+      "macd_signal": 127.88,
+      "macd_hist": 144.19,
+      "vol_surge_ratio": 0.72,
+      "pe_ratio": 79.73,
+      "forward_pe": 55.3,
       "peg_ratio": 1.72,
-      "pb_ratio": 23.74,
+      "pb_ratio": 23.75,
       "roe": 35.1,
       "profit_margins": 17.7,
       "operating_margins": 25.6,
@@ -13896,9 +13310,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 17804.4,
-      "swing_target_1": 23371.94,
-      "swing_target_2": 25573.06,
+      "swing_stoploss": 17808.69,
+      "swing_target_1": 23377.93,
+      "swing_target_2": 25579.72,
       "rationale": [
         "YoY Revenue up 69.0%",
         "YoY Profit up 78.9%",
@@ -13914,9 +13328,9 @@ window.nifty250Data = {
       "wyckoff_creek": 20781.48,
       "wyckoff_ice": 18013.9,
       "wyckoff_breakout": 20781.48,
-      "wyckoff_dist_to_breakout_pct": 3.21,
+      "wyckoff_dist_to_breakout_pct": 3.19,
       "wyckoff_stoploss": 17653.62,
-      "wyckoff_stoploss_pct": 12.32,
+      "wyckoff_stoploss_pct": 12.35,
       "wyckoff_target_1": 23549.06,
       "wyckoff_target_2": 26316.64,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -13924,588 +13338,6 @@ window.nifty250Data = {
         "Phase B Cause Building inside Trading Range: \u20b918013.9 (Ice) to \u20b920781.48 (Creek).",
         "Consolidation inside 2767.58 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "COFORGE.NS",
-      "clean_symbol": "COFORGE",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 1842.0,
-          "high": 1878.0,
-          "low": 1821.0,
-          "close": 1833.1,
-          "volume": 2691550
-        },
-        {
-          "time": "2026-09-11",
-          "open": 1807.3,
-          "high": 1858.6,
-          "low": 1807.3,
-          "close": 1846.5,
-          "volume": 2687329
-        },
-        {
-          "time": "2026-09-15",
-          "open": 1887.3,
-          "high": 1893.6,
-          "low": 1765.6,
-          "close": 1775.5,
-          "volume": 4583784
-        },
-        {
-          "time": "2026-09-16",
-          "open": 1775.0,
-          "high": 1784.4,
-          "low": 1717.0,
-          "close": 1766.7,
-          "volume": 3593943
-        },
-        {
-          "time": "2026-09-17",
-          "open": 1766.8,
-          "high": 1797.4,
-          "low": 1759.4,
-          "close": 1793.0,
-          "volume": 1305465
-        },
-        {
-          "time": "2026-09-18",
-          "open": 1793.0,
-          "high": 1841.0,
-          "low": 1754.2,
-          "close": 1841.0,
-          "volume": 2489460
-        },
-        {
-          "time": "2026-09-21",
-          "open": 1809.0,
-          "high": 1819.4,
-          "low": 1791.0,
-          "close": 1814.0,
-          "volume": 1932416
-        },
-        {
-          "time": "2026-09-22",
-          "open": 1814.0,
-          "high": 1818.0,
-          "low": 1784.4,
-          "close": 1803.0,
-          "volume": 1220431
-        },
-        {
-          "time": "2026-09-23",
-          "open": 1812.0,
-          "high": 1817.4,
-          "low": 1774.1,
-          "close": 1782.4,
-          "volume": 1473720
-        },
-        {
-          "time": "2026-09-24",
-          "open": 1762.0,
-          "high": 1803.4,
-          "low": 1758.1,
-          "close": 1785.9,
-          "volume": 1123720
-        },
-        {
-          "time": "2026-09-25",
-          "open": 1786.9,
-          "high": 1793.6,
-          "low": 1767.1,
-          "close": 1784.0,
-          "volume": 803153
-        },
-        {
-          "time": "2026-09-28",
-          "open": 1786.0,
-          "high": 1786.0,
-          "low": 1767.5,
-          "close": 1773.0,
-          "volume": 1102782
-        },
-        {
-          "time": "2026-09-29",
-          "open": 1784.0,
-          "high": 1813.8,
-          "low": 1722.0,
-          "close": 1722.0,
-          "volume": 1932111
-        },
-        {
-          "time": "2026-09-30",
-          "open": 1757.6,
-          "high": 1824.4,
-          "low": 1749.1,
-          "close": 1749.1,
-          "volume": 3113656
-        },
-        {
-          "time": "2026-10-01",
-          "open": 1764.8,
-          "high": 1831.0,
-          "low": 1763.6,
-          "close": 1826.0,
-          "volume": 3419070
-        },
-        {
-          "time": "2026-10-05",
-          "open": 1842.3,
-          "high": 1888.0,
-          "low": 1793.8,
-          "close": 1852.0,
-          "volume": 3693526
-        },
-        {
-          "time": "2026-10-06",
-          "open": 1859.0,
-          "high": 1868.0,
-          "low": 1816.6,
-          "close": 1849.7,
-          "volume": 1921707
-        },
-        {
-          "time": "2026-10-07",
-          "open": 1843.0,
-          "high": 1857.9,
-          "low": 1822.2,
-          "close": 1822.2,
-          "volume": 1016382
-        },
-        {
-          "time": "2026-10-08",
-          "open": 1826.0,
-          "high": 1870.6,
-          "low": 1804.5,
-          "close": 1814.3,
-          "volume": 1849205
-        },
-        {
-          "time": "2026-10-09",
-          "open": 1839.3,
-          "high": 1884.1,
-          "low": 1839.0,
-          "close": 1867.9,
-          "volume": 2303224
-        },
-        {
-          "time": "2026-10-12",
-          "open": 1880.0,
-          "high": 1884.9,
-          "low": 1837.2,
-          "close": 1846.6,
-          "volume": 1259800
-        },
-        {
-          "time": "2026-10-13",
-          "open": 1866.1,
-          "high": 1943.5,
-          "low": 1852.2,
-          "close": 1929.0,
-          "volume": 3817796
-        },
-        {
-          "time": "2026-10-14",
-          "open": 1940.0,
-          "high": 1964.9,
-          "low": 1917.7,
-          "close": 1928.0,
-          "volume": 2743437
-        },
-        {
-          "time": "2026-10-15",
-          "open": 1948.2,
-          "high": 1970.0,
-          "low": 1924.7,
-          "close": 1934.3,
-          "volume": 2618693
-        },
-        {
-          "time": "2026-10-16",
-          "open": 1942.0,
-          "high": 1951.9,
-          "low": 1900.6,
-          "close": 1951.9,
-          "volume": 2071569
-        },
-        {
-          "time": "2026-10-19",
-          "open": 1951.0,
-          "high": 1964.7,
-          "low": 1916.4,
-          "close": 1925.0,
-          "volume": 1309638
-        },
-        {
-          "time": "2026-10-21",
-          "open": 1937.6,
-          "high": 1969.0,
-          "low": 1931.1,
-          "close": 1951.0,
-          "volume": 2042275
-        },
-        {
-          "time": "2026-10-22",
-          "open": 1955.0,
-          "high": 1986.6,
-          "low": 1900.3,
-          "close": 1908.8,
-          "volume": 3515729
-        },
-        {
-          "time": "2026-10-23",
-          "open": 1925.0,
-          "high": 1992.4,
-          "low": 1890.0,
-          "close": 1900.5,
-          "volume": 3541636
-        },
-        {
-          "time": "2026-10-26",
-          "open": 1844.2,
-          "high": 1997.6,
-          "low": 1812.2,
-          "close": 1993.0,
-          "volume": 4823894
-        },
-        {
-          "time": "2026-10-27",
-          "open": 1979.0,
-          "high": 2008.8,
-          "low": 1953.0,
-          "close": 1997.0,
-          "volume": 3797861
-        },
-        {
-          "time": "2026-10-28",
-          "open": 1939.0,
-          "high": 1977.8,
-          "low": 1903.8,
-          "close": 1961.9,
-          "volume": 2200011
-        },
-        {
-          "time": "2026-10-29",
-          "open": 1975.0,
-          "high": 1978.5,
-          "low": 1939.0,
-          "close": 1962.0,
-          "volume": 1564321
-        },
-        {
-          "time": "2026-10-30",
-          "open": 1972.0,
-          "high": 2061.8,
-          "low": 1972.0,
-          "close": 2045.0,
-          "volume": 6125295
-        },
-        {
-          "time": "2026-11-02",
-          "open": 2065.0,
-          "high": 2112.2,
-          "low": 2053.3,
-          "close": 2099.0,
-          "volume": 3610145
-        },
-        {
-          "time": "2026-11-03",
-          "open": 2104.9,
-          "high": 2110.0,
-          "low": 2047.7,
-          "close": 2060.8,
-          "volume": 1491915
-        },
-        {
-          "time": "2026-11-04",
-          "open": 2054.8,
-          "high": 2079.0,
-          "low": 2019.1,
-          "close": 2060.0,
-          "volume": 1860741
-        },
-        {
-          "time": "2026-11-05",
-          "open": 2089.0,
-          "high": 2119.0,
-          "low": 2070.2,
-          "close": 2079.0,
-          "volume": 2076464
-        },
-        {
-          "time": "2026-11-06",
-          "open": 2100.0,
-          "high": 2127.9,
-          "low": 2056.0,
-          "close": 2076.0,
-          "volume": 2434671
-        },
-        {
-          "time": "2026-11-09",
-          "open": 2062.0,
-          "high": 2062.7,
-          "low": 2014.1,
-          "close": 2047.0,
-          "volume": 1161029
-        },
-        {
-          "time": "2026-11-11",
-          "open": 2065.0,
-          "high": 2069.9,
-          "low": 2001.0,
-          "close": 2017.5,
-          "volume": 1467997
-        },
-        {
-          "time": "2026-11-12",
-          "open": 2017.5,
-          "high": 2039.0,
-          "low": 1983.1,
-          "close": 2034.0,
-          "volume": 2207021
-        },
-        {
-          "time": "2026-11-13",
-          "open": 2030.0,
-          "high": 2073.8,
-          "low": 2024.9,
-          "close": 2028.0,
-          "volume": 1658288
-        },
-        {
-          "time": "2026-11-16",
-          "open": 2036.8,
-          "high": 2054.1,
-          "low": 1977.1,
-          "close": 2010.0,
-          "volume": 1520884
-        },
-        {
-          "time": "2026-11-17",
-          "open": 2012.0,
-          "high": 2064.0,
-          "low": 1992.2,
-          "close": 2041.0,
-          "volume": 1950951
-        },
-        {
-          "time": "2026-11-18",
-          "open": 2040.5,
-          "high": 2059.9,
-          "low": 2017.2,
-          "close": 2049.0,
-          "volume": 2580284
-        },
-        {
-          "time": "2026-11-19",
-          "open": 2045.0,
-          "high": 2054.1,
-          "low": 2011.2,
-          "close": 2041.0,
-          "volume": 3451297
-        },
-        {
-          "time": "2026-11-20",
-          "open": 2036.0,
-          "high": 2177.8,
-          "low": 2027.0,
-          "close": 2086.7,
-          "volume": 9300662
-        },
-        {
-          "time": "2026-11-23",
-          "open": 2108.0,
-          "high": 2155.0,
-          "low": 2105.1,
-          "close": 2142.3,
-          "volume": 4442752
-        },
-        {
-          "time": "2026-11-25",
-          "open": 2168.0,
-          "high": 2185.6,
-          "low": 2046.1,
-          "close": 2060.0,
-          "volume": 3923087
-        },
-        {
-          "time": "2026-11-26",
-          "open": 2086.0,
-          "high": 2120.2,
-          "low": 1945.6,
-          "close": 2000.0,
-          "volume": 7477323
-        },
-        {
-          "time": "2026-11-27",
-          "open": 2020.0,
-          "high": 2091.0,
-          "low": 2020.0,
-          "close": 2071.0,
-          "volume": 4777153
-        },
-        {
-          "time": "2026-11-30",
-          "open": 2098.7,
-          "high": 2099.9,
-          "low": 1982.0,
-          "close": 2099.9,
-          "volume": 34584171
-        },
-        {
-          "time": "2026-12-01",
-          "open": 2070.1,
-          "high": 2097.3,
-          "low": 2040.0,
-          "close": 2082.0,
-          "volume": 3263561
-        },
-        {
-          "time": "2026-12-02",
-          "open": 2062.0,
-          "high": 2084.3,
-          "low": 2039.6,
-          "close": 2063.0,
-          "volume": 1539674
-        },
-        {
-          "time": "2026-12-03",
-          "open": 2068.0,
-          "high": 2096.0,
-          "low": 2043.3,
-          "close": 2065.0,
-          "volume": 2092437
-        },
-        {
-          "time": "2026-12-04",
-          "open": 2076.0,
-          "high": 2123.7,
-          "low": 2069.9,
-          "close": 2122.0,
-          "volume": 3104205
-        },
-        {
-          "time": "2026-12-07",
-          "open": 2135.0,
-          "high": 2252.0,
-          "low": 2133.0,
-          "close": 2252.0,
-          "volume": 4625963
-        },
-        {
-          "time": "2026-12-08",
-          "open": 2249.8,
-          "high": 2279.7,
-          "low": 2209.0,
-          "close": 2268.5,
-          "volume": 2283462
-        },
-        {
-          "time": "2026-12-09",
-          "open": 2269.4,
-          "high": 2280.0,
-          "low": 2240.1,
-          "close": 2267.6,
-          "volume": 934604
-        }
-      ],
-      "name": "Coforge Ltd",
-      "sector": "IT Services",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Travel & Banking Tech",
-      "current_price": 2267.6,
-      "prev_close": 2268.5,
-      "day_change_pct": -0.04,
-      "52w_high": 2280.0,
-      "52w_low": 1005.76,
-      "pct_from_52w_high": -0.54,
-      "pct_from_52w_low": 125.46,
-      "sma_20": 2090.03,
-      "sma_50": 1990.33,
-      "sma_200": 1597.24,
-      "rsi_14": 70.1,
-      "macd_val": 60.94,
-      "macd_signal": 43.49,
-      "macd_hist": 17.45,
-      "vol_surge_ratio": 0.19,
-      "pe_ratio": 44.49,
-      "forward_pe": 30.17,
-      "peg_ratio": 1.8,
-      "pb_ratio": 4.49,
-      "roe": 13.3,
-      "profit_margins": 9.7,
-      "operating_margins": 15.7,
-      "debt_to_equity": 0.27,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 54.8,
-      "earnings_growth_yoy": 19.2,
-      "q_sales_growth": 54.8,
-      "q_pat_growth": 19.2,
-      "free_cash_flow": 19515250688.0,
-      "target_mean_price": 2216.44,
-      "analyst_upside_pct": -2.3,
-      "recommendation_key": "Buy",
-      "dividend_yield": 71.0,
-      "promoter_holding": 22.6,
-      "institutional_holding": 55.6,
-      "public_holding": 21.8,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 1,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 2284.26,
-      "sell_trigger_level": 1941.71,
-      "dist_from_prev_close": 0.69,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+54.8%)",
-        "Robust YoY Profit Expansion (+19.2%)",
-        "Healthy Low Debt (D/E 0.27)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 0.2x Volume Surge"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 32.0,
-      "technical_score": 42.0,
-      "composite_score": 78,
-      "long_term_signal": "STRONG BUY",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2042.41,
-      "swing_target_1": 2580.37,
-      "swing_target_2": 2793.05,
-      "rationale": [
-        "YoY Revenue up 54.8%",
-        "YoY Profit up 19.2%",
-        "Trading near 52-Week High",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 71.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase D",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Last Point of Support (LPS / Backup)",
-      "wyckoff_creek": 2284.26,
-      "wyckoff_ice": 1941.71,
-      "wyckoff_breakout": 2295.68,
-      "wyckoff_dist_to_breakout_pct": 1.24,
-      "wyckoff_stoploss": 1980.54,
-      "wyckoff_stoploss_pct": 12.66,
-      "wyckoff_target_1": 2626.81,
-      "wyckoff_target_2": 2969.36,
-      "wyckoff_signal": "LPS PULLBACK BUY",
-      "wyckoff_rationale": [
-        "Last Point of Support (LPS) successfully holding above Creek (\u20b92284.26).",
-        "Low-volume pullback demonstrates floating supply is exhausted.",
-        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -14989,33 +13821,33 @@ window.nifty250Data = {
           "open": 4050.0,
           "high": 4175.0,
           "low": 4025.3,
-          "close": 4102.5,
-          "volume": 2772149
+          "close": 4103.7,
+          "volume": 2802031
         }
       ],
       "name": "BSE Ltd",
       "sector": "Financial Exchange",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Option Volume Growth",
-      "current_price": 4102.5,
+      "current_price": 4103.7,
       "prev_close": 4048.0,
-      "day_change_pct": 1.35,
+      "day_change_pct": 1.38,
       "52w_high": 4435.12,
       "52w_low": 2523.35,
-      "pct_from_52w_high": -7.5,
-      "pct_from_52w_low": 62.58,
-      "sma_20": 3940.32,
-      "sma_50": 3605.44,
-      "sma_200": 3499.72,
-      "rsi_14": 65.0,
-      "macd_val": 133.92,
-      "macd_signal": 133.04,
-      "macd_hist": 0.88,
-      "vol_surge_ratio": 0.79,
-      "pe_ratio": 54.83,
-      "forward_pe": 42.87,
+      "pct_from_52w_high": -7.47,
+      "pct_from_52w_low": 62.63,
+      "sma_20": 3940.38,
+      "sma_50": 3605.46,
+      "sma_200": 3499.73,
+      "rsi_14": 65.1,
+      "macd_val": 134.02,
+      "macd_signal": 133.06,
+      "macd_hist": 0.96,
+      "vol_surge_ratio": 0.8,
+      "pe_ratio": 54.85,
+      "forward_pe": 42.94,
       "peg_ratio": 0.72,
-      "pb_ratio": 18.3,
+      "pb_ratio": 18.31,
       "roe": 38.7,
       "profit_margins": 49.8,
       "operating_margins": 78.5,
@@ -15059,9 +13891,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 3740.86,
-      "swing_target_1": 4604.77,
-      "swing_target_2": 4946.32,
+      "swing_stoploss": 3741.83,
+      "swing_target_1": 4606.3,
+      "swing_target_2": 4948.06,
       "rationale": [
         "YoY Revenue up 35.9%",
         "YoY Profit up 44.8%",
@@ -15077,9 +13909,9 @@ window.nifty250Data = {
       "wyckoff_creek": 4173.13,
       "wyckoff_ice": 3686.61,
       "wyckoff_breakout": 4181.48,
-      "wyckoff_dist_to_breakout_pct": 1.93,
+      "wyckoff_dist_to_breakout_pct": 1.9,
       "wyckoff_stoploss": 3723.48,
-      "wyckoff_stoploss_pct": 9.24,
+      "wyckoff_stoploss_pct": 9.27,
       "wyckoff_target_1": 4659.65,
       "wyckoff_target_2": 5146.17,
       "wyckoff_signal": "JAC BREAKOUT BUY",
@@ -15087,6 +13919,588 @@ window.nifty250Data = {
         "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b94173.13).",
         "Volume surge 0.8x confirms institutional demand absorption.",
         "Cause of 486.52 pts horizontal accumulation ready to unlock upward effect."
+      ]
+    },
+    {
+      "symbol": "COFORGE.NS",
+      "clean_symbol": "COFORGE",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 1842.0,
+          "high": 1878.0,
+          "low": 1821.0,
+          "close": 1833.1,
+          "volume": 2691550
+        },
+        {
+          "time": "2026-09-11",
+          "open": 1807.3,
+          "high": 1858.6,
+          "low": 1807.3,
+          "close": 1846.5,
+          "volume": 2687329
+        },
+        {
+          "time": "2026-09-15",
+          "open": 1887.3,
+          "high": 1893.6,
+          "low": 1765.6,
+          "close": 1775.5,
+          "volume": 4583784
+        },
+        {
+          "time": "2026-09-16",
+          "open": 1775.0,
+          "high": 1784.4,
+          "low": 1717.0,
+          "close": 1766.7,
+          "volume": 3593943
+        },
+        {
+          "time": "2026-09-17",
+          "open": 1766.8,
+          "high": 1797.4,
+          "low": 1759.4,
+          "close": 1793.0,
+          "volume": 1305465
+        },
+        {
+          "time": "2026-09-18",
+          "open": 1793.0,
+          "high": 1841.0,
+          "low": 1754.2,
+          "close": 1841.0,
+          "volume": 2489460
+        },
+        {
+          "time": "2026-09-21",
+          "open": 1809.0,
+          "high": 1819.4,
+          "low": 1791.0,
+          "close": 1814.0,
+          "volume": 1932416
+        },
+        {
+          "time": "2026-09-22",
+          "open": 1814.0,
+          "high": 1818.0,
+          "low": 1784.4,
+          "close": 1803.0,
+          "volume": 1220431
+        },
+        {
+          "time": "2026-09-23",
+          "open": 1812.0,
+          "high": 1817.4,
+          "low": 1774.1,
+          "close": 1782.4,
+          "volume": 1473720
+        },
+        {
+          "time": "2026-09-24",
+          "open": 1762.0,
+          "high": 1803.4,
+          "low": 1758.1,
+          "close": 1785.9,
+          "volume": 1123720
+        },
+        {
+          "time": "2026-09-25",
+          "open": 1786.9,
+          "high": 1793.6,
+          "low": 1767.1,
+          "close": 1784.0,
+          "volume": 803153
+        },
+        {
+          "time": "2026-09-28",
+          "open": 1786.0,
+          "high": 1786.0,
+          "low": 1767.5,
+          "close": 1773.0,
+          "volume": 1102782
+        },
+        {
+          "time": "2026-09-29",
+          "open": 1784.0,
+          "high": 1813.8,
+          "low": 1722.0,
+          "close": 1722.0,
+          "volume": 1932111
+        },
+        {
+          "time": "2026-09-30",
+          "open": 1757.6,
+          "high": 1824.4,
+          "low": 1749.1,
+          "close": 1749.1,
+          "volume": 3113656
+        },
+        {
+          "time": "2026-10-01",
+          "open": 1764.8,
+          "high": 1831.0,
+          "low": 1763.6,
+          "close": 1826.0,
+          "volume": 3419070
+        },
+        {
+          "time": "2026-10-05",
+          "open": 1842.3,
+          "high": 1888.0,
+          "low": 1793.8,
+          "close": 1852.0,
+          "volume": 3693526
+        },
+        {
+          "time": "2026-10-06",
+          "open": 1859.0,
+          "high": 1868.0,
+          "low": 1816.6,
+          "close": 1849.7,
+          "volume": 1921707
+        },
+        {
+          "time": "2026-10-07",
+          "open": 1843.0,
+          "high": 1857.9,
+          "low": 1822.2,
+          "close": 1822.2,
+          "volume": 1016382
+        },
+        {
+          "time": "2026-10-08",
+          "open": 1826.0,
+          "high": 1870.6,
+          "low": 1804.5,
+          "close": 1814.3,
+          "volume": 1849205
+        },
+        {
+          "time": "2026-10-09",
+          "open": 1839.3,
+          "high": 1884.1,
+          "low": 1839.0,
+          "close": 1867.9,
+          "volume": 2303224
+        },
+        {
+          "time": "2026-10-12",
+          "open": 1880.0,
+          "high": 1884.9,
+          "low": 1837.2,
+          "close": 1846.6,
+          "volume": 1259800
+        },
+        {
+          "time": "2026-10-13",
+          "open": 1866.1,
+          "high": 1943.5,
+          "low": 1852.2,
+          "close": 1929.0,
+          "volume": 3817796
+        },
+        {
+          "time": "2026-10-14",
+          "open": 1940.0,
+          "high": 1964.9,
+          "low": 1917.7,
+          "close": 1928.0,
+          "volume": 2743437
+        },
+        {
+          "time": "2026-10-15",
+          "open": 1948.2,
+          "high": 1970.0,
+          "low": 1924.7,
+          "close": 1934.3,
+          "volume": 2618693
+        },
+        {
+          "time": "2026-10-16",
+          "open": 1942.0,
+          "high": 1951.9,
+          "low": 1900.6,
+          "close": 1951.9,
+          "volume": 2071569
+        },
+        {
+          "time": "2026-10-19",
+          "open": 1951.0,
+          "high": 1964.7,
+          "low": 1916.4,
+          "close": 1925.0,
+          "volume": 1309638
+        },
+        {
+          "time": "2026-10-21",
+          "open": 1937.6,
+          "high": 1969.0,
+          "low": 1931.1,
+          "close": 1951.0,
+          "volume": 2042275
+        },
+        {
+          "time": "2026-10-22",
+          "open": 1955.0,
+          "high": 1986.6,
+          "low": 1900.3,
+          "close": 1908.8,
+          "volume": 3515729
+        },
+        {
+          "time": "2026-10-23",
+          "open": 1925.0,
+          "high": 1992.4,
+          "low": 1890.0,
+          "close": 1900.5,
+          "volume": 3541636
+        },
+        {
+          "time": "2026-10-26",
+          "open": 1844.2,
+          "high": 1997.6,
+          "low": 1812.2,
+          "close": 1993.0,
+          "volume": 4823894
+        },
+        {
+          "time": "2026-10-27",
+          "open": 1979.0,
+          "high": 2008.8,
+          "low": 1953.0,
+          "close": 1997.0,
+          "volume": 3797861
+        },
+        {
+          "time": "2026-10-28",
+          "open": 1939.0,
+          "high": 1977.8,
+          "low": 1903.8,
+          "close": 1961.9,
+          "volume": 2200011
+        },
+        {
+          "time": "2026-10-29",
+          "open": 1975.0,
+          "high": 1978.5,
+          "low": 1939.0,
+          "close": 1962.0,
+          "volume": 1564321
+        },
+        {
+          "time": "2026-10-30",
+          "open": 1972.0,
+          "high": 2061.8,
+          "low": 1972.0,
+          "close": 2045.0,
+          "volume": 6125295
+        },
+        {
+          "time": "2026-11-02",
+          "open": 2065.0,
+          "high": 2112.2,
+          "low": 2053.3,
+          "close": 2099.0,
+          "volume": 3610145
+        },
+        {
+          "time": "2026-11-03",
+          "open": 2104.9,
+          "high": 2110.0,
+          "low": 2047.7,
+          "close": 2060.8,
+          "volume": 1491915
+        },
+        {
+          "time": "2026-11-04",
+          "open": 2054.8,
+          "high": 2079.0,
+          "low": 2019.1,
+          "close": 2060.0,
+          "volume": 1860741
+        },
+        {
+          "time": "2026-11-05",
+          "open": 2089.0,
+          "high": 2119.0,
+          "low": 2070.2,
+          "close": 2079.0,
+          "volume": 2076464
+        },
+        {
+          "time": "2026-11-06",
+          "open": 2100.0,
+          "high": 2127.9,
+          "low": 2056.0,
+          "close": 2076.0,
+          "volume": 2434671
+        },
+        {
+          "time": "2026-11-09",
+          "open": 2062.0,
+          "high": 2062.7,
+          "low": 2014.1,
+          "close": 2047.0,
+          "volume": 1161029
+        },
+        {
+          "time": "2026-11-11",
+          "open": 2065.0,
+          "high": 2069.9,
+          "low": 2001.0,
+          "close": 2017.5,
+          "volume": 1467997
+        },
+        {
+          "time": "2026-11-12",
+          "open": 2017.5,
+          "high": 2039.0,
+          "low": 1983.1,
+          "close": 2034.0,
+          "volume": 2207021
+        },
+        {
+          "time": "2026-11-13",
+          "open": 2030.0,
+          "high": 2073.8,
+          "low": 2024.9,
+          "close": 2028.0,
+          "volume": 1658288
+        },
+        {
+          "time": "2026-11-16",
+          "open": 2036.8,
+          "high": 2054.1,
+          "low": 1977.1,
+          "close": 2010.0,
+          "volume": 1520884
+        },
+        {
+          "time": "2026-11-17",
+          "open": 2012.0,
+          "high": 2064.0,
+          "low": 1992.2,
+          "close": 2041.0,
+          "volume": 1950951
+        },
+        {
+          "time": "2026-11-18",
+          "open": 2040.5,
+          "high": 2059.9,
+          "low": 2017.2,
+          "close": 2049.0,
+          "volume": 2580284
+        },
+        {
+          "time": "2026-11-19",
+          "open": 2045.0,
+          "high": 2054.1,
+          "low": 2011.2,
+          "close": 2041.0,
+          "volume": 3451297
+        },
+        {
+          "time": "2026-11-20",
+          "open": 2036.0,
+          "high": 2177.8,
+          "low": 2027.0,
+          "close": 2086.7,
+          "volume": 9300662
+        },
+        {
+          "time": "2026-11-23",
+          "open": 2108.0,
+          "high": 2155.0,
+          "low": 2105.1,
+          "close": 2142.3,
+          "volume": 4442752
+        },
+        {
+          "time": "2026-11-25",
+          "open": 2168.0,
+          "high": 2185.6,
+          "low": 2046.1,
+          "close": 2060.0,
+          "volume": 3923087
+        },
+        {
+          "time": "2026-11-26",
+          "open": 2086.0,
+          "high": 2120.2,
+          "low": 1945.6,
+          "close": 2000.0,
+          "volume": 7477323
+        },
+        {
+          "time": "2026-11-27",
+          "open": 2020.0,
+          "high": 2091.0,
+          "low": 2020.0,
+          "close": 2071.0,
+          "volume": 4777153
+        },
+        {
+          "time": "2026-11-30",
+          "open": 2098.7,
+          "high": 2099.9,
+          "low": 1982.0,
+          "close": 2099.9,
+          "volume": 34584171
+        },
+        {
+          "time": "2026-12-01",
+          "open": 2070.1,
+          "high": 2097.3,
+          "low": 2040.0,
+          "close": 2082.0,
+          "volume": 3263561
+        },
+        {
+          "time": "2026-12-02",
+          "open": 2062.0,
+          "high": 2084.3,
+          "low": 2039.6,
+          "close": 2063.0,
+          "volume": 1539674
+        },
+        {
+          "time": "2026-12-03",
+          "open": 2068.0,
+          "high": 2096.0,
+          "low": 2043.3,
+          "close": 2065.0,
+          "volume": 2092437
+        },
+        {
+          "time": "2026-12-04",
+          "open": 2076.0,
+          "high": 2123.7,
+          "low": 2069.9,
+          "close": 2122.0,
+          "volume": 3104205
+        },
+        {
+          "time": "2026-12-07",
+          "open": 2135.0,
+          "high": 2252.0,
+          "low": 2133.0,
+          "close": 2252.0,
+          "volume": 4625963
+        },
+        {
+          "time": "2026-12-08",
+          "open": 2249.8,
+          "high": 2279.7,
+          "low": 2209.0,
+          "close": 2268.5,
+          "volume": 2283462
+        },
+        {
+          "time": "2026-12-09",
+          "open": 2269.4,
+          "high": 2280.0,
+          "low": 2240.1,
+          "close": 2264.0,
+          "volume": 965358
+        }
+      ],
+      "name": "Coforge Ltd",
+      "sector": "IT Services",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Travel & Banking Tech",
+      "current_price": 2264.0,
+      "prev_close": 2268.5,
+      "day_change_pct": -0.2,
+      "52w_high": 2280.0,
+      "52w_low": 1005.76,
+      "pct_from_52w_high": -0.7,
+      "pct_from_52w_low": 125.1,
+      "sma_20": 2089.84,
+      "sma_50": 1990.26,
+      "sma_200": 1597.22,
+      "rsi_14": 69.6,
+      "macd_val": 60.65,
+      "macd_signal": 43.43,
+      "macd_hist": 17.22,
+      "vol_surge_ratio": 0.2,
+      "pe_ratio": 44.42,
+      "forward_pe": 30.13,
+      "peg_ratio": 1.8,
+      "pb_ratio": 4.49,
+      "roe": 13.3,
+      "profit_margins": 9.7,
+      "operating_margins": 15.7,
+      "debt_to_equity": 0.27,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 54.8,
+      "earnings_growth_yoy": 19.2,
+      "q_sales_growth": 54.8,
+      "q_pat_growth": 19.2,
+      "free_cash_flow": 19515250688.0,
+      "target_mean_price": 2216.44,
+      "analyst_upside_pct": -2.1,
+      "recommendation_key": "Buy",
+      "dividend_yield": 71.0,
+      "promoter_holding": 22.6,
+      "institutional_holding": 55.6,
+      "public_holding": 21.8,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 1,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 2284.26,
+      "sell_trigger_level": 1941.71,
+      "dist_from_prev_close": 0.69,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+54.8%)",
+        "Robust YoY Profit Expansion (+19.2%)",
+        "Healthy Low Debt (D/E 0.27)",
+        "Trading Above 200-Day EMA Long-term Uptrend",
+        "Breakout Momentum with 0.2x Volume Surge"
+      ],
+      "weaknesses": [
+        "No Major Red Flags Detected"
+      ],
+      "fundamental_score": 32.0,
+      "technical_score": 40.0,
+      "composite_score": 76,
+      "long_term_signal": "STRONG BUY",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 2040.06,
+      "swing_target_1": 2575.02,
+      "swing_target_2": 2786.52,
+      "rationale": [
+        "YoY Revenue up 54.8%",
+        "YoY Profit up 19.2%",
+        "Trading near 52-Week High",
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 71.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase D",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Last Point of Support (LPS / Backup)",
+      "wyckoff_creek": 2284.26,
+      "wyckoff_ice": 1941.71,
+      "wyckoff_breakout": 2295.68,
+      "wyckoff_dist_to_breakout_pct": 1.4,
+      "wyckoff_stoploss": 1980.54,
+      "wyckoff_stoploss_pct": 12.52,
+      "wyckoff_target_1": 2626.81,
+      "wyckoff_target_2": 2969.36,
+      "wyckoff_signal": "LPS PULLBACK BUY",
+      "wyckoff_rationale": [
+        "Last Point of Support (LPS) successfully holding above Creek (\u20b92284.26).",
+        "Low-volume pullback demonstrates floating supply is exhausted.",
+        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -15570,33 +14984,33 @@ window.nifty250Data = {
           "open": 907.2,
           "high": 934.1,
           "low": 905.0,
-          "close": 920.1,
-          "volume": 3262848
+          "close": 921.2,
+          "volume": 3317263
         }
       ],
       "name": "Indian Hotels Co",
       "sector": "Hospitality & Tourism",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Taj Hotels Expansion",
-      "current_price": 920.1,
+      "current_price": 921.2,
       "prev_close": 904.5,
-      "day_change_pct": 1.72,
+      "day_change_pct": 1.85,
       "52w_high": 934.1,
       "52w_low": 562.49,
-      "pct_from_52w_high": -1.5,
-      "pct_from_52w_low": 63.58,
-      "sma_20": 898.17,
-      "sma_50": 822.62,
-      "sma_200": 717.43,
-      "rsi_14": 65.2,
-      "macd_val": 23.3,
-      "macd_signal": 26.85,
-      "macd_hist": -3.55,
-      "vol_surge_ratio": 0.88,
-      "pe_ratio": 59.25,
-      "forward_pe": 47.69,
+      "pct_from_52w_high": -1.38,
+      "pct_from_52w_low": 63.77,
+      "sma_20": 898.23,
+      "sma_50": 822.64,
+      "sma_200": 717.44,
+      "rsi_14": 65.5,
+      "macd_val": 23.39,
+      "macd_signal": 26.87,
+      "macd_hist": -3.48,
+      "vol_surge_ratio": 0.89,
+      "pe_ratio": 59.32,
+      "forward_pe": 47.75,
       "peg_ratio": 0.65,
-      "pb_ratio": 9.6,
+      "pb_ratio": 9.61,
       "roe": 16.5,
       "profit_margins": 20.6,
       "operating_margins": 28.6,
@@ -15608,7 +15022,7 @@ window.nifty250Data = {
       "q_pat_growth": 23.0,
       "free_cash_flow": 17164762112.0,
       "target_mean_price": 890.59,
-      "analyst_upside_pct": -3.2,
+      "analyst_upside_pct": -3.3,
       "recommendation_key": "Buy",
       "dividend_yield": 36.0,
       "promoter_holding": 39.4,
@@ -15640,9 +15054,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 889.51,
-      "swing_target_1": 962.58,
-      "swing_target_2": 991.47,
+      "swing_stoploss": 890.3,
+      "swing_target_1": 964.11,
+      "swing_target_2": 993.29,
       "rationale": [
         "YoY Revenue up 20.8%",
         "YoY Profit up 23.0%",
@@ -15659,9 +15073,9 @@ window.nifty250Data = {
       "wyckoff_creek": 927.6,
       "wyckoff_ice": 863.67,
       "wyckoff_breakout": 929.46,
-      "wyckoff_dist_to_breakout_pct": 1.02,
+      "wyckoff_dist_to_breakout_pct": 0.9,
       "wyckoff_stoploss": 872.31,
-      "wyckoff_stoploss_pct": 5.19,
+      "wyckoff_stoploss_pct": 5.31,
       "wyckoff_target_1": 991.53,
       "wyckoff_target_2": 1055.46,
       "wyckoff_signal": "JAC BREAKOUT BUY",
@@ -16152,33 +15566,33 @@ window.nifty250Data = {
           "open": 4103.0,
           "high": 4178.9,
           "low": 4050.0,
-          "close": 4113.0,
-          "volume": 1901263
+          "close": 4111.6,
+          "volume": 1931452
         }
       ],
       "name": "Multi Commodity Exchange",
       "sector": "Exchange",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Options Volume",
-      "current_price": 4113.0,
+      "current_price": 4111.6,
       "prev_close": 4116.0,
-      "day_change_pct": -0.07,
+      "day_change_pct": -0.11,
       "52w_high": 4178.9,
       "52w_low": 1945.23,
-      "pct_from_52w_high": -1.58,
-      "pct_from_52w_low": 111.44,
-      "sma_20": 3829.1,
-      "sma_50": 3489.19,
-      "sma_200": 3014.96,
-      "rsi_14": 67.9,
-      "macd_val": 189.17,
-      "macd_signal": 168.58,
-      "macd_hist": 20.59,
-      "vol_surge_ratio": 0.79,
-      "pe_ratio": 70.2,
-      "forward_pe": 47.65,
+      "pct_from_52w_high": -1.61,
+      "pct_from_52w_low": 111.37,
+      "sma_20": 3829.03,
+      "sma_50": 3489.16,
+      "sma_200": 3014.95,
+      "rsi_14": 67.8,
+      "macd_val": 189.06,
+      "macd_signal": 168.55,
+      "macd_hist": 20.51,
+      "vol_surge_ratio": 0.81,
+      "pe_ratio": 70.18,
+      "forward_pe": 47.63,
       "peg_ratio": 1.35,
-      "pb_ratio": 21.04,
+      "pb_ratio": 21.03,
       "roe": 44.4,
       "profit_margins": 55.9,
       "operating_margins": 73.1,
@@ -16190,7 +15604,7 @@ window.nifty250Data = {
       "q_pat_growth": 130.2,
       "free_cash_flow": 19319625728.0,
       "target_mean_price": 3950.0,
-      "analyst_upside_pct": -4.0,
+      "analyst_upside_pct": -3.9,
       "recommendation_key": "Strong Buy",
       "dividend_yield": 20.0,
       "promoter_holding": 15.0,
@@ -16222,9 +15636,9 @@ window.nifty250Data = {
       "long_term_signal": "STRONG BUY",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 3526.39,
-      "swing_target_1": 4927.74,
-      "swing_target_2": 5481.77,
+      "swing_stoploss": 3525.25,
+      "swing_target_1": 4925.97,
+      "swing_target_2": 5479.74,
       "rationale": [
         "YoY Revenue up 112.4%",
         "YoY Profit up 130.2%",
@@ -16240,9 +15654,9 @@ window.nifty250Data = {
       "wyckoff_creek": 4145.98,
       "wyckoff_ice": 3448.09,
       "wyckoff_breakout": 4166.71,
-      "wyckoff_dist_to_breakout_pct": 1.31,
+      "wyckoff_dist_to_breakout_pct": 1.34,
       "wyckoff_stoploss": 3517.05,
-      "wyckoff_stoploss_pct": 14.49,
+      "wyckoff_stoploss_pct": 14.46,
       "wyckoff_target_1": 4843.87,
       "wyckoff_target_2": 5541.76,
       "wyckoff_signal": "LPS PULLBACK BUY",
@@ -16253,584 +15667,582 @@ window.nifty250Data = {
       ]
     },
     {
-      "symbol": "PERSISTENT.NS",
-      "clean_symbol": "PERSISTENT",
+      "symbol": "TATAELXSI.NS",
+      "clean_symbol": "TATAELXSI",
       "candles": [
         {
-          "time": "2026-09-09",
-          "open": 5490.0,
-          "high": 5490.0,
-          "low": 5372.5,
-          "close": 5419.0,
-          "volume": 599190
-        },
-        {
           "time": "2026-09-10",
-          "open": 5404.5,
-          "high": 5560.0,
-          "low": 5370.5,
-          "close": 5509.5,
-          "volume": 516940
+          "open": 3384.0,
+          "high": 3456.9,
+          "low": 3370.0,
+          "close": 3409.0,
+          "volume": 208936
         },
         {
           "time": "2026-09-11",
-          "open": 5469.0,
-          "high": 5545.5,
-          "low": 5444.5,
-          "close": 5516.0,
-          "volume": 335360
+          "open": 3400.2,
+          "high": 3411.0,
+          "low": 3373.7,
+          "close": 3383.0,
+          "volume": 112924
         },
         {
           "time": "2026-09-15",
-          "open": 5654.0,
-          "high": 5759.0,
-          "low": 5456.5,
-          "close": 5477.5,
-          "volume": 812335
+          "open": 3450.0,
+          "high": 3532.1,
+          "low": 3418.1,
+          "close": 3440.0,
+          "volume": 424602
         },
         {
           "time": "2026-09-16",
-          "open": 5522.0,
-          "high": 5529.5,
-          "low": 5390.5,
-          "close": 5440.0,
-          "volume": 412053
+          "open": 3434.0,
+          "high": 3441.9,
+          "low": 3355.1,
+          "close": 3373.0,
+          "volume": 185990
         },
         {
           "time": "2026-09-17",
-          "open": 5410.0,
-          "high": 5502.0,
-          "low": 5405.5,
-          "close": 5473.0,
-          "volume": 233465
+          "open": 3373.0,
+          "high": 3405.0,
+          "low": 3343.5,
+          "close": 3381.8,
+          "volume": 123676
         },
         {
           "time": "2026-09-18",
-          "open": 5476.0,
-          "high": 5500.0,
-          "low": 5389.0,
-          "close": 5416.0,
-          "volume": 494682
+          "open": 3399.0,
+          "high": 3399.0,
+          "low": 3266.7,
+          "close": 3266.7,
+          "volume": 297430
         },
         {
           "time": "2026-09-21",
-          "open": 5416.0,
-          "high": 5458.0,
-          "low": 5380.5,
-          "close": 5449.0,
-          "volume": 352582
+          "open": 3306.9,
+          "high": 3318.0,
+          "low": 3266.7,
+          "close": 3287.0,
+          "volume": 336930
         },
         {
           "time": "2026-09-22",
-          "open": 5454.5,
-          "high": 5463.0,
-          "low": 5359.0,
-          "close": 5366.0,
-          "volume": 350423
+          "open": 3295.0,
+          "high": 3295.0,
+          "low": 3200.0,
+          "close": 3220.0,
+          "volume": 523177
         },
         {
           "time": "2026-09-23",
-          "open": 5400.0,
-          "high": 5413.0,
-          "low": 5213.5,
-          "close": 5240.0,
-          "volume": 388889
+          "open": 3220.0,
+          "high": 3253.0,
+          "low": 3210.0,
+          "close": 3212.0,
+          "volume": 159930
         },
         {
           "time": "2026-09-24",
-          "open": 5188.0,
-          "high": 5345.0,
-          "low": 5188.0,
-          "close": 5277.0,
-          "volume": 411640
+          "open": 3212.0,
+          "high": 3235.0,
+          "low": 3169.0,
+          "close": 3183.8,
+          "volume": 220867
         },
         {
           "time": "2026-09-25",
-          "open": 5277.0,
-          "high": 5385.0,
-          "low": 5230.0,
-          "close": 5372.0,
-          "volume": 307915
+          "open": 3190.0,
+          "high": 3201.0,
+          "low": 3144.0,
+          "close": 3186.9,
+          "volume": 177199
         },
         {
           "time": "2026-09-28",
-          "open": 5372.0,
-          "high": 5377.5,
-          "low": 5285.0,
-          "close": 5328.5,
-          "volume": 335528
+          "open": 3190.0,
+          "high": 3212.6,
+          "low": 3161.7,
+          "close": 3191.0,
+          "volume": 162425
         },
         {
           "time": "2026-09-29",
-          "open": 5328.0,
-          "high": 5348.5,
-          "low": 5162.0,
-          "close": 5162.0,
-          "volume": 294063
+          "open": 3190.0,
+          "high": 3211.7,
+          "low": 3106.1,
+          "close": 3211.7,
+          "volume": 522063
         },
         {
           "time": "2026-09-30",
-          "open": 5200.0,
-          "high": 5397.0,
-          "low": 5200.0,
-          "close": 5279.0,
-          "volume": 611251
+          "open": 3150.0,
+          "high": 3203.0,
+          "low": 3085.0,
+          "close": 3088.9,
+          "volume": 356864
         },
         {
           "time": "2026-10-01",
-          "open": 5276.0,
-          "high": 5396.0,
-          "low": 5250.5,
-          "close": 5367.0,
-          "volume": 506268
+          "open": 3099.9,
+          "high": 3164.4,
+          "low": 3046.2,
+          "close": 3092.8,
+          "volume": 333513
         },
         {
           "time": "2026-10-05",
-          "open": 5448.0,
-          "high": 5620.0,
-          "low": 5387.5,
-          "close": 5530.0,
-          "volume": 768988
+          "open": 3130.5,
+          "high": 3148.4,
+          "low": 3070.1,
+          "close": 3105.0,
+          "volume": 237392
         },
         {
           "time": "2026-10-06",
-          "open": 5520.0,
-          "high": 5553.5,
-          "low": 5463.5,
-          "close": 5521.0,
-          "volume": 266663
+          "open": 3110.1,
+          "high": 3119.9,
+          "low": 3078.1,
+          "close": 3093.0,
+          "volume": 196732
         },
         {
           "time": "2026-10-07",
-          "open": 5513.5,
-          "high": 5529.0,
-          "low": 5447.5,
-          "close": 5507.0,
-          "volume": 298344
+          "open": 3100.0,
+          "high": 3134.0,
+          "low": 3077.3,
+          "close": 3082.5,
+          "volume": 178378
         },
         {
           "time": "2026-10-08",
-          "open": 5504.5,
-          "high": 5629.0,
-          "low": 5430.0,
-          "close": 5468.0,
-          "volume": 332743
+          "open": 3090.0,
+          "high": 3141.4,
+          "low": 2996.0,
+          "close": 2996.0,
+          "volume": 244061
         },
         {
           "time": "2026-10-09",
-          "open": 5499.0,
-          "high": 5789.0,
-          "low": 5499.0,
-          "close": 5770.0,
-          "volume": 773886
+          "open": 3014.9,
+          "high": 3165.0,
+          "low": 3010.6,
+          "close": 3130.0,
+          "volume": 627867
         },
         {
           "time": "2026-10-12",
-          "open": 5770.0,
-          "high": 5830.0,
-          "low": 5736.0,
-          "close": 5787.0,
-          "volume": 332431
+          "open": 3139.8,
+          "high": 3290.0,
+          "low": 3139.8,
+          "close": 3257.0,
+          "volume": 794936
         },
         {
           "time": "2026-10-13",
-          "open": 5801.0,
-          "high": 6008.5,
-          "low": 5787.0,
-          "close": 5988.0,
-          "volume": 1012839
+          "open": 3256.0,
+          "high": 3429.0,
+          "low": 3245.1,
+          "close": 3426.7,
+          "volume": 1037830
         },
         {
           "time": "2026-10-14",
-          "open": 5988.0,
-          "high": 6078.0,
-          "low": 5882.5,
-          "close": 5898.0,
-          "volume": 632681
+          "open": 3467.1,
+          "high": 3710.0,
+          "low": 3467.1,
+          "close": 3623.1,
+          "volume": 3980591
         },
         {
           "time": "2026-10-15",
-          "open": 5955.0,
-          "high": 6010.0,
-          "low": 5791.5,
-          "close": 5840.0,
-          "volume": 1334838
+          "open": 3649.0,
+          "high": 3717.0,
+          "low": 3633.9,
+          "close": 3700.0,
+          "volume": 1114438
         },
         {
           "time": "2026-10-16",
-          "open": 5600.0,
-          "high": 5755.0,
-          "low": 5492.0,
-          "close": 5741.0,
-          "volume": 2196570
+          "open": 3690.0,
+          "high": 3854.8,
+          "low": 3682.1,
+          "close": 3850.1,
+          "volume": 1323988
         },
         {
           "time": "2026-10-19",
-          "open": 5742.0,
-          "high": 5909.0,
-          "low": 5635.0,
-          "close": 5690.0,
-          "volume": 1277186
+          "open": 3858.0,
+          "high": 3867.2,
+          "low": 3765.3,
+          "close": 3790.0,
+          "volume": 477758
         },
         {
           "time": "2026-10-21",
-          "open": 5700.0,
-          "high": 5868.0,
-          "low": 5690.0,
-          "close": 5858.5,
-          "volume": 911865
+          "open": 3808.0,
+          "high": 3873.0,
+          "low": 3794.6,
+          "close": 3848.6,
+          "volume": 386322
         },
         {
           "time": "2026-10-22",
-          "open": 5820.0,
-          "high": 5906.5,
-          "low": 5733.5,
-          "close": 5740.5,
-          "volume": 738967
+          "open": 3845.7,
+          "high": 3899.0,
+          "low": 3813.8,
+          "close": 3846.8,
+          "volume": 501611
         },
         {
           "time": "2026-10-23",
-          "open": 5810.0,
-          "high": 5914.5,
-          "low": 5674.5,
-          "close": 5727.5,
-          "volume": 1173561
+          "open": 3880.2,
+          "high": 3915.0,
+          "low": 3692.8,
+          "close": 3700.0,
+          "volume": 368842
         },
         {
           "time": "2026-10-26",
-          "open": 5600.0,
-          "high": 5873.5,
-          "low": 5600.0,
-          "close": 5850.0,
-          "volume": 458956
+          "open": 3649.4,
+          "high": 3740.0,
+          "low": 3646.4,
+          "close": 3724.0,
+          "volume": 226493
         },
         {
           "time": "2026-10-27",
-          "open": 5800.0,
-          "high": 5861.0,
-          "low": 5690.0,
-          "close": 5832.5,
-          "volume": 930218
+          "open": 3724.0,
+          "high": 3769.7,
+          "low": 3671.0,
+          "close": 3723.4,
+          "volume": 285740
         },
         {
           "time": "2026-10-28",
-          "open": 5726.0,
-          "high": 5872.5,
-          "low": 5650.0,
-          "close": 5848.0,
-          "volume": 370086
+          "open": 3679.9,
+          "high": 3774.0,
+          "low": 3642.9,
+          "close": 3755.0,
+          "volume": 249486
         },
         {
           "time": "2026-10-29",
-          "open": 5845.0,
-          "high": 5905.5,
-          "low": 5800.0,
-          "close": 5880.0,
-          "volume": 450167
+          "open": 3755.0,
+          "high": 3838.1,
+          "low": 3747.7,
+          "close": 3804.0,
+          "volume": 161196
         },
         {
           "time": "2026-10-30",
-          "open": 5884.0,
-          "high": 6048.5,
-          "low": 5884.0,
-          "close": 6048.0,
-          "volume": 1108361
+          "open": 3809.0,
+          "high": 3848.4,
+          "low": 3777.2,
+          "close": 3790.0,
+          "volume": 203914
         },
         {
           "time": "2026-11-02",
-          "open": 6000.0,
-          "high": 6104.5,
-          "low": 5952.0,
-          "close": 6051.0,
-          "volume": 835738
+          "open": 3801.3,
+          "high": 3835.1,
+          "low": 3757.0,
+          "close": 3783.8,
+          "volume": 132993
         },
         {
           "time": "2026-11-03",
-          "open": 6089.0,
-          "high": 6135.0,
-          "low": 6055.0,
-          "close": 6097.0,
-          "volume": 388562
+          "open": 3800.0,
+          "high": 3835.8,
+          "low": 3708.0,
+          "close": 3716.8,
+          "volume": 172133
         },
         {
           "time": "2026-11-04",
-          "open": 6054.0,
-          "high": 6101.0,
-          "low": 5963.0,
-          "close": 6065.0,
-          "volume": 409225
+          "open": 3736.5,
+          "high": 3785.8,
+          "low": 3701.0,
+          "close": 3755.0,
+          "volume": 218257
         },
         {
           "time": "2026-11-05",
-          "open": 6070.0,
-          "high": 6209.0,
-          "low": 6070.0,
-          "close": 6109.5,
-          "volume": 608422
+          "open": 3803.4,
+          "high": 3953.0,
+          "low": 3795.0,
+          "close": 3920.0,
+          "volume": 447280
         },
         {
           "time": "2026-11-06",
-          "open": 6175.0,
-          "high": 6240.0,
-          "low": 6033.0,
-          "close": 6053.5,
-          "volume": 534110
+          "open": 3942.2,
+          "high": 3967.9,
+          "low": 3838.1,
+          "close": 3855.0,
+          "volume": 339824
         },
         {
           "time": "2026-11-09",
-          "open": 6000.0,
-          "high": 6040.0,
-          "low": 5910.0,
-          "close": 6040.0,
-          "volume": 481139
+          "open": 3870.0,
+          "high": 3906.9,
+          "low": 3794.0,
+          "close": 3889.9,
+          "volume": 194163
         },
         {
           "time": "2026-11-11",
-          "open": 6060.0,
-          "high": 6070.0,
-          "low": 5950.0,
-          "close": 5973.5,
-          "volume": 431913
+          "open": 3910.0,
+          "high": 3958.0,
+          "low": 3854.3,
+          "close": 3865.0,
+          "volume": 165829
         },
         {
           "time": "2026-11-12",
-          "open": 5950.0,
-          "high": 6045.5,
-          "low": 5894.0,
-          "close": 6030.0,
-          "volume": 392129
+          "open": 3865.0,
+          "high": 3901.1,
+          "low": 3823.3,
+          "close": 3862.0,
+          "volume": 137078
         },
         {
           "time": "2026-11-13",
-          "open": 6007.0,
-          "high": 6103.0,
-          "low": 5982.0,
-          "close": 6003.0,
-          "volume": 346539
+          "open": 3863.0,
+          "high": 3895.0,
+          "low": 3819.3,
+          "close": 3835.0,
+          "volume": 135388
         },
         {
           "time": "2026-11-16",
-          "open": 6005.0,
-          "high": 6102.5,
-          "low": 5940.0,
-          "close": 5978.5,
-          "volume": 291101
+          "open": 3836.9,
+          "high": 3872.1,
+          "low": 3717.1,
+          "close": 3750.0,
+          "volume": 161302
         },
         {
           "time": "2026-11-17",
-          "open": 5950.0,
-          "high": 6028.0,
-          "low": 5902.5,
-          "close": 5911.0,
-          "volume": 372327
+          "open": 3758.0,
+          "high": 3770.0,
+          "low": 3695.1,
+          "close": 3710.7,
+          "volume": 109382
         },
         {
           "time": "2026-11-18",
-          "open": 5900.0,
-          "high": 5910.0,
-          "low": 5820.0,
-          "close": 5857.0,
-          "volume": 266064
+          "open": 3714.0,
+          "high": 3722.3,
+          "low": 3656.0,
+          "close": 3670.0,
+          "volume": 103994
         },
         {
           "time": "2026-11-19",
-          "open": 5870.0,
-          "high": 5888.5,
-          "low": 5768.0,
-          "close": 5880.0,
-          "volume": 440032
+          "open": 3680.0,
+          "high": 3727.9,
+          "low": 3638.7,
+          "close": 3725.0,
+          "volume": 156144
         },
         {
           "time": "2026-11-20",
-          "open": 5851.5,
-          "high": 6215.0,
-          "low": 5831.0,
-          "close": 6124.0,
-          "volume": 1791480
+          "open": 3700.0,
+          "high": 3939.0,
+          "low": 3680.1,
+          "close": 3850.0,
+          "volume": 843476
         },
         {
           "time": "2026-11-23",
-          "open": 6159.5,
-          "high": 6339.5,
-          "low": 6136.0,
-          "close": 6282.5,
-          "volume": 1271394
+          "open": 3859.8,
+          "high": 3912.1,
+          "low": 3822.4,
+          "close": 3822.4,
+          "volume": 243795
         },
         {
           "time": "2026-11-25",
-          "open": 6339.5,
-          "high": 6420.5,
-          "low": 6120.0,
-          "close": 6120.0,
-          "volume": 476846
+          "open": 3876.4,
+          "high": 3917.8,
+          "low": 3811.0,
+          "close": 3819.4,
+          "volume": 136218
         },
         {
           "time": "2026-11-26",
-          "open": 6202.0,
-          "high": 6299.5,
-          "low": 6117.0,
-          "close": 6200.0,
-          "volume": 484479
+          "open": 3850.1,
+          "high": 3898.3,
+          "low": 3809.8,
+          "close": 3860.7,
+          "volume": 187767
         },
         {
           "time": "2026-11-27",
-          "open": 6200.0,
-          "high": 6320.0,
-          "low": 6173.0,
-          "close": 6320.0,
-          "volume": 539979
+          "open": 3860.7,
+          "high": 3947.0,
+          "low": 3812.1,
+          "close": 3877.3,
+          "volume": 310920
         },
         {
           "time": "2026-11-30",
-          "open": 6315.0,
-          "high": 6441.5,
-          "low": 6200.0,
-          "close": 6441.5,
-          "volume": 778963
+          "open": 3859.5,
+          "high": 3948.8,
+          "low": 3810.1,
+          "close": 3905.2,
+          "volume": 284336
         },
         {
           "time": "2026-12-01",
-          "open": 6350.0,
-          "high": 6350.0,
-          "low": 6217.5,
-          "close": 6290.0,
-          "volume": 421320
+          "open": 3940.1,
+          "high": 3942.9,
+          "low": 3842.6,
+          "close": 3870.0,
+          "volume": 225159
         },
         {
           "time": "2026-12-02",
-          "open": 6250.0,
-          "high": 6283.5,
-          "low": 6148.0,
-          "close": 6183.0,
-          "volume": 338446
+          "open": 3870.0,
+          "high": 3907.5,
+          "low": 3828.9,
+          "close": 3835.0,
+          "volume": 149706
         },
         {
           "time": "2026-12-03",
-          "open": 6201.5,
-          "high": 6256.5,
-          "low": 6100.5,
-          "close": 6148.0,
-          "volume": 217515
+          "open": 3877.0,
+          "high": 3892.4,
+          "low": 3740.0,
+          "close": 3744.0,
+          "volume": 158754
         },
         {
           "time": "2026-12-04",
-          "open": 6190.0,
-          "high": 6239.5,
-          "low": 6144.5,
-          "close": 6160.0,
-          "volume": 267175
+          "open": 3775.5,
+          "high": 3898.1,
+          "low": 3760.1,
+          "close": 3810.0,
+          "volume": 467175
         },
         {
           "time": "2026-12-07",
-          "open": 6204.5,
-          "high": 6451.0,
-          "low": 6191.0,
-          "close": 6401.0,
-          "volume": 941805
+          "open": 3812.0,
+          "high": 4155.0,
+          "low": 3812.0,
+          "close": 4071.0,
+          "volume": 3382710
+        },
+        {
+          "time": "2026-12-08",
+          "open": 4070.0,
+          "high": 4070.0,
+          "low": 3888.0,
+          "close": 3927.0,
+          "volume": 1149444
         },
         {
           "time": "2026-12-09",
-          "open": 6457.0,
-          "high": 6505.0,
-          "low": 6375.5,
-          "close": 6463.0,
-          "volume": 302602
+          "open": 3945.0,
+          "high": 4179.9,
+          "low": 3936.0,
+          "close": 4148.6,
+          "volume": 1643417
         }
       ],
-      "name": "Persistent Systems Ltd",
-      "sector": "IT & Software",
+      "name": "Tata Elxsi Ltd",
+      "sector": "Design & Tech",
       "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 AI & Digital Services",
-      "current_price": 6463.0,
-      "prev_close": 6401.0,
-      "day_change_pct": 0.97,
-      "52w_high": 6552.65,
-      "52w_low": 4229.81,
-      "pct_from_52w_high": -1.37,
-      "pct_from_52w_low": 52.8,
-      "sma_20": 6140.3,
-      "sma_50": 5889.85,
-      "sma_200": 5313.3,
-      "rsi_14": 64.5,
-      "macd_val": 124.71,
-      "macd_signal": 112.48,
-      "macd_hist": 12.23,
-      "vol_surge_ratio": 0.56,
-      "pe_ratio": 56.53,
-      "forward_pe": 36.73,
-      "peg_ratio": 2.24,
-      "pb_ratio": 11.87,
-      "roe": 22.9,
-      "profit_margins": 10.7,
-      "operating_margins": 14.8,
-      "debt_to_equity": 0.07,
+      "tracking_notes": "Nifty 250 Automotive ER&D",
+      "current_price": 4148.6,
+      "prev_close": 3927.0,
+      "day_change_pct": 5.64,
+      "52w_high": 5845.18,
+      "52w_low": 2996.0,
+      "pct_from_52w_high": -29.03,
+      "pct_from_52w_low": 38.47,
+      "sma_20": 3847.91,
+      "sma_50": 3657.91,
+      "sma_200": 3888.3,
+      "rsi_14": 65.1,
+      "macd_val": 78.06,
+      "macd_signal": 61.69,
+      "macd_hist": 16.37,
+      "vol_surge_ratio": 3.24,
+      "pe_ratio": 39.98,
+      "forward_pe": 29.27,
+      "peg_ratio": 4.82,
+      "pb_ratio": 8.87,
+      "roe": 23.9,
+      "profit_margins": 16.6,
+      "operating_margins": 20.9,
+      "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 30.3,
-      "earnings_growth_yoy": -26.3,
-      "q_sales_growth": 30.3,
-      "q_pat_growth": -26.3,
-      "free_cash_flow": 18411606016.0,
-      "target_mean_price": 5861.86,
-      "analyst_upside_pct": -9.3,
+      "rev_growth_yoy": 15.0,
+      "earnings_growth_yoy": 10.0,
+      "q_sales_growth": 15.0,
+      "q_pat_growth": 10.0,
+      "free_cash_flow": 7228850688.0,
+      "target_mean_price": 3564.93,
+      "analyst_upside_pct": -14.1,
       "recommendation_key": "Hold",
-      "dividend_yield": 56.0,
-      "promoter_holding": 31.7,
-      "institutional_holding": 46.2,
-      "public_holding": 22.1,
+      "dividend_yield": 184.0,
+      "promoter_holding": 44.9,
+      "institutional_holding": 14.5,
+      "public_holding": 40.6,
       "pledged_pct": 0.0,
       "is_20d_high_breakout": 0,
       "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 1,
+      "is_52w_high_breakout": 0,
       "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 6463.9,
-      "sell_trigger_level": 5756.46,
-      "dist_from_prev_close": 0.98,
+      "buy_trigger_level": 4163.31,
+      "sell_trigger_level": 3631.42,
+      "dist_from_prev_close": 6.02,
       "is_breakout_done_today": 1,
       "upcoming_event_str": "None",
       "strengths": [
-        "Strong YoY Sales Growth (+30.3%)",
-        "High Return on Equity (22.9% ROE)",
-        "Healthy Low Debt (D/E 0.07)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 0.6x Volume Surge"
+        "Strong YoY Sales Growth (+15.0%)",
+        "High Return on Equity (23.9% ROE)",
+        "Healthy Low Debt (D/E 0.05)",
+        "Trading Above 200-Day EMA Long-term Uptrend"
       ],
       "weaknesses": [
-        "Earnings De-growth YoY (-26.3%)"
+        "No Major Red Flags Detected"
       ],
-      "fundamental_score": 25.0,
-      "technical_score": 46.0,
-      "composite_score": 75,
-      "long_term_signal": "STRONG BUY",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 5987.8,
-      "swing_target_1": 7123.0,
-      "swing_target_2": 7571.8,
+      "fundamental_score": 31.0,
+      "technical_score": 39.0,
+      "composite_score": 74,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "BREAKOUT BUY",
+      "intraday_signal": "MOMENTUM SCALP BUY",
+      "swing_stoploss": 3851.88,
+      "swing_target_1": 4560.7,
+      "swing_target_2": 4840.94,
       "rationale": [
-        "YoY Revenue up 30.3%",
-        "Trading near 52-Week High",
+        "YoY Revenue up 15.0%",
         "Above 200-day EMA long-term uptrend"
       ],
       "corporate_actions": [
-        "Attractive Dividend Yield: 56.00%"
+        "Attractive Dividend Yield: 184.00%"
       ],
       "events": null,
       "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 6495.31,
-      "wyckoff_ice": 5756.46,
-      "wyckoff_breakout": 6508.3,
+      "wyckoff_creek": 4169.34,
+      "wyckoff_ice": 3631.42,
+      "wyckoff_breakout": 4177.68,
       "wyckoff_dist_to_breakout_pct": 0.7,
-      "wyckoff_stoploss": 5814.02,
-      "wyckoff_stoploss_pct": 10.04,
-      "wyckoff_target_1": 7234.16,
-      "wyckoff_target_2": 7973.01,
+      "wyckoff_stoploss": 3667.73,
+      "wyckoff_stoploss_pct": 11.59,
+      "wyckoff_target_1": 4707.26,
+      "wyckoff_target_2": 5245.18,
       "wyckoff_signal": "JAC BREAKOUT BUY",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b96495.31).",
-        "Volume surge 0.6x confirms institutional demand absorption.",
-        "Cause of 738.85 pts horizontal accumulation ready to unlock upward effect."
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b94169.34).",
+        "Volume surge 3.2x confirms institutional demand absorption.",
+        "Cause of 537.92 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -17314,31 +16726,31 @@ window.nifty250Data = {
           "open": 625.0,
           "high": 633.5,
           "low": 623.0,
-          "close": 626.2,
-          "volume": 81058
+          "close": 626.95,
+          "volume": 82222
         }
       ],
       "name": "Metropolis Healthcare",
       "sector": "Diagnostics",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Pathology Labs",
-      "current_price": 626.2,
+      "current_price": 626.95,
       "prev_close": 631.2,
-      "day_change_pct": -0.79,
+      "day_change_pct": -0.67,
       "52w_high": 638.0,
       "52w_low": 410.71,
-      "pct_from_52w_high": -1.85,
-      "pct_from_52w_low": 52.47,
-      "sma_20": 586.21,
-      "sma_50": 562.34,
+      "pct_from_52w_high": -1.73,
+      "pct_from_52w_low": 52.65,
+      "sma_20": 586.24,
+      "sma_50": 562.35,
       "sma_200": 533.27,
-      "rsi_14": 69.8,
-      "macd_val": 17.83,
-      "macd_signal": 12.47,
-      "macd_hist": 5.36,
+      "rsi_14": 70.3,
+      "macd_val": 17.89,
+      "macd_signal": 12.48,
+      "macd_hist": 5.41,
       "vol_surge_ratio": 0.24,
-      "pe_ratio": 58.09,
-      "forward_pe": 39.48,
+      "pe_ratio": 58.16,
+      "forward_pe": 39.52,
       "peg_ratio": 109.23,
       "pb_ratio": 7.9,
       "roe": 14.6,
@@ -17352,7 +16764,7 @@ window.nifty250Data = {
       "q_pat_growth": 42.2,
       "free_cash_flow": 3486545920.0,
       "target_mean_price": 683.0,
-      "analyst_upside_pct": 9.1,
+      "analyst_upside_pct": 8.9,
       "recommendation_key": "None",
       "dividend_yield": 32.0,
       "promoter_holding": 47.8,
@@ -17378,14 +16790,14 @@ window.nifty250Data = {
         "No Major Red Flags Detected"
       ],
       "fundamental_score": 32.0,
-      "technical_score": 32.0,
-      "composite_score": 71,
+      "technical_score": 34.0,
+      "composite_score": 73,
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 555.25,
-      "swing_target_1": 724.74,
-      "swing_target_2": 791.75,
+      "swing_stoploss": 555.81,
+      "swing_target_1": 725.75,
+      "swing_target_2": 792.94,
       "rationale": [
         "YoY Revenue up 15.8%",
         "YoY Profit up 42.2%",
@@ -17395,22 +16807,22 @@ window.nifty250Data = {
         "Attractive Dividend Yield: 32.00%"
       ],
       "events": null,
-      "wyckoff_phase": "Phase B",
+      "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_event": "Last Point of Support (LPS / Backup)",
       "wyckoff_creek": 639.28,
       "wyckoff_ice": 555.74,
-      "wyckoff_breakout": 639.28,
-      "wyckoff_dist_to_breakout_pct": 2.09,
-      "wyckoff_stoploss": 544.63,
-      "wyckoff_stoploss_pct": 13.03,
+      "wyckoff_breakout": 642.48,
+      "wyckoff_dist_to_breakout_pct": 2.48,
+      "wyckoff_stoploss": 566.85,
+      "wyckoff_stoploss_pct": 9.59,
       "wyckoff_target_1": 722.82,
       "wyckoff_target_2": 806.36,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_signal": "LPS PULLBACK BUY",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b9555.74 (Ice) to \u20b9639.28 (Creek).",
-        "Consolidation inside 83.54 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+        "Last Point of Support (LPS) successfully holding above Creek (\u20b9639.28).",
+        "Low-volume pullback demonstrates floating supply is exhausted.",
+        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -17894,33 +17306,33 @@ window.nifty250Data = {
           "open": 9698.0,
           "high": 9799.0,
           "low": 9654.5,
-          "close": 9737.0,
-          "volume": 83247
+          "close": 9749.5,
+          "volume": 89498
         }
       ],
       "name": "Oracle Financial Services",
       "sector": "Banking Software",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Core Banking Product",
-      "current_price": 9737.0,
+      "current_price": 9749.5,
       "prev_close": 9744.0,
-      "day_change_pct": -0.07,
+      "day_change_pct": 0.06,
       "52w_high": 12540.0,
       "52w_low": 6060.86,
-      "pct_from_52w_high": -22.35,
-      "pct_from_52w_low": 60.65,
-      "sma_20": 9706.83,
-      "sma_50": 10051.05,
-      "sma_200": 9673.3,
-      "rsi_14": 48.1,
-      "macd_val": -140.5,
-      "macd_signal": -182.55,
-      "macd_hist": 42.04,
-      "vol_surge_ratio": 0.47,
-      "pe_ratio": 23.85,
-      "forward_pe": 20.97,
+      "pct_from_52w_high": -22.25,
+      "pct_from_52w_low": 60.86,
+      "sma_20": 9707.45,
+      "sma_50": 10051.3,
+      "sma_200": 9673.36,
+      "rsi_14": 48.5,
+      "macd_val": -139.51,
+      "macd_signal": -182.35,
+      "macd_hist": 42.84,
+      "vol_surge_ratio": 0.51,
+      "pe_ratio": 23.88,
+      "forward_pe": 21.0,
       "peg_ratio": 1.75,
-      "pb_ratio": 11.03,
+      "pb_ratio": 11.04,
       "roe": 47.4,
       "profit_margins": 39.4,
       "operating_margins": 53.3,
@@ -17932,7 +17344,7 @@ window.nifty250Data = {
       "q_pat_growth": 28.5,
       "free_cash_flow": 35813498880.0,
       "target_mean_price": 13055.0,
-      "analyst_upside_pct": 34.1,
+      "analyst_upside_pct": 33.9,
       "recommendation_key": "None",
       "dividend_yield": 277.0,
       "promoter_holding": 72.3,
@@ -17963,9 +17375,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 9216.14,
-      "swing_target_1": 10460.42,
-      "swing_target_2": 10952.34,
+      "swing_stoploss": 9226.84,
+      "swing_target_1": 10475.41,
+      "swing_target_2": 10969.04,
       "rationale": [
         "YoY Profit up 28.5%",
         "Above 200-day EMA long-term uptrend"
@@ -17980,9 +17392,9 @@ window.nifty250Data = {
       "wyckoff_creek": 10242.94,
       "wyckoff_ice": 9182.1,
       "wyckoff_breakout": 10242.94,
-      "wyckoff_dist_to_breakout_pct": 5.2,
+      "wyckoff_dist_to_breakout_pct": 5.06,
       "wyckoff_stoploss": 8998.46,
-      "wyckoff_stoploss_pct": 7.58,
+      "wyckoff_stoploss_pct": 7.7,
       "wyckoff_target_1": 11303.78,
       "wyckoff_target_2": 12364.62,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -18473,30 +17885,30 @@ window.nifty250Data = {
           "open": 1203.0,
           "high": 1246.7,
           "low": 1187.5,
-          "close": 1206.3,
-          "volume": 3484221
+          "close": 1206.5,
+          "volume": 3579714
         }
       ],
       "name": "PB Fintech Ltd",
       "sector": "Insurtech",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Policybazaar Growth",
-      "current_price": 1206.3,
+      "current_price": 1206.5,
       "prev_close": 1209.0,
-      "day_change_pct": -0.22,
+      "day_change_pct": -0.21,
       "52w_high": 1964.2,
       "52w_low": 916.0,
-      "pct_from_52w_high": -38.59,
-      "pct_from_52w_low": 31.69,
-      "sma_20": 1111.42,
+      "pct_from_52w_high": -38.58,
+      "pct_from_52w_low": 31.71,
+      "sma_20": 1111.43,
       "sma_50": 1063.14,
       "sma_200": 1483.92,
       "rsi_14": 62.4,
-      "macd_val": 34.68,
+      "macd_val": 34.7,
       "macd_signal": 16.64,
-      "macd_hist": 18.04,
-      "vol_surge_ratio": 0.79,
-      "pe_ratio": 69.65,
+      "macd_hist": 18.05,
+      "vol_surge_ratio": 0.81,
+      "pe_ratio": 69.66,
       "forward_pe": 42.46,
       "peg_ratio": 0.93,
       "pb_ratio": 7.18,
@@ -18511,7 +17923,7 @@ window.nifty250Data = {
       "q_pat_growth": 42.9,
       "free_cash_flow": -1908662528.0,
       "target_mean_price": 1454.22,
-      "analyst_upside_pct": 20.6,
+      "analyst_upside_pct": 20.5,
       "recommendation_key": "Buy",
       "dividend_yield": 0.0,
       "promoter_holding": 19.7,
@@ -18541,9 +17953,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1015.08,
-      "swing_target_1": 1471.88,
-      "swing_target_2": 1652.48,
+      "swing_stoploss": 1015.25,
+      "swing_target_1": 1472.13,
+      "swing_target_2": 1652.76,
       "rationale": [
         "YoY Revenue up 35.0%",
         "YoY Profit up 42.9%"
@@ -18556,9 +17968,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1221.24,
       "wyckoff_ice": 939.42,
       "wyckoff_breakout": 1227.35,
-      "wyckoff_dist_to_breakout_pct": 1.75,
+      "wyckoff_dist_to_breakout_pct": 1.73,
       "wyckoff_stoploss": 958.21,
-      "wyckoff_stoploss_pct": 20.57,
+      "wyckoff_stoploss_pct": 20.58,
       "wyckoff_target_1": 1503.06,
       "wyckoff_target_2": 1784.88,
       "wyckoff_signal": "LPS PULLBACK BUY",
@@ -19049,31 +18461,31 @@ window.nifty250Data = {
           "open": 415.05,
           "high": 430.05,
           "low": 415.05,
-          "close": 428.0,
-          "volume": 1238744
+          "close": 427.0,
+          "volume": 1255662
         }
       ],
       "name": "Apollo Tyres Ltd",
       "sector": "Auto Tyres",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Commercial Vehicle Tyres",
-      "current_price": 428.0,
+      "current_price": 427.0,
       "prev_close": 415.65,
-      "day_change_pct": 2.97,
+      "day_change_pct": 2.73,
       "52w_high": 525.32,
       "52w_low": 363.22,
-      "pct_from_52w_high": -18.53,
-      "pct_from_52w_low": 17.83,
-      "sma_20": 421.22,
-      "sma_50": 408.44,
-      "sma_200": 419.46,
-      "rsi_14": 57.7,
-      "macd_val": 2.98,
-      "macd_signal": 3.83,
-      "macd_hist": -0.85,
-      "vol_surge_ratio": 1.36,
-      "pe_ratio": 15.54,
-      "forward_pe": 13.39,
+      "pct_from_52w_high": -18.72,
+      "pct_from_52w_low": 17.56,
+      "sma_20": 421.17,
+      "sma_50": 408.42,
+      "sma_200": 419.45,
+      "rsi_14": 57.2,
+      "macd_val": 2.9,
+      "macd_signal": 3.81,
+      "macd_hist": -0.91,
+      "vol_surge_ratio": 1.38,
+      "pe_ratio": 15.5,
+      "forward_pe": 13.38,
       "peg_ratio": 1.38,
       "pb_ratio": 1.54,
       "roe": 10.5,
@@ -19087,7 +18499,7 @@ window.nifty250Data = {
       "q_pat_growth": 13.5,
       "free_cash_flow": -7419635200.0,
       "target_mean_price": 499.4,
-      "analyst_upside_pct": 16.7,
+      "analyst_upside_pct": 17.0,
       "recommendation_key": "None",
       "dividend_yield": 144.0,
       "promoter_holding": 45.4,
@@ -19117,9 +18529,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 408.48,
-      "swing_target_1": 455.11,
-      "swing_target_2": 473.54,
+      "swing_stoploss": 407.65,
+      "swing_target_1": 453.87,
+      "swing_target_2": 472.14,
       "rationale": [
         "YoY Revenue up 16.6%",
         "YoY Profit up 13.5%",
@@ -19135,9 +18547,9 @@ window.nifty250Data = {
       "wyckoff_creek": 440.68,
       "wyckoff_ice": 407.18,
       "wyckoff_breakout": 440.68,
-      "wyckoff_dist_to_breakout_pct": 2.96,
+      "wyckoff_dist_to_breakout_pct": 3.2,
       "wyckoff_stoploss": 399.04,
-      "wyckoff_stoploss_pct": 6.77,
+      "wyckoff_stoploss_pct": 6.55,
       "wyckoff_target_1": 474.18,
       "wyckoff_target_2": 507.68,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -19628,33 +19040,33 @@ window.nifty250Data = {
           "open": 721.0,
           "high": 748.35,
           "low": 721.0,
-          "close": 735.6,
-          "volume": 1941923
+          "close": 736.05,
+          "volume": 1957083
         }
       ],
       "name": "Computer Age Management",
       "sector": "Fintech Depository",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Mutual Fund RTA",
-      "current_price": 735.6,
+      "current_price": 736.05,
       "prev_close": 724.0,
-      "day_change_pct": 1.6,
+      "day_change_pct": 1.66,
       "52w_high": 834.21,
       "52w_low": 603.67,
-      "pct_from_52w_high": -11.82,
-      "pct_from_52w_low": 21.85,
-      "sma_20": 728.41,
+      "pct_from_52w_high": -11.77,
+      "pct_from_52w_low": 21.93,
+      "sma_20": 728.43,
       "sma_50": 700.38,
-      "sma_200": 727.71,
-      "rsi_14": 56.1,
-      "macd_val": 7.68,
-      "macd_signal": 8.69,
-      "macd_hist": -1.02,
+      "sma_200": 727.72,
+      "rsi_14": 56.3,
+      "macd_val": 7.71,
+      "macd_signal": 8.7,
+      "macd_hist": -0.99,
       "vol_surge_ratio": 1.09,
-      "pe_ratio": 36.02,
-      "forward_pe": 29.08,
+      "pe_ratio": 36.05,
+      "forward_pe": 29.09,
       "peg_ratio": 2.39,
-      "pb_ratio": 12.66,
+      "pb_ratio": 12.67,
       "roe": 38.2,
       "profit_margins": 32.1,
       "operating_margins": 39.4,
@@ -19666,7 +19078,7 @@ window.nifty250Data = {
       "q_pat_growth": 14.1,
       "free_cash_flow": 2857695488.0,
       "target_mean_price": 874.33,
-      "analyst_upside_pct": 18.9,
+      "analyst_upside_pct": 18.8,
       "recommendation_key": "None",
       "dividend_yield": 182.0,
       "promoter_holding": 3.1,
@@ -19696,9 +19108,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 711.69,
-      "swing_target_1": 768.8,
-      "swing_target_2": 791.38,
+      "swing_stoploss": 712.07,
+      "swing_target_1": 769.35,
+      "swing_target_2": 792.0,
       "rationale": [
         "YoY Profit up 14.1%",
         "Above 200-day EMA long-term uptrend"
@@ -19713,9 +19125,9 @@ window.nifty250Data = {
       "wyckoff_creek": 773.54,
       "wyckoff_ice": 705.09,
       "wyckoff_breakout": 773.54,
-      "wyckoff_dist_to_breakout_pct": 5.16,
+      "wyckoff_dist_to_breakout_pct": 5.09,
       "wyckoff_stoploss": 690.99,
-      "wyckoff_stoploss_pct": 6.06,
+      "wyckoff_stoploss_pct": 6.12,
       "wyckoff_target_1": 841.99,
       "wyckoff_target_2": 910.44,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -20206,30 +19618,30 @@ window.nifty250Data = {
           "open": 212.2,
           "high": 214.95,
           "low": 210.5,
-          "close": 210.84,
-          "volume": 14407449
+          "close": 210.9,
+          "volume": 14604042
         }
       ],
       "name": "Union Bank of India",
       "sector": "Public Bank",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Public Credit Growth",
-      "current_price": 210.84,
+      "current_price": 210.9,
       "prev_close": 212.2,
-      "day_change_pct": -0.64,
+      "day_change_pct": -0.61,
       "52w_high": 219.72,
       "52w_low": 141.69,
-      "pct_from_52w_high": -4.04,
-      "pct_from_52w_low": 48.8,
+      "pct_from_52w_high": -4.01,
+      "pct_from_52w_low": 48.85,
       "sma_20": 209.82,
-      "sma_50": 190.79,
+      "sma_50": 190.8,
       "sma_200": 177.83,
       "rsi_14": 58.9,
-      "macd_val": 5.65,
+      "macd_val": 5.66,
       "macd_signal": 6.75,
       "macd_hist": -1.09,
-      "vol_surge_ratio": 0.86,
-      "pe_ratio": 7.2,
+      "vol_surge_ratio": 0.87,
+      "pe_ratio": 7.32,
       "forward_pe": 7.33,
       "peg_ratio": 0.23,
       "pb_ratio": 1.13,
@@ -20275,9 +19687,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 202.91,
-      "swing_target_1": 221.85,
-      "swing_target_2": 229.34,
+      "swing_stoploss": 202.97,
+      "swing_target_1": 221.91,
+      "swing_target_2": 229.39,
       "rationale": [
         "YoY Revenue up 15.6%",
         "YoY Profit up 29.3%",
@@ -20293,9 +19705,9 @@ window.nifty250Data = {
       "wyckoff_creek": 220.16,
       "wyckoff_ice": 186.43,
       "wyckoff_breakout": 220.16,
-      "wyckoff_dist_to_breakout_pct": 4.42,
+      "wyckoff_dist_to_breakout_pct": 4.39,
       "wyckoff_stoploss": 182.7,
-      "wyckoff_stoploss_pct": 13.35,
+      "wyckoff_stoploss_pct": 13.37,
       "wyckoff_target_1": 253.89,
       "wyckoff_target_2": 287.62,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -20786,33 +20198,33 @@ window.nifty250Data = {
           "open": 3890.1,
           "high": 3937.9,
           "low": 3818.0,
-          "close": 3824.7,
-          "volume": 251307
+          "close": 3834.6,
+          "volume": 261340
         }
       ],
       "name": "KEI Industries Ltd",
       "sector": "Cables & Wires",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Power Capex",
-      "current_price": 3824.7,
+      "current_price": 3834.6,
       "prev_close": 3895.0,
-      "day_change_pct": -1.8,
+      "day_change_pct": -1.55,
       "52w_high": 5899.0,
       "52w_low": 3626.0,
-      "pct_from_52w_high": -35.16,
-      "pct_from_52w_low": 5.48,
-      "sma_20": 3821.8,
-      "sma_50": 4087.21,
-      "sma_200": 4765.92,
-      "rsi_14": 46.6,
-      "macd_val": -86.59,
-      "macd_signal": -115.62,
-      "macd_hist": 29.03,
-      "vol_surge_ratio": 0.48,
-      "pe_ratio": 34.66,
-      "forward_pe": 27.41,
+      "pct_from_52w_high": -35.0,
+      "pct_from_52w_low": 5.75,
+      "sma_20": 3822.3,
+      "sma_50": 4087.4,
+      "sma_200": 4765.97,
+      "rsi_14": 47.1,
+      "macd_val": -85.8,
+      "macd_signal": -115.47,
+      "macd_hist": 29.66,
+      "vol_surge_ratio": 0.5,
+      "pe_ratio": 34.74,
+      "forward_pe": 27.19,
       "peg_ratio": 1.32,
-      "pb_ratio": 5.08,
+      "pb_ratio": 5.5,
       "roe": 15.8,
       "profit_margins": 7.9,
       "operating_margins": 9.9,
@@ -20824,7 +20236,7 @@ window.nifty250Data = {
       "q_pat_growth": 28.9,
       "free_cash_flow": -12309579776.0,
       "target_mean_price": 5067.17,
-      "analyst_upside_pct": 32.5,
+      "analyst_upside_pct": 32.1,
       "recommendation_key": "Buy",
       "dividend_yield": 12.0,
       "promoter_holding": 36.0,
@@ -20854,9 +20266,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 3639.66,
-      "swing_target_1": 4081.7,
-      "swing_target_2": 4256.45,
+      "swing_stoploss": 3647.68,
+      "swing_target_1": 4094.21,
+      "swing_target_2": 4270.75,
       "rationale": [
         "YoY Revenue up 39.4%",
         "YoY Profit up 28.9%"
@@ -20871,9 +20283,9 @@ window.nifty250Data = {
       "wyckoff_creek": 4222.43,
       "wyckoff_ice": 3618.75,
       "wyckoff_breakout": 4222.43,
-      "wyckoff_dist_to_breakout_pct": 10.4,
+      "wyckoff_dist_to_breakout_pct": 10.11,
       "wyckoff_stoploss": 3546.38,
-      "wyckoff_stoploss_pct": 7.28,
+      "wyckoff_stoploss_pct": 7.52,
       "wyckoff_target_1": 4826.11,
       "wyckoff_target_2": 5429.79,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -20881,6 +20293,1745 @@ window.nifty250Data = {
         "Phase B Cause Building inside Trading Range: \u20b93618.75 (Ice) to \u20b94222.43 (Creek).",
         "Consolidation inside 603.68 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "PERSISTENT.NS",
+      "clean_symbol": "PERSISTENT",
+      "candles": [
+        {
+          "time": "2026-09-09",
+          "open": 5490.0,
+          "high": 5490.0,
+          "low": 5372.5,
+          "close": 5419.0,
+          "volume": 599190
+        },
+        {
+          "time": "2026-09-10",
+          "open": 5404.5,
+          "high": 5560.0,
+          "low": 5370.5,
+          "close": 5509.5,
+          "volume": 516940
+        },
+        {
+          "time": "2026-09-11",
+          "open": 5469.0,
+          "high": 5545.5,
+          "low": 5444.5,
+          "close": 5516.0,
+          "volume": 335360
+        },
+        {
+          "time": "2026-09-15",
+          "open": 5654.0,
+          "high": 5759.0,
+          "low": 5456.5,
+          "close": 5477.5,
+          "volume": 812335
+        },
+        {
+          "time": "2026-09-16",
+          "open": 5522.0,
+          "high": 5529.5,
+          "low": 5390.5,
+          "close": 5440.0,
+          "volume": 412053
+        },
+        {
+          "time": "2026-09-17",
+          "open": 5410.0,
+          "high": 5502.0,
+          "low": 5405.5,
+          "close": 5473.0,
+          "volume": 233465
+        },
+        {
+          "time": "2026-09-18",
+          "open": 5476.0,
+          "high": 5500.0,
+          "low": 5389.0,
+          "close": 5416.0,
+          "volume": 494682
+        },
+        {
+          "time": "2026-09-21",
+          "open": 5416.0,
+          "high": 5458.0,
+          "low": 5380.5,
+          "close": 5449.0,
+          "volume": 352582
+        },
+        {
+          "time": "2026-09-22",
+          "open": 5454.5,
+          "high": 5463.0,
+          "low": 5359.0,
+          "close": 5366.0,
+          "volume": 350423
+        },
+        {
+          "time": "2026-09-23",
+          "open": 5400.0,
+          "high": 5413.0,
+          "low": 5213.5,
+          "close": 5240.0,
+          "volume": 388889
+        },
+        {
+          "time": "2026-09-24",
+          "open": 5188.0,
+          "high": 5345.0,
+          "low": 5188.0,
+          "close": 5277.0,
+          "volume": 411640
+        },
+        {
+          "time": "2026-09-25",
+          "open": 5277.0,
+          "high": 5385.0,
+          "low": 5230.0,
+          "close": 5372.0,
+          "volume": 307915
+        },
+        {
+          "time": "2026-09-28",
+          "open": 5372.0,
+          "high": 5377.5,
+          "low": 5285.0,
+          "close": 5328.5,
+          "volume": 335528
+        },
+        {
+          "time": "2026-09-29",
+          "open": 5328.0,
+          "high": 5348.5,
+          "low": 5162.0,
+          "close": 5162.0,
+          "volume": 294063
+        },
+        {
+          "time": "2026-09-30",
+          "open": 5200.0,
+          "high": 5397.0,
+          "low": 5200.0,
+          "close": 5279.0,
+          "volume": 611251
+        },
+        {
+          "time": "2026-10-01",
+          "open": 5276.0,
+          "high": 5396.0,
+          "low": 5250.5,
+          "close": 5367.0,
+          "volume": 506268
+        },
+        {
+          "time": "2026-10-05",
+          "open": 5448.0,
+          "high": 5620.0,
+          "low": 5387.5,
+          "close": 5530.0,
+          "volume": 768988
+        },
+        {
+          "time": "2026-10-06",
+          "open": 5520.0,
+          "high": 5553.5,
+          "low": 5463.5,
+          "close": 5521.0,
+          "volume": 266663
+        },
+        {
+          "time": "2026-10-07",
+          "open": 5513.5,
+          "high": 5529.0,
+          "low": 5447.5,
+          "close": 5507.0,
+          "volume": 298344
+        },
+        {
+          "time": "2026-10-08",
+          "open": 5504.5,
+          "high": 5629.0,
+          "low": 5430.0,
+          "close": 5468.0,
+          "volume": 332743
+        },
+        {
+          "time": "2026-10-09",
+          "open": 5499.0,
+          "high": 5789.0,
+          "low": 5499.0,
+          "close": 5770.0,
+          "volume": 773886
+        },
+        {
+          "time": "2026-10-12",
+          "open": 5770.0,
+          "high": 5830.0,
+          "low": 5736.0,
+          "close": 5787.0,
+          "volume": 332431
+        },
+        {
+          "time": "2026-10-13",
+          "open": 5801.0,
+          "high": 6008.5,
+          "low": 5787.0,
+          "close": 5988.0,
+          "volume": 1012839
+        },
+        {
+          "time": "2026-10-14",
+          "open": 5988.0,
+          "high": 6078.0,
+          "low": 5882.5,
+          "close": 5898.0,
+          "volume": 632681
+        },
+        {
+          "time": "2026-10-15",
+          "open": 5955.0,
+          "high": 6010.0,
+          "low": 5791.5,
+          "close": 5840.0,
+          "volume": 1334838
+        },
+        {
+          "time": "2026-10-16",
+          "open": 5600.0,
+          "high": 5755.0,
+          "low": 5492.0,
+          "close": 5741.0,
+          "volume": 2196570
+        },
+        {
+          "time": "2026-10-19",
+          "open": 5742.0,
+          "high": 5909.0,
+          "low": 5635.0,
+          "close": 5690.0,
+          "volume": 1277186
+        },
+        {
+          "time": "2026-10-21",
+          "open": 5700.0,
+          "high": 5868.0,
+          "low": 5690.0,
+          "close": 5858.5,
+          "volume": 911865
+        },
+        {
+          "time": "2026-10-22",
+          "open": 5820.0,
+          "high": 5906.5,
+          "low": 5733.5,
+          "close": 5740.5,
+          "volume": 738967
+        },
+        {
+          "time": "2026-10-23",
+          "open": 5810.0,
+          "high": 5914.5,
+          "low": 5674.5,
+          "close": 5727.5,
+          "volume": 1173561
+        },
+        {
+          "time": "2026-10-26",
+          "open": 5600.0,
+          "high": 5873.5,
+          "low": 5600.0,
+          "close": 5850.0,
+          "volume": 458956
+        },
+        {
+          "time": "2026-10-27",
+          "open": 5800.0,
+          "high": 5861.0,
+          "low": 5690.0,
+          "close": 5832.5,
+          "volume": 930218
+        },
+        {
+          "time": "2026-10-28",
+          "open": 5726.0,
+          "high": 5872.5,
+          "low": 5650.0,
+          "close": 5848.0,
+          "volume": 370086
+        },
+        {
+          "time": "2026-10-29",
+          "open": 5845.0,
+          "high": 5905.5,
+          "low": 5800.0,
+          "close": 5880.0,
+          "volume": 450167
+        },
+        {
+          "time": "2026-10-30",
+          "open": 5884.0,
+          "high": 6048.5,
+          "low": 5884.0,
+          "close": 6048.0,
+          "volume": 1108361
+        },
+        {
+          "time": "2026-11-02",
+          "open": 6000.0,
+          "high": 6104.5,
+          "low": 5952.0,
+          "close": 6051.0,
+          "volume": 835738
+        },
+        {
+          "time": "2026-11-03",
+          "open": 6089.0,
+          "high": 6135.0,
+          "low": 6055.0,
+          "close": 6097.0,
+          "volume": 388562
+        },
+        {
+          "time": "2026-11-04",
+          "open": 6054.0,
+          "high": 6101.0,
+          "low": 5963.0,
+          "close": 6065.0,
+          "volume": 409225
+        },
+        {
+          "time": "2026-11-05",
+          "open": 6070.0,
+          "high": 6209.0,
+          "low": 6070.0,
+          "close": 6109.5,
+          "volume": 608422
+        },
+        {
+          "time": "2026-11-06",
+          "open": 6175.0,
+          "high": 6240.0,
+          "low": 6033.0,
+          "close": 6053.5,
+          "volume": 534110
+        },
+        {
+          "time": "2026-11-09",
+          "open": 6000.0,
+          "high": 6040.0,
+          "low": 5910.0,
+          "close": 6040.0,
+          "volume": 481139
+        },
+        {
+          "time": "2026-11-11",
+          "open": 6060.0,
+          "high": 6070.0,
+          "low": 5950.0,
+          "close": 5973.5,
+          "volume": 431913
+        },
+        {
+          "time": "2026-11-12",
+          "open": 5950.0,
+          "high": 6045.5,
+          "low": 5894.0,
+          "close": 6030.0,
+          "volume": 392129
+        },
+        {
+          "time": "2026-11-13",
+          "open": 6007.0,
+          "high": 6103.0,
+          "low": 5982.0,
+          "close": 6003.0,
+          "volume": 346539
+        },
+        {
+          "time": "2026-11-16",
+          "open": 6005.0,
+          "high": 6102.5,
+          "low": 5940.0,
+          "close": 5978.5,
+          "volume": 291101
+        },
+        {
+          "time": "2026-11-17",
+          "open": 5950.0,
+          "high": 6028.0,
+          "low": 5902.5,
+          "close": 5911.0,
+          "volume": 372327
+        },
+        {
+          "time": "2026-11-18",
+          "open": 5900.0,
+          "high": 5910.0,
+          "low": 5820.0,
+          "close": 5857.0,
+          "volume": 266064
+        },
+        {
+          "time": "2026-11-19",
+          "open": 5870.0,
+          "high": 5888.5,
+          "low": 5768.0,
+          "close": 5880.0,
+          "volume": 440032
+        },
+        {
+          "time": "2026-11-20",
+          "open": 5851.5,
+          "high": 6215.0,
+          "low": 5831.0,
+          "close": 6124.0,
+          "volume": 1791480
+        },
+        {
+          "time": "2026-11-23",
+          "open": 6159.5,
+          "high": 6339.5,
+          "low": 6136.0,
+          "close": 6282.5,
+          "volume": 1271394
+        },
+        {
+          "time": "2026-11-25",
+          "open": 6339.5,
+          "high": 6420.5,
+          "low": 6120.0,
+          "close": 6120.0,
+          "volume": 476846
+        },
+        {
+          "time": "2026-11-26",
+          "open": 6202.0,
+          "high": 6299.5,
+          "low": 6117.0,
+          "close": 6200.0,
+          "volume": 484479
+        },
+        {
+          "time": "2026-11-27",
+          "open": 6200.0,
+          "high": 6320.0,
+          "low": 6173.0,
+          "close": 6320.0,
+          "volume": 539979
+        },
+        {
+          "time": "2026-11-30",
+          "open": 6315.0,
+          "high": 6441.5,
+          "low": 6200.0,
+          "close": 6441.5,
+          "volume": 778963
+        },
+        {
+          "time": "2026-12-01",
+          "open": 6350.0,
+          "high": 6350.0,
+          "low": 6217.5,
+          "close": 6290.0,
+          "volume": 421320
+        },
+        {
+          "time": "2026-12-02",
+          "open": 6250.0,
+          "high": 6283.5,
+          "low": 6148.0,
+          "close": 6183.0,
+          "volume": 338446
+        },
+        {
+          "time": "2026-12-03",
+          "open": 6201.5,
+          "high": 6256.5,
+          "low": 6100.5,
+          "close": 6148.0,
+          "volume": 217515
+        },
+        {
+          "time": "2026-12-04",
+          "open": 6190.0,
+          "high": 6239.5,
+          "low": 6144.5,
+          "close": 6160.0,
+          "volume": 267175
+        },
+        {
+          "time": "2026-12-07",
+          "open": 6204.5,
+          "high": 6451.0,
+          "low": 6191.0,
+          "close": 6401.0,
+          "volume": 941805
+        },
+        {
+          "time": "2026-12-09",
+          "open": 6457.0,
+          "high": 6505.0,
+          "low": 6375.5,
+          "close": 6440.5,
+          "volume": 321738
+        }
+      ],
+      "name": "Persistent Systems Ltd",
+      "sector": "IT & Software",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 AI & Digital Services",
+      "current_price": 6440.5,
+      "prev_close": 6401.0,
+      "day_change_pct": 0.62,
+      "52w_high": 6552.65,
+      "52w_low": 4229.81,
+      "pct_from_52w_high": -1.71,
+      "pct_from_52w_low": 52.26,
+      "sma_20": 6139.18,
+      "sma_50": 5889.4,
+      "sma_200": 5313.19,
+      "rsi_14": 63.9,
+      "macd_val": 122.92,
+      "macd_signal": 112.13,
+      "macd_hist": 10.79,
+      "vol_surge_ratio": 0.59,
+      "pe_ratio": 56.34,
+      "forward_pe": 36.61,
+      "peg_ratio": 2.24,
+      "pb_ratio": 11.83,
+      "roe": 22.9,
+      "profit_margins": 10.7,
+      "operating_margins": 14.8,
+      "debt_to_equity": 0.07,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 30.3,
+      "earnings_growth_yoy": -26.3,
+      "q_sales_growth": 30.3,
+      "q_pat_growth": -26.3,
+      "free_cash_flow": 18411606016.0,
+      "target_mean_price": 5861.86,
+      "analyst_upside_pct": -9.0,
+      "recommendation_key": "Hold",
+      "dividend_yield": 56.0,
+      "promoter_holding": 31.7,
+      "institutional_holding": 46.2,
+      "public_holding": 22.1,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 6463.9,
+      "sell_trigger_level": 5756.46,
+      "dist_from_prev_close": 0.98,
+      "is_breakout_done_today": 1,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+30.3%)",
+        "High Return on Equity (22.9% ROE)",
+        "Healthy Low Debt (D/E 0.07)",
+        "Trading Above 200-Day EMA Long-term Uptrend"
+      ],
+      "weaknesses": [
+        "Earnings De-growth YoY (-26.3%)"
+      ],
+      "fundamental_score": 25.0,
+      "technical_score": 38.0,
+      "composite_score": 67,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 5971.44,
+      "swing_target_1": 7091.97,
+      "swing_target_2": 7534.97,
+      "rationale": [
+        "YoY Revenue up 30.3%",
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 56.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase D",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Jump Across Creek (Sign of Strength)",
+      "wyckoff_creek": 6472.7,
+      "wyckoff_ice": 5756.46,
+      "wyckoff_breakout": 6485.65,
+      "wyckoff_dist_to_breakout_pct": 0.7,
+      "wyckoff_stoploss": 5814.02,
+      "wyckoff_stoploss_pct": 9.73,
+      "wyckoff_target_1": 7188.94,
+      "wyckoff_target_2": 7905.18,
+      "wyckoff_signal": "JAC BREAKOUT BUY",
+      "wyckoff_rationale": [
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b96472.7).",
+        "Volume surge 0.6x confirms institutional demand absorption.",
+        "Cause of 716.24 pts horizontal accumulation ready to unlock upward effect."
+      ]
+    },
+    {
+      "symbol": "FEDERALBNK.NS",
+      "clean_symbol": "FEDERALBNK",
+      "candles": [
+        {
+          "time": "2026-09-09",
+          "open": 341.5,
+          "high": 345.0,
+          "low": 341.5,
+          "close": 345.0,
+          "volume": 3903520
+        },
+        {
+          "time": "2026-09-10",
+          "open": 343.85,
+          "high": 347.05,
+          "low": 343.75,
+          "close": 346.0,
+          "volume": 5314983
+        },
+        {
+          "time": "2026-09-11",
+          "open": 343.0,
+          "high": 345.3,
+          "low": 341.15,
+          "close": 344.5,
+          "volume": 3188640
+        },
+        {
+          "time": "2026-09-15",
+          "open": 344.45,
+          "high": 344.5,
+          "low": 339.45,
+          "close": 343.0,
+          "volume": 3090047
+        },
+        {
+          "time": "2026-09-16",
+          "open": 341.8,
+          "high": 346.0,
+          "low": 340.1,
+          "close": 341.8,
+          "volume": 2857474
+        },
+        {
+          "time": "2026-09-17",
+          "open": 342.0,
+          "high": 343.75,
+          "low": 332.45,
+          "close": 332.75,
+          "volume": 5321222
+        },
+        {
+          "time": "2026-09-18",
+          "open": 332.8,
+          "high": 335.4,
+          "low": 325.4,
+          "close": 332.75,
+          "volume": 14568034
+        },
+        {
+          "time": "2026-09-21",
+          "open": 333.1,
+          "high": 335.35,
+          "low": 328.8,
+          "close": 332.0,
+          "volume": 4137418
+        },
+        {
+          "time": "2026-09-22",
+          "open": 332.3,
+          "high": 334.85,
+          "low": 325.5,
+          "close": 327.0,
+          "volume": 5612786
+        },
+        {
+          "time": "2026-09-23",
+          "open": 328.45,
+          "high": 331.3,
+          "low": 325.25,
+          "close": 331.3,
+          "volume": 5137220
+        },
+        {
+          "time": "2026-09-24",
+          "open": 328.0,
+          "high": 332.7,
+          "low": 325.95,
+          "close": 329.5,
+          "volume": 6031916
+        },
+        {
+          "time": "2026-09-25",
+          "open": 327.5,
+          "high": 332.5,
+          "low": 319.5,
+          "close": 322.0,
+          "volume": 6128694
+        },
+        {
+          "time": "2026-09-28",
+          "open": 322.3,
+          "high": 327.3,
+          "low": 320.5,
+          "close": 325.0,
+          "volume": 7819379
+        },
+        {
+          "time": "2026-09-29",
+          "open": 325.65,
+          "high": 326.85,
+          "low": 320.2,
+          "close": 320.2,
+          "volume": 9570469
+        },
+        {
+          "time": "2026-09-30",
+          "open": 321.05,
+          "high": 324.25,
+          "low": 317.4,
+          "close": 317.4,
+          "volume": 5485971
+        },
+        {
+          "time": "2026-10-01",
+          "open": 316.1,
+          "high": 321.35,
+          "low": 313.75,
+          "close": 318.2,
+          "volume": 11278668
+        },
+        {
+          "time": "2026-10-05",
+          "open": 318.95,
+          "high": 328.2,
+          "low": 318.5,
+          "close": 327.35,
+          "volume": 7542230
+        },
+        {
+          "time": "2026-10-06",
+          "open": 328.1,
+          "high": 329.55,
+          "low": 319.25,
+          "close": 320.0,
+          "volume": 4338051
+        },
+        {
+          "time": "2026-10-07",
+          "open": 320.0,
+          "high": 326.15,
+          "low": 317.05,
+          "close": 323.5,
+          "volume": 8632011
+        },
+        {
+          "time": "2026-10-08",
+          "open": 323.5,
+          "high": 326.35,
+          "low": 319.5,
+          "close": 321.0,
+          "volume": 10087249
+        },
+        {
+          "time": "2026-10-09",
+          "open": 321.0,
+          "high": 331.0,
+          "low": 320.9,
+          "close": 330.0,
+          "volume": 5254910
+        },
+        {
+          "time": "2026-10-12",
+          "open": 330.0,
+          "high": 331.9,
+          "low": 326.3,
+          "close": 328.2,
+          "volume": 5094276
+        },
+        {
+          "time": "2026-10-13",
+          "open": 329.4,
+          "high": 332.5,
+          "low": 324.6,
+          "close": 329.5,
+          "volume": 2725301
+        },
+        {
+          "time": "2026-10-14",
+          "open": 329.0,
+          "high": 332.85,
+          "low": 327.15,
+          "close": 330.0,
+          "volume": 6923463
+        },
+        {
+          "time": "2026-10-15",
+          "open": 332.0,
+          "high": 336.2,
+          "low": 329.8,
+          "close": 335.0,
+          "volume": 3920788
+        },
+        {
+          "time": "2026-10-16",
+          "open": 337.0,
+          "high": 344.8,
+          "low": 328.0,
+          "close": 338.0,
+          "volume": 28529726
+        },
+        {
+          "time": "2026-10-19",
+          "open": 335.0,
+          "high": 355.5,
+          "low": 321.35,
+          "close": 348.85,
+          "volume": 31072948
+        },
+        {
+          "time": "2026-10-21",
+          "open": 347.0,
+          "high": 350.2,
+          "low": 339.95,
+          "close": 344.0,
+          "volume": 5910955
+        },
+        {
+          "time": "2026-10-22",
+          "open": 343.0,
+          "high": 350.0,
+          "low": 341.7,
+          "close": 347.8,
+          "volume": 7969392
+        },
+        {
+          "time": "2026-10-23",
+          "open": 348.2,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 340.9,
+          "volume": 10708600
+        },
+        {
+          "time": "2026-10-26",
+          "open": 341.0,
+          "high": 344.8,
+          "low": 337.2,
+          "close": 344.4,
+          "volume": 7054706
+        },
+        {
+          "time": "2026-10-27",
+          "open": 345.25,
+          "high": 348.4,
+          "low": 341.6,
+          "close": 341.6,
+          "volume": 9726140
+        },
+        {
+          "time": "2026-10-28",
+          "open": 343.3,
+          "high": 347.95,
+          "low": 342.35,
+          "close": 346.0,
+          "volume": 5919741
+        },
+        {
+          "time": "2026-10-29",
+          "open": 346.25,
+          "high": 350.85,
+          "low": 346.15,
+          "close": 347.75,
+          "volume": 4842055
+        },
+        {
+          "time": "2026-10-30",
+          "open": 347.85,
+          "high": 349.15,
+          "low": 337.95,
+          "close": 339.7,
+          "volume": 4212280
+        },
+        {
+          "time": "2026-11-02",
+          "open": 340.95,
+          "high": 341.85,
+          "low": 332.7,
+          "close": 337.5,
+          "volume": 3838078
+        },
+        {
+          "time": "2026-11-03",
+          "open": 337.0,
+          "high": 338.1,
+          "low": 329.5,
+          "close": 333.75,
+          "volume": 5730252
+        },
+        {
+          "time": "2026-11-04",
+          "open": 332.95,
+          "high": 335.6,
+          "low": 330.1,
+          "close": 335.2,
+          "volume": 4250209
+        },
+        {
+          "time": "2026-11-05",
+          "open": 338.5,
+          "high": 341.0,
+          "low": 331.15,
+          "close": 338.5,
+          "volume": 7088667
+        },
+        {
+          "time": "2026-11-06",
+          "open": 340.0,
+          "high": 340.7,
+          "low": 335.4,
+          "close": 340.1,
+          "volume": 8075197
+        },
+        {
+          "time": "2026-11-09",
+          "open": 336.7,
+          "high": 344.1,
+          "low": 333.25,
+          "close": 344.1,
+          "volume": 5113514
+        },
+        {
+          "time": "2026-11-11",
+          "open": 346.0,
+          "high": 362.0,
+          "low": 344.0,
+          "close": 361.6,
+          "volume": 14455891
+        },
+        {
+          "time": "2026-11-12",
+          "open": 362.0,
+          "high": 365.75,
+          "low": 360.0,
+          "close": 362.5,
+          "volume": 10149220
+        },
+        {
+          "time": "2026-11-13",
+          "open": 362.0,
+          "high": 362.35,
+          "low": 358.2,
+          "close": 360.95,
+          "volume": 3833460
+        },
+        {
+          "time": "2026-11-16",
+          "open": 362.0,
+          "high": 368.9,
+          "low": 359.0,
+          "close": 362.0,
+          "volume": 5930570
+        },
+        {
+          "time": "2026-11-17",
+          "open": 363.45,
+          "high": 366.6,
+          "low": 361.8,
+          "close": 365.8,
+          "volume": 5756495
+        },
+        {
+          "time": "2026-11-18",
+          "open": 364.1,
+          "high": 367.4,
+          "low": 358.25,
+          "close": 360.35,
+          "volume": 5732488
+        },
+        {
+          "time": "2026-11-19",
+          "open": 359.75,
+          "high": 366.0,
+          "low": 357.15,
+          "close": 364.5,
+          "volume": 3296719
+        },
+        {
+          "time": "2026-11-20",
+          "open": 362.25,
+          "high": 374.3,
+          "low": 360.55,
+          "close": 373.5,
+          "volume": 8701089
+        },
+        {
+          "time": "2026-11-23",
+          "open": 374.7,
+          "high": 376.2,
+          "low": 359.6,
+          "close": 359.8,
+          "volume": 15371120
+        },
+        {
+          "time": "2026-11-25",
+          "open": 363.2,
+          "high": 363.65,
+          "low": 353.6,
+          "close": 356.2,
+          "volume": 8007097
+        },
+        {
+          "time": "2026-11-26",
+          "open": 356.45,
+          "high": 359.9,
+          "low": 354.25,
+          "close": 356.85,
+          "volume": 8365892
+        },
+        {
+          "time": "2026-11-27",
+          "open": 358.0,
+          "high": 363.65,
+          "low": 357.75,
+          "close": 360.0,
+          "volume": 3863576
+        },
+        {
+          "time": "2026-11-30",
+          "open": 364.55,
+          "high": 377.6,
+          "low": 362.55,
+          "close": 377.6,
+          "volume": 16852203
+        },
+        {
+          "time": "2026-12-01",
+          "open": 378.0,
+          "high": 378.05,
+          "low": 360.65,
+          "close": 363.0,
+          "volume": 14415837
+        },
+        {
+          "time": "2026-12-02",
+          "open": 362.9,
+          "high": 362.9,
+          "low": 355.3,
+          "close": 357.0,
+          "volume": 4159433
+        },
+        {
+          "time": "2026-12-03",
+          "open": 358.25,
+          "high": 359.15,
+          "low": 342.1,
+          "close": 349.0,
+          "volume": 11352818
+        },
+        {
+          "time": "2026-12-04",
+          "open": 349.0,
+          "high": 356.8,
+          "low": 343.65,
+          "close": 355.9,
+          "volume": 11870370
+        },
+        {
+          "time": "2026-12-07",
+          "open": 356.0,
+          "high": 358.5,
+          "low": 350.2,
+          "close": 358.5,
+          "volume": 5694948
+        },
+        {
+          "time": "2026-12-09",
+          "open": 357.1,
+          "high": 360.65,
+          "low": 354.35,
+          "close": 355.5,
+          "volume": 3117533
+        }
+      ],
+      "name": "Federal Bank Ltd",
+      "sector": "Private Bank",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Regional Lender",
+      "current_price": 355.5,
+      "prev_close": 358.5,
+      "day_change_pct": -0.84,
+      "52w_high": 378.05,
+      "52w_low": 241.48,
+      "pct_from_52w_high": -5.96,
+      "pct_from_52w_low": 47.22,
+      "sma_20": 360.23,
+      "sma_50": 344.11,
+      "sma_200": 320.1,
+      "rsi_14": 50.5,
+      "macd_val": 3.06,
+      "macd_signal": 4.72,
+      "macd_hist": -1.66,
+      "vol_surge_ratio": 0.38,
+      "pe_ratio": 17.36,
+      "forward_pe": 14.38,
+      "peg_ratio": 0.95,
+      "pb_ratio": 2.05,
+      "roe": 13.3,
+      "profit_margins": 31.4,
+      "operating_margins": 42.9,
+      "debt_to_equity": 0.0,
+      "debt_status": "Acceptable (Financial/Infra Sector)",
+      "rev_growth_yoy": 36.4,
+      "earnings_growth_yoy": 45.5,
+      "q_sales_growth": 36.4,
+      "q_pat_growth": 45.5,
+      "free_cash_flow": 0.0,
+      "target_mean_price": 371.09,
+      "analyst_upside_pct": 4.4,
+      "recommendation_key": "Buy",
+      "dividend_yield": 33.0,
+      "promoter_holding": 11.1,
+      "institutional_holding": 60.2,
+      "public_holding": 28.7,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 378.81,
+      "sell_trigger_level": 332.58,
+      "dist_from_prev_close": 5.67,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+36.4%)",
+        "Robust YoY Profit Expansion (+45.5%)",
+        "Zero Debt Balance Sheet",
+        "Trading Above 200-Day EMA Long-term Uptrend"
+      ],
+      "weaknesses": [
+        "No Major Red Flags Detected"
+      ],
+      "fundamental_score": 32.0,
+      "technical_score": 24.0,
+      "composite_score": 66,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "RANGE CONSOLIDATION",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 336.26,
+      "swing_target_1": 382.22,
+      "swing_target_2": 400.39,
+      "rationale": [
+        "YoY Revenue up 36.4%",
+        "YoY Profit up 45.5%",
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 33.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase B",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_creek": 378.81,
+      "wyckoff_ice": 332.58,
+      "wyckoff_breakout": 378.81,
+      "wyckoff_dist_to_breakout_pct": 6.56,
+      "wyckoff_stoploss": 325.93,
+      "wyckoff_stoploss_pct": 8.32,
+      "wyckoff_target_1": 425.04,
+      "wyckoff_target_2": 471.27,
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_rationale": [
+        "Phase B Cause Building inside Trading Range: \u20b9332.58 (Ice) to \u20b9378.81 (Creek).",
+        "Consolidation inside 46.23 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "SONACOMS.NS",
+      "clean_symbol": "SONACOMS",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 798.0,
+          "high": 813.15,
+          "low": 792.2,
+          "close": 803.5,
+          "volume": 1517259
+        },
+        {
+          "time": "2026-09-11",
+          "open": 798.0,
+          "high": 799.95,
+          "low": 786.9,
+          "close": 788.0,
+          "volume": 832096
+        },
+        {
+          "time": "2026-09-15",
+          "open": 788.0,
+          "high": 793.9,
+          "low": 777.45,
+          "close": 790.0,
+          "volume": 1635076
+        },
+        {
+          "time": "2026-09-16",
+          "open": 780.6,
+          "high": 794.65,
+          "low": 767.0,
+          "close": 768.0,
+          "volume": 2589871
+        },
+        {
+          "time": "2026-09-17",
+          "open": 762.0,
+          "high": 791.25,
+          "low": 759.05,
+          "close": 777.9,
+          "volume": 3093640
+        },
+        {
+          "time": "2026-09-18",
+          "open": 780.2,
+          "high": 812.0,
+          "low": 780.2,
+          "close": 808.0,
+          "volume": 4201864
+        },
+        {
+          "time": "2026-09-21",
+          "open": 810.0,
+          "high": 817.2,
+          "low": 793.2,
+          "close": 795.25,
+          "volume": 2121116
+        },
+        {
+          "time": "2026-09-22",
+          "open": 800.0,
+          "high": 809.0,
+          "low": 794.05,
+          "close": 809.0,
+          "volume": 1560055
+        },
+        {
+          "time": "2026-09-23",
+          "open": 808.55,
+          "high": 833.0,
+          "low": 804.75,
+          "close": 833.0,
+          "volume": 3183807
+        },
+        {
+          "time": "2026-09-24",
+          "open": 828.55,
+          "high": 837.0,
+          "low": 814.7,
+          "close": 816.3,
+          "volume": 2572412
+        },
+        {
+          "time": "2026-09-25",
+          "open": 818.0,
+          "high": 835.4,
+          "low": 815.4,
+          "close": 824.5,
+          "volume": 3101062
+        },
+        {
+          "time": "2026-09-28",
+          "open": 824.5,
+          "high": 827.9,
+          "low": 805.1,
+          "close": 807.9,
+          "volume": 3616948
+        },
+        {
+          "time": "2026-09-29",
+          "open": 808.0,
+          "high": 827.8,
+          "low": 797.7,
+          "close": 815.65,
+          "volume": 4300310
+        },
+        {
+          "time": "2026-09-30",
+          "open": 821.95,
+          "high": 837.0,
+          "low": 816.4,
+          "close": 830.0,
+          "volume": 2734579
+        },
+        {
+          "time": "2026-10-01",
+          "open": 828.0,
+          "high": 828.55,
+          "low": 783.65,
+          "close": 805.0,
+          "volume": 3497748
+        },
+        {
+          "time": "2026-10-05",
+          "open": 803.75,
+          "high": 803.75,
+          "low": 785.6,
+          "close": 797.0,
+          "volume": 2049996
+        },
+        {
+          "time": "2026-10-06",
+          "open": 799.7,
+          "high": 821.65,
+          "low": 793.25,
+          "close": 820.0,
+          "volume": 1679743
+        },
+        {
+          "time": "2026-10-07",
+          "open": 819.45,
+          "high": 826.05,
+          "low": 809.1,
+          "close": 810.5,
+          "volume": 1762964
+        },
+        {
+          "time": "2026-10-08",
+          "open": 811.0,
+          "high": 815.7,
+          "low": 788.6,
+          "close": 793.0,
+          "volume": 1805058
+        },
+        {
+          "time": "2026-10-09",
+          "open": 792.8,
+          "high": 795.25,
+          "low": 774.5,
+          "close": 783.3,
+          "volume": 2197655
+        },
+        {
+          "time": "2026-10-12",
+          "open": 784.0,
+          "high": 798.75,
+          "low": 782.4,
+          "close": 798.0,
+          "volume": 2043561
+        },
+        {
+          "time": "2026-10-13",
+          "open": 793.95,
+          "high": 805.0,
+          "low": 787.0,
+          "close": 802.95,
+          "volume": 1995247
+        },
+        {
+          "time": "2026-10-14",
+          "open": 801.0,
+          "high": 823.75,
+          "low": 795.1,
+          "close": 807.0,
+          "volume": 3221290
+        },
+        {
+          "time": "2026-10-15",
+          "open": 808.2,
+          "high": 814.05,
+          "low": 795.2,
+          "close": 801.0,
+          "volume": 1516878
+        },
+        {
+          "time": "2026-10-16",
+          "open": 801.0,
+          "high": 808.15,
+          "low": 794.15,
+          "close": 800.0,
+          "volume": 1401098
+        },
+        {
+          "time": "2026-10-19",
+          "open": 796.3,
+          "high": 812.4,
+          "low": 791.6,
+          "close": 794.0,
+          "volume": 1426449
+        },
+        {
+          "time": "2026-10-21",
+          "open": 797.85,
+          "high": 801.25,
+          "low": 755.5,
+          "close": 765.9,
+          "volume": 2351420
+        },
+        {
+          "time": "2026-10-22",
+          "open": 758.0,
+          "high": 773.7,
+          "low": 741.3,
+          "close": 764.9,
+          "volume": 1878126
+        },
+        {
+          "time": "2026-10-23",
+          "open": 765.05,
+          "high": 769.45,
+          "low": 748.05,
+          "close": 752.85,
+          "volume": 1565799
+        },
+        {
+          "time": "2026-10-26",
+          "open": 748.0,
+          "high": 782.9,
+          "low": 747.4,
+          "close": 781.9,
+          "volume": 3096069
+        },
+        {
+          "time": "2026-10-27",
+          "open": 808.3,
+          "high": 868.0,
+          "low": 808.0,
+          "close": 851.85,
+          "volume": 19084943
+        },
+        {
+          "time": "2026-10-28",
+          "open": 854.05,
+          "high": 883.95,
+          "low": 850.25,
+          "close": 879.45,
+          "volume": 6259436
+        },
+        {
+          "time": "2026-10-29",
+          "open": 879.45,
+          "high": 885.8,
+          "low": 865.15,
+          "close": 873.6,
+          "volume": 2329412
+        },
+        {
+          "time": "2026-10-30",
+          "open": 870.0,
+          "high": 899.0,
+          "low": 867.3,
+          "close": 890.5,
+          "volume": 3435779
+        },
+        {
+          "time": "2026-11-02",
+          "open": 900.0,
+          "high": 911.25,
+          "low": 890.05,
+          "close": 905.95,
+          "volume": 2779335
+        },
+        {
+          "time": "2026-11-03",
+          "open": 909.7,
+          "high": 909.7,
+          "low": 890.1,
+          "close": 900.0,
+          "volume": 2418788
+        },
+        {
+          "time": "2026-11-04",
+          "open": 901.0,
+          "high": 912.6,
+          "low": 887.0,
+          "close": 893.7,
+          "volume": 2450148
+        },
+        {
+          "time": "2026-11-05",
+          "open": 900.0,
+          "high": 918.7,
+          "low": 877.95,
+          "close": 915.25,
+          "volume": 5753357
+        },
+        {
+          "time": "2026-11-06",
+          "open": 910.0,
+          "high": 910.0,
+          "low": 888.2,
+          "close": 900.0,
+          "volume": 1344587
+        },
+        {
+          "time": "2026-11-09",
+          "open": 908.95,
+          "high": 924.0,
+          "low": 903.9,
+          "close": 924.0,
+          "volume": 1340519
+        },
+        {
+          "time": "2026-11-11",
+          "open": 925.95,
+          "high": 933.25,
+          "low": 916.8,
+          "close": 925.0,
+          "volume": 1575344
+        },
+        {
+          "time": "2026-11-12",
+          "open": 925.0,
+          "high": 933.9,
+          "low": 920.5,
+          "close": 926.0,
+          "volume": 1126260
+        },
+        {
+          "time": "2026-11-13",
+          "open": 925.0,
+          "high": 934.9,
+          "low": 914.75,
+          "close": 919.0,
+          "volume": 1409602
+        },
+        {
+          "time": "2026-11-16",
+          "open": 918.35,
+          "high": 925.0,
+          "low": 890.5,
+          "close": 899.0,
+          "volume": 1913321
+        },
+        {
+          "time": "2026-11-17",
+          "open": 903.8,
+          "high": 916.4,
+          "low": 891.0,
+          "close": 899.7,
+          "volume": 1615976
+        },
+        {
+          "time": "2026-11-18",
+          "open": 901.0,
+          "high": 903.5,
+          "low": 882.55,
+          "close": 889.0,
+          "volume": 1325323
+        },
+        {
+          "time": "2026-11-19",
+          "open": 892.0,
+          "high": 906.5,
+          "low": 889.05,
+          "close": 902.1,
+          "volume": 1073863
+        },
+        {
+          "time": "2026-11-20",
+          "open": 896.0,
+          "high": 902.8,
+          "low": 884.7,
+          "close": 892.5,
+          "volume": 1068817
+        },
+        {
+          "time": "2026-11-23",
+          "open": 892.0,
+          "high": 899.8,
+          "low": 879.85,
+          "close": 886.0,
+          "volume": 3490666
+        },
+        {
+          "time": "2026-11-25",
+          "open": 890.0,
+          "high": 893.05,
+          "low": 880.1,
+          "close": 883.15,
+          "volume": 1906811
+        },
+        {
+          "time": "2026-11-26",
+          "open": 885.0,
+          "high": 896.55,
+          "low": 846.75,
+          "close": 881.5,
+          "volume": 3529794
+        },
+        {
+          "time": "2026-11-27",
+          "open": 885.9,
+          "high": 903.9,
+          "low": 877.75,
+          "close": 879.0,
+          "volume": 1816873
+        },
+        {
+          "time": "2026-11-30",
+          "open": 880.0,
+          "high": 918.9,
+          "low": 880.0,
+          "close": 918.9,
+          "volume": 3701360
+        },
+        {
+          "time": "2026-12-01",
+          "open": 918.9,
+          "high": 945.9,
+          "low": 913.4,
+          "close": 942.5,
+          "volume": 3038698
+        },
+        {
+          "time": "2026-12-02",
+          "open": 939.55,
+          "high": 949.35,
+          "low": 930.05,
+          "close": 939.15,
+          "volume": 1891259
+        },
+        {
+          "time": "2026-12-03",
+          "open": 939.0,
+          "high": 969.0,
+          "low": 938.0,
+          "close": 969.0,
+          "volume": 2380647
+        },
+        {
+          "time": "2026-12-04",
+          "open": 967.0,
+          "high": 968.5,
+          "low": 950.1,
+          "close": 958.5,
+          "volume": 718406
+        },
+        {
+          "time": "2026-12-07",
+          "open": 958.4,
+          "high": 994.0,
+          "low": 950.6,
+          "close": 979.0,
+          "volume": 2213861
+        },
+        {
+          "time": "2026-12-08",
+          "open": 981.6,
+          "high": 988.85,
+          "low": 970.0,
+          "close": 977.7,
+          "volume": 1140528
+        },
+        {
+          "time": "2026-12-09",
+          "open": 977.7,
+          "high": 985.7,
+          "low": 972.25,
+          "close": 977.65,
+          "volume": 669151
+        }
+      ],
+      "name": "Sona BLW Precision",
+      "sector": "Auto Components",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 EV Driveline",
+      "current_price": 977.65,
+      "prev_close": 977.7,
+      "day_change_pct": -0.01,
+      "52w_high": 994.0,
+      "52w_low": 435.02,
+      "pct_from_52w_high": -1.64,
+      "pct_from_52w_low": 124.74,
+      "sma_20": 922.22,
+      "sma_50": 866.68,
+      "sma_200": 698.41,
+      "rsi_14": 70.3,
+      "macd_val": 29.46,
+      "macd_signal": 24.23,
+      "macd_hist": 5.23,
+      "vol_surge_ratio": 0.36,
+      "pe_ratio": 81.47,
+      "forward_pe": 55.73,
+      "peg_ratio": 4.78,
+      "pb_ratio": 9.5,
+      "roe": 11.9,
+      "profit_margins": 14.1,
+      "operating_margins": 17.5,
+      "debt_to_equity": 0.1,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 34.9,
+      "earnings_growth_yoy": 28.8,
+      "q_sales_growth": 34.9,
+      "q_pat_growth": 28.8,
+      "free_cash_flow": 1060795008.0,
+      "target_mean_price": 868.0,
+      "analyst_upside_pct": -11.2,
+      "recommendation_key": "Buy",
+      "dividend_yield": 37.0,
+      "promoter_holding": 27.8,
+      "institutional_holding": 58.8,
+      "public_holding": 13.4,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 995.99,
+      "sell_trigger_level": 845.06,
+      "dist_from_prev_close": 1.87,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+34.9%)",
+        "Robust YoY Profit Expansion (+28.8%)",
+        "Healthy Low Debt (D/E 0.10)",
+        "Trading Above 200-Day EMA Long-term Uptrend"
+      ],
+      "weaknesses": [
+        "No Major Red Flags Detected"
+      ],
+      "fundamental_score": 29.0,
+      "technical_score": 34.0,
+      "composite_score": 65,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 873.5,
+      "swing_target_1": 1122.31,
+      "swing_target_2": 1220.67,
+      "rationale": [
+        "YoY Revenue up 34.9%",
+        "YoY Profit up 28.8%",
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 37.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase D",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Last Point of Support (LPS / Backup)",
+      "wyckoff_creek": 995.99,
+      "wyckoff_ice": 845.06,
+      "wyckoff_breakout": 1000.97,
+      "wyckoff_dist_to_breakout_pct": 2.39,
+      "wyckoff_stoploss": 861.96,
+      "wyckoff_stoploss_pct": 11.83,
+      "wyckoff_target_1": 1146.92,
+      "wyckoff_target_2": 1297.85,
+      "wyckoff_signal": "LPS PULLBACK BUY",
+      "wyckoff_rationale": [
+        "Last Point of Support (LPS) successfully holding above Creek (\u20b9995.99).",
+        "Low-volume pullback demonstrates floating supply is exhausted.",
+        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -21364,33 +22515,33 @@ window.nifty250Data = {
           "open": 13654.0,
           "high": 13747.0,
           "low": 12825.0,
-          "close": 12955.0,
-          "volume": 551956
+          "close": 12903.0,
+          "volume": 577363
         }
       ],
       "name": "Dixon Technologies India",
       "sector": "Electronics Manufacturing",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 EMS Leader",
-      "current_price": 12955.0,
+      "current_price": 12903.0,
       "prev_close": 13666.0,
-      "day_change_pct": -5.2,
+      "day_change_pct": -5.58,
       "52w_high": 14988.47,
       "52w_low": 9592.62,
-      "pct_from_52w_high": -13.57,
-      "pct_from_52w_low": 35.05,
-      "sma_20": 13064.45,
-      "sma_50": 12647.7,
-      "sma_200": 12304.31,
-      "rsi_14": 50.2,
-      "macd_val": 183.35,
-      "macd_signal": 172.57,
-      "macd_hist": 10.78,
-      "vol_surge_ratio": 1.54,
-      "pe_ratio": 44.58,
-      "forward_pe": 47.28,
+      "pct_from_52w_high": -13.91,
+      "pct_from_52w_low": 34.51,
+      "sma_20": 13061.85,
+      "sma_50": 12646.66,
+      "sma_200": 12304.05,
+      "rsi_14": 49.6,
+      "macd_val": 179.2,
+      "macd_signal": 171.74,
+      "macd_hist": 7.46,
+      "vol_surge_ratio": 1.6,
+      "pe_ratio": 44.41,
+      "forward_pe": 47.1,
       "peg_ratio": 0.84,
-      "pb_ratio": 11.23,
+      "pb_ratio": 11.18,
       "roe": 30.6,
       "profit_margins": 2.7,
       "operating_margins": 2.5,
@@ -21402,7 +22553,7 @@ window.nifty250Data = {
       "q_pat_growth": -45.1,
       "free_cash_flow": -8178662400.0,
       "target_mean_price": 14213.15,
-      "analyst_upside_pct": 9.7,
+      "analyst_upside_pct": 10.2,
       "recommendation_key": "Buy",
       "dividend_yield": 7.0,
       "promoter_holding": 40.4,
@@ -21428,14 +22579,14 @@ window.nifty250Data = {
         "Earnings De-growth YoY (-45.1%)"
       ],
       "fundamental_score": 25.0,
-      "technical_score": 34.0,
-      "composite_score": 66,
+      "technical_score": 31.0,
+      "composite_score": 65,
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 12284.03,
-      "swing_target_1": 13886.9,
-      "swing_target_2": 14520.59,
+      "swing_stoploss": 12223.48,
+      "swing_target_1": 13846.78,
+      "swing_target_2": 14488.54,
       "rationale": [
         "YoY Revenue up 46.7%",
         "Above 200-day EMA long-term uptrend"
@@ -21450,9 +22601,9 @@ window.nifty250Data = {
       "wyckoff_creek": 13839.62,
       "wyckoff_ice": 12440.07,
       "wyckoff_breakout": 13839.62,
-      "wyckoff_dist_to_breakout_pct": 6.83,
+      "wyckoff_dist_to_breakout_pct": 7.26,
       "wyckoff_stoploss": 12191.27,
-      "wyckoff_stoploss_pct": 5.9,
+      "wyckoff_stoploss_pct": 5.52,
       "wyckoff_target_1": 15239.17,
       "wyckoff_target_2": 16638.72,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -21943,33 +23094,33 @@ window.nifty250Data = {
           "open": 554.0,
           "high": 599.0,
           "low": 553.05,
-          "close": 590.4,
-          "volume": 7905497
+          "close": 589.65,
+          "volume": 8623671
         }
       ],
       "name": "KPIT Technologies",
       "sector": "Automotive Software",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 EV & Auto Tech",
-      "current_price": 590.4,
+      "current_price": 589.65,
       "prev_close": 547.9,
-      "day_change_pct": 7.76,
+      "day_change_pct": 7.62,
       "52w_high": 1229.49,
       "52w_low": 470.1,
-      "pct_from_52w_high": -51.98,
-      "pct_from_52w_low": 25.59,
-      "sma_20": 532.37,
-      "sma_50": 524.37,
-      "sma_200": 633.04,
-      "rsi_14": 69.5,
-      "macd_val": 3.12,
-      "macd_signal": -1.48,
-      "macd_hist": 4.6,
-      "vol_surge_ratio": 4.19,
-      "pe_ratio": 30.28,
-      "forward_pe": 20.18,
+      "pct_from_52w_high": -52.04,
+      "pct_from_52w_low": 25.43,
+      "sma_20": 532.33,
+      "sma_50": 524.35,
+      "sma_200": 633.03,
+      "rsi_14": 69.4,
+      "macd_val": 3.06,
+      "macd_signal": -1.49,
+      "macd_hist": 4.56,
+      "vol_surge_ratio": 4.49,
+      "pe_ratio": 30.24,
+      "forward_pe": 20.16,
       "peg_ratio": 1.46,
-      "pb_ratio": 4.36,
+      "pb_ratio": 4.35,
       "roe": 15.3,
       "profit_margins": 8.0,
       "operating_margins": 14.1,
@@ -21981,7 +23132,7 @@ window.nifty250Data = {
       "q_pat_growth": -28.8,
       "free_cash_flow": 789686272.0,
       "target_mean_price": 607.29,
-      "analyst_upside_pct": 2.9,
+      "analyst_upside_pct": 3.0,
       "recommendation_key": "Hold",
       "dividend_yield": 137.0,
       "promoter_holding": 44.6,
@@ -21999,7 +23150,7 @@ window.nifty250Data = {
       "upcoming_event_str": "None",
       "strengths": [
         "Healthy Low Debt (D/E 0.21)",
-        "Breakout Momentum with 4.2x Volume Surge"
+        "Breakout Momentum with 4.5x Volume Surge"
       ],
       "weaknesses": [
         "Earnings De-growth YoY (-28.8%)",
@@ -22011,11 +23162,11 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "BREAKOUT BUY",
       "intraday_signal": "HIGH VOLATILITY BREAKOUT",
-      "swing_stoploss": 537.18,
-      "swing_target_1": 664.32,
-      "swing_target_2": 714.58,
+      "swing_stoploss": 536.89,
+      "swing_target_1": 662.92,
+      "swing_target_2": 712.75,
       "rationale": [
-        "20-Day Range Breakout with 4.2x volume"
+        "20-Day Range Breakout with 4.5x volume"
       ],
       "corporate_actions": [
         "Attractive Dividend Yield: 137.00%"
@@ -22024,1756 +23175,19 @@ window.nifty250Data = {
       "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 593.35,
+      "wyckoff_creek": 592.6,
       "wyckoff_ice": 504.99,
-      "wyckoff_breakout": 594.54,
+      "wyckoff_breakout": 593.79,
       "wyckoff_dist_to_breakout_pct": 0.7,
       "wyckoff_stoploss": 510.04,
-      "wyckoff_stoploss_pct": 13.61,
-      "wyckoff_target_1": 681.71,
-      "wyckoff_target_2": 770.07,
+      "wyckoff_stoploss_pct": 13.5,
+      "wyckoff_target_1": 680.21,
+      "wyckoff_target_2": 767.82,
       "wyckoff_signal": "JAC BREAKOUT BUY",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b9593.35).",
-        "Volume surge 4.2x confirms institutional demand absorption.",
-        "Cause of 88.36 pts horizontal accumulation ready to unlock upward effect."
-      ]
-    },
-    {
-      "symbol": "BALKRISIND.NS",
-      "clean_symbol": "BALKRISIND",
-      "candles": [
-        {
-          "time": "2026-09-09",
-          "open": 2216.21,
-          "high": 2244.66,
-          "low": 2187.56,
-          "close": 2204.83,
-          "volume": 491646
-        },
-        {
-          "time": "2026-09-10",
-          "open": 2206.23,
-          "high": 2230.99,
-          "low": 2184.27,
-          "close": 2189.26,
-          "volume": 353459
-        },
-        {
-          "time": "2026-09-11",
-          "open": 2176.48,
-          "high": 2186.36,
-          "low": 2152.72,
-          "close": 2160.91,
-          "volume": 177906
-        },
-        {
-          "time": "2026-09-15",
-          "open": 2160.91,
-          "high": 2172.59,
-          "low": 2113.49,
-          "close": 2125.37,
-          "volume": 166038
-        },
-        {
-          "time": "2026-09-16",
-          "open": 2120.87,
-          "high": 2136.35,
-          "low": 2096.52,
-          "close": 2121.27,
-          "volume": 151993
-        },
-        {
-          "time": "2026-09-17",
-          "open": 2121.27,
-          "high": 2176.28,
-          "low": 2116.38,
-          "close": 2167.09,
-          "volume": 216828
-        },
-        {
-          "time": "2026-09-18",
-          "open": 2166.99,
-          "high": 2292.08,
-          "low": 2162.3,
-          "close": 2261.43,
-          "volume": 616772
-        },
-        {
-          "time": "2026-09-21",
-          "open": 2255.14,
-          "high": 2255.14,
-          "low": 2196.74,
-          "close": 2213.02,
-          "volume": 180232
-        },
-        {
-          "time": "2026-09-22",
-          "open": 2220.2,
-          "high": 2227.19,
-          "low": 2198.54,
-          "close": 2213.12,
-          "volume": 103064
-        },
-        {
-          "time": "2026-09-23",
-          "open": 2201.24,
-          "high": 2222.1,
-          "low": 2186.26,
-          "close": 2195.85,
-          "volume": 93043
-        },
-        {
-          "time": "2026-09-24",
-          "open": 2181.27,
-          "high": 2197.94,
-          "low": 2157.41,
-          "close": 2164.1,
-          "volume": 49847
-        },
-        {
-          "time": "2026-09-25",
-          "open": 2162.8,
-          "high": 2188.46,
-          "low": 2146.33,
-          "close": 2181.57,
-          "volume": 114990
-        },
-        {
-          "time": "2026-09-28",
-          "open": 2173.28,
-          "high": 2174.88,
-          "low": 2144.33,
-          "close": 2150.12,
-          "volume": 74316
-        },
-        {
-          "time": "2026-09-29",
-          "open": 2147.63,
-          "high": 2159.11,
-          "low": 2112.19,
-          "close": 2122.57,
-          "volume": 142506
-        },
-        {
-          "time": "2026-09-30",
-          "open": 2117.98,
-          "high": 2151.32,
-          "low": 2102.11,
-          "close": 2113.39,
-          "volume": 119706
-        },
-        {
-          "time": "2026-10-01",
-          "open": 2097.41,
-          "high": 2104.4,
-          "low": 2045.4,
-          "close": 2079.94,
-          "volume": 326468
-        },
-        {
-          "time": "2026-10-05",
-          "open": 2079.94,
-          "high": 2094.32,
-          "low": 2055.49,
-          "close": 2062.97,
-          "volume": 95715
-        },
-        {
-          "time": "2026-10-06",
-          "open": 2066.37,
-          "high": 2100.31,
-          "low": 2047.1,
-          "close": 2079.15,
-          "volume": 122686
-        },
-        {
-          "time": "2026-10-07",
-          "open": 2075.45,
-          "high": 2075.45,
-          "low": 1998.58,
-          "close": 2003.18,
-          "volume": 295283
-        },
-        {
-          "time": "2026-10-08",
-          "open": 2011.36,
-          "high": 2024.34,
-          "low": 1973.23,
-          "close": 1993.49,
-          "volume": 189701
-        },
-        {
-          "time": "2026-10-09",
-          "open": 2001.58,
-          "high": 2020.55,
-          "low": 1980.31,
-          "close": 2006.87,
-          "volume": 134321
-        },
-        {
-          "time": "2026-10-12",
-          "open": 2021.54,
-          "high": 2025.14,
-          "low": 1980.71,
-          "close": 1993.39,
-          "volume": 123221
-        },
-        {
-          "time": "2026-10-13",
-          "open": 1993.39,
-          "high": 2010.36,
-          "low": 1961.35,
-          "close": 2002.78,
-          "volume": 114774
-        },
-        {
-          "time": "2026-10-14",
-          "open": 2004.87,
-          "high": 2008.27,
-          "low": 1976.62,
-          "close": 1997.19,
-          "volume": 130338
-        },
-        {
-          "time": "2026-10-15",
-          "open": 1997.19,
-          "high": 2070.46,
-          "low": 1985.21,
-          "close": 2048.8,
-          "volume": 366513
-        },
-        {
-          "time": "2026-10-16",
-          "open": 2041.01,
-          "high": 2070.56,
-          "low": 2026.64,
-          "close": 2049.3,
-          "volume": 98502
-        },
-        {
-          "time": "2026-10-19",
-          "open": 2063.97,
-          "high": 2076.55,
-          "low": 2029.53,
-          "close": 2067.66,
-          "volume": 187143
-        },
-        {
-          "time": "2026-10-21",
-          "open": 2084.44,
-          "high": 2084.44,
-          "low": 2018.45,
-          "close": 2036.12,
-          "volume": 198517
-        },
-        {
-          "time": "2026-10-22",
-          "open": 2036.12,
-          "high": 2127.26,
-          "low": 2006.67,
-          "close": 2106.6,
-          "volume": 741971
-        },
-        {
-          "time": "2026-10-23",
-          "open": 2125.37,
-          "high": 2126.36,
-          "low": 2050.69,
-          "close": 2106.2,
-          "volume": 869395
-        },
-        {
-          "time": "2026-10-26",
-          "open": 2111.19,
-          "high": 2125.37,
-          "low": 2078.85,
-          "close": 2105.8,
-          "volume": 122109
-        },
-        {
-          "time": "2026-10-27",
-          "open": 2117.38,
-          "high": 2165.3,
-          "low": 2080.44,
-          "close": 2140.64,
-          "volume": 309253
-        },
-        {
-          "time": "2026-10-28",
-          "open": 2126.36,
-          "high": 2134.85,
-          "low": 2089.43,
-          "close": 2098.01,
-          "volume": 121362
-        },
-        {
-          "time": "2026-10-29",
-          "open": 2106.4,
-          "high": 2106.4,
-          "low": 2068.06,
-          "close": 2095.72,
-          "volume": 89647
-        },
-        {
-          "time": "2026-10-30",
-          "open": 2095.52,
-          "high": 2095.52,
-          "low": 2061.97,
-          "close": 2069.06,
-          "volume": 71665
-        },
-        {
-          "time": "2026-11-02",
-          "open": 2070.46,
-          "high": 2133.15,
-          "low": 2069.06,
-          "close": 2116.18,
-          "volume": 81957
-        },
-        {
-          "time": "2026-11-03",
-          "open": 2133.35,
-          "high": 2195.25,
-          "low": 2106.9,
-          "close": 2186.76,
-          "volume": 154515
-        },
-        {
-          "time": "2026-11-04",
-          "open": 2200.24,
-          "high": 2244.16,
-          "low": 2180.27,
-          "close": 2239.87,
-          "volume": 159005
-        },
-        {
-          "time": "2026-11-05",
-          "open": 2290.08,
-          "high": 2419.86,
-          "low": 2262.53,
-          "close": 2397.8,
-          "volume": 1082070
-        },
-        {
-          "time": "2026-11-06",
-          "open": 2395.9,
-          "high": 2412.48,
-          "low": 2338.7,
-          "close": 2405.89,
-          "volume": 174581
-        },
-        {
-          "time": "2026-11-09",
-          "open": 2358.57,
-          "high": 2382.13,
-          "low": 2317.14,
-          "close": 2339.6,
-          "volume": 190037
-        },
-        {
-          "time": "2026-11-11",
-          "open": 2348.7,
-          "high": 2368.9,
-          "low": 2291.5,
-          "close": 2304.8,
-          "volume": 239059
-        },
-        {
-          "time": "2026-11-12",
-          "open": 2300.0,
-          "high": 2334.2,
-          "low": 2281.0,
-          "close": 2296.7,
-          "volume": 100997
-        },
-        {
-          "time": "2026-11-13",
-          "open": 2296.7,
-          "high": 2302.3,
-          "low": 2251.2,
-          "close": 2271.4,
-          "volume": 116058
-        },
-        {
-          "time": "2026-11-16",
-          "open": 2265.0,
-          "high": 2346.9,
-          "low": 2260.7,
-          "close": 2288.2,
-          "volume": 123447
-        },
-        {
-          "time": "2026-11-17",
-          "open": 2300.0,
-          "high": 2350.1,
-          "low": 2290.0,
-          "close": 2326.4,
-          "volume": 125933
-        },
-        {
-          "time": "2026-11-18",
-          "open": 2329.0,
-          "high": 2329.0,
-          "low": 2278.7,
-          "close": 2286.4,
-          "volume": 65263
-        },
-        {
-          "time": "2026-11-19",
-          "open": 2280.0,
-          "high": 2337.0,
-          "low": 2272.0,
-          "close": 2327.3,
-          "volume": 93796
-        },
-        {
-          "time": "2026-11-20",
-          "open": 2298.1,
-          "high": 2369.0,
-          "low": 2296.1,
-          "close": 2363.8,
-          "volume": 71743
-        },
-        {
-          "time": "2026-11-23",
-          "open": 2374.0,
-          "high": 2374.0,
-          "low": 2325.0,
-          "close": 2345.3,
-          "volume": 75394
-        },
-        {
-          "time": "2026-11-25",
-          "open": 2350.0,
-          "high": 2388.1,
-          "low": 2335.3,
-          "close": 2357.0,
-          "volume": 92676
-        },
-        {
-          "time": "2026-11-26",
-          "open": 2360.0,
-          "high": 2372.9,
-          "low": 2317.0,
-          "close": 2327.8,
-          "volume": 131990
-        },
-        {
-          "time": "2026-11-27",
-          "open": 2328.1,
-          "high": 2375.0,
-          "low": 2327.8,
-          "close": 2360.5,
-          "volume": 145189
-        },
-        {
-          "time": "2026-11-30",
-          "open": 2368.9,
-          "high": 2438.2,
-          "low": 2349.0,
-          "close": 2424.1,
-          "volume": 302790
-        },
-        {
-          "time": "2026-12-01",
-          "open": 2442.8,
-          "high": 2458.4,
-          "low": 2380.4,
-          "close": 2414.5,
-          "volume": 186481
-        },
-        {
-          "time": "2026-12-02",
-          "open": 2402.5,
-          "high": 2402.5,
-          "low": 2319.1,
-          "close": 2327.8,
-          "volume": 125107
-        },
-        {
-          "time": "2026-12-03",
-          "open": 2332.1,
-          "high": 2337.0,
-          "low": 2285.5,
-          "close": 2314.3,
-          "volume": 190275
-        },
-        {
-          "time": "2026-12-04",
-          "open": 2314.6,
-          "high": 2371.3,
-          "low": 2302.0,
-          "close": 2356.7,
-          "volume": 146165
-        },
-        {
-          "time": "2026-12-07",
-          "open": 2345.5,
-          "high": 2353.0,
-          "low": 2310.1,
-          "close": 2321.6,
-          "volume": 101983
-        },
-        {
-          "time": "2026-12-09",
-          "open": 2354.0,
-          "high": 2375.0,
-          "low": 2331.3,
-          "close": 2336.8,
-          "volume": 40971
-        }
-      ],
-      "name": "Balkrishna Industries",
-      "sector": "Auto Tyres",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Off-Highway Tyres",
-      "current_price": 2336.8,
-      "prev_close": 2321.6,
-      "day_change_pct": 0.65,
-      "52w_high": 2760.66,
-      "52w_low": 1959.82,
-      "pct_from_52w_high": -15.35,
-      "pct_from_52w_low": 19.24,
-      "sma_20": 2334.55,
-      "sma_50": 2198.24,
-      "sma_200": 2225.8,
-      "rsi_14": 54.2,
-      "macd_val": 37.24,
-      "macd_signal": 46.85,
-      "macd_hist": -9.62,
-      "vol_surge_ratio": 0.31,
-      "pe_ratio": 31.7,
-      "forward_pe": 23.5,
-      "peg_ratio": 75.39,
-      "pb_ratio": 3.87,
-      "roe": 12.9,
-      "profit_margins": 11.3,
-      "operating_margins": 16.9,
-      "debt_to_equity": 0.52,
-      "debt_status": "Moderate Debt",
-      "rev_growth_yoy": 45.1,
-      "earnings_growth_yoy": 7.1,
-      "q_sales_growth": 45.1,
-      "q_pat_growth": 7.1,
-      "free_cash_flow": -22705362944.0,
-      "target_mean_price": 2477.28,
-      "analyst_upside_pct": 6.0,
-      "recommendation_key": "None",
-      "dividend_yield": 69.0,
-      "promoter_holding": 58.5,
-      "institutional_holding": 31.1,
-      "public_holding": 10.4,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 2463.32,
-      "sell_trigger_level": 2246.7,
-      "dist_from_prev_close": 6.1,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+45.1%)",
-        "Trading Above 200-Day EMA Long-term Uptrend"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 23.0,
-      "technical_score": 32.0,
-      "composite_score": 65,
-      "long_term_signal": "ACCUMULATE",
-      "swing_signal": "RANGE CONSOLIDATION",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2240.59,
-      "swing_target_1": 2470.42,
-      "swing_target_2": 2561.29,
-      "rationale": [
-        "YoY Revenue up 45.1%",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 69.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Range Cause Building (Absorption)",
-      "wyckoff_creek": 2463.32,
-      "wyckoff_ice": 2246.7,
-      "wyckoff_breakout": 2463.32,
-      "wyckoff_dist_to_breakout_pct": 5.41,
-      "wyckoff_stoploss": 2201.77,
-      "wyckoff_stoploss_pct": 5.78,
-      "wyckoff_target_1": 2679.94,
-      "wyckoff_target_2": 2896.56,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
-      "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b92246.7 (Ice) to \u20b92463.32 (Creek).",
-        "Consolidation inside 216.62 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "SONACOMS.NS",
-      "clean_symbol": "SONACOMS",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 798.0,
-          "high": 813.15,
-          "low": 792.2,
-          "close": 803.5,
-          "volume": 1517259
-        },
-        {
-          "time": "2026-09-11",
-          "open": 798.0,
-          "high": 799.95,
-          "low": 786.9,
-          "close": 788.0,
-          "volume": 832096
-        },
-        {
-          "time": "2026-09-15",
-          "open": 788.0,
-          "high": 793.9,
-          "low": 777.45,
-          "close": 790.0,
-          "volume": 1635076
-        },
-        {
-          "time": "2026-09-16",
-          "open": 780.6,
-          "high": 794.65,
-          "low": 767.0,
-          "close": 768.0,
-          "volume": 2589871
-        },
-        {
-          "time": "2026-09-17",
-          "open": 762.0,
-          "high": 791.25,
-          "low": 759.05,
-          "close": 777.9,
-          "volume": 3093640
-        },
-        {
-          "time": "2026-09-18",
-          "open": 780.2,
-          "high": 812.0,
-          "low": 780.2,
-          "close": 808.0,
-          "volume": 4201864
-        },
-        {
-          "time": "2026-09-21",
-          "open": 810.0,
-          "high": 817.2,
-          "low": 793.2,
-          "close": 795.25,
-          "volume": 2121116
-        },
-        {
-          "time": "2026-09-22",
-          "open": 800.0,
-          "high": 809.0,
-          "low": 794.05,
-          "close": 809.0,
-          "volume": 1560055
-        },
-        {
-          "time": "2026-09-23",
-          "open": 808.55,
-          "high": 833.0,
-          "low": 804.75,
-          "close": 833.0,
-          "volume": 3183807
-        },
-        {
-          "time": "2026-09-24",
-          "open": 828.55,
-          "high": 837.0,
-          "low": 814.7,
-          "close": 816.3,
-          "volume": 2572412
-        },
-        {
-          "time": "2026-09-25",
-          "open": 818.0,
-          "high": 835.4,
-          "low": 815.4,
-          "close": 824.5,
-          "volume": 3101062
-        },
-        {
-          "time": "2026-09-28",
-          "open": 824.5,
-          "high": 827.9,
-          "low": 805.1,
-          "close": 807.9,
-          "volume": 3616948
-        },
-        {
-          "time": "2026-09-29",
-          "open": 808.0,
-          "high": 827.8,
-          "low": 797.7,
-          "close": 815.65,
-          "volume": 4300310
-        },
-        {
-          "time": "2026-09-30",
-          "open": 821.95,
-          "high": 837.0,
-          "low": 816.4,
-          "close": 830.0,
-          "volume": 2734579
-        },
-        {
-          "time": "2026-10-01",
-          "open": 828.0,
-          "high": 828.55,
-          "low": 783.65,
-          "close": 805.0,
-          "volume": 3497748
-        },
-        {
-          "time": "2026-10-05",
-          "open": 803.75,
-          "high": 803.75,
-          "low": 785.6,
-          "close": 797.0,
-          "volume": 2049996
-        },
-        {
-          "time": "2026-10-06",
-          "open": 799.7,
-          "high": 821.65,
-          "low": 793.25,
-          "close": 820.0,
-          "volume": 1679743
-        },
-        {
-          "time": "2026-10-07",
-          "open": 819.45,
-          "high": 826.05,
-          "low": 809.1,
-          "close": 810.5,
-          "volume": 1762964
-        },
-        {
-          "time": "2026-10-08",
-          "open": 811.0,
-          "high": 815.7,
-          "low": 788.6,
-          "close": 793.0,
-          "volume": 1805058
-        },
-        {
-          "time": "2026-10-09",
-          "open": 792.8,
-          "high": 795.25,
-          "low": 774.5,
-          "close": 783.3,
-          "volume": 2197655
-        },
-        {
-          "time": "2026-10-12",
-          "open": 784.0,
-          "high": 798.75,
-          "low": 782.4,
-          "close": 798.0,
-          "volume": 2043561
-        },
-        {
-          "time": "2026-10-13",
-          "open": 793.95,
-          "high": 805.0,
-          "low": 787.0,
-          "close": 802.95,
-          "volume": 1995247
-        },
-        {
-          "time": "2026-10-14",
-          "open": 801.0,
-          "high": 823.75,
-          "low": 795.1,
-          "close": 807.0,
-          "volume": 3221290
-        },
-        {
-          "time": "2026-10-15",
-          "open": 808.2,
-          "high": 814.05,
-          "low": 795.2,
-          "close": 801.0,
-          "volume": 1516878
-        },
-        {
-          "time": "2026-10-16",
-          "open": 801.0,
-          "high": 808.15,
-          "low": 794.15,
-          "close": 800.0,
-          "volume": 1401098
-        },
-        {
-          "time": "2026-10-19",
-          "open": 796.3,
-          "high": 812.4,
-          "low": 791.6,
-          "close": 794.0,
-          "volume": 1426449
-        },
-        {
-          "time": "2026-10-21",
-          "open": 797.85,
-          "high": 801.25,
-          "low": 755.5,
-          "close": 765.9,
-          "volume": 2351420
-        },
-        {
-          "time": "2026-10-22",
-          "open": 758.0,
-          "high": 773.7,
-          "low": 741.3,
-          "close": 764.9,
-          "volume": 1878126
-        },
-        {
-          "time": "2026-10-23",
-          "open": 765.05,
-          "high": 769.45,
-          "low": 748.05,
-          "close": 752.85,
-          "volume": 1565799
-        },
-        {
-          "time": "2026-10-26",
-          "open": 748.0,
-          "high": 782.9,
-          "low": 747.4,
-          "close": 781.9,
-          "volume": 3096069
-        },
-        {
-          "time": "2026-10-27",
-          "open": 808.3,
-          "high": 868.0,
-          "low": 808.0,
-          "close": 851.85,
-          "volume": 19084943
-        },
-        {
-          "time": "2026-10-28",
-          "open": 854.05,
-          "high": 883.95,
-          "low": 850.25,
-          "close": 879.45,
-          "volume": 6259436
-        },
-        {
-          "time": "2026-10-29",
-          "open": 879.45,
-          "high": 885.8,
-          "low": 865.15,
-          "close": 873.6,
-          "volume": 2329412
-        },
-        {
-          "time": "2026-10-30",
-          "open": 870.0,
-          "high": 899.0,
-          "low": 867.3,
-          "close": 890.5,
-          "volume": 3435779
-        },
-        {
-          "time": "2026-11-02",
-          "open": 900.0,
-          "high": 911.25,
-          "low": 890.05,
-          "close": 905.95,
-          "volume": 2779335
-        },
-        {
-          "time": "2026-11-03",
-          "open": 909.7,
-          "high": 909.7,
-          "low": 890.1,
-          "close": 900.0,
-          "volume": 2418788
-        },
-        {
-          "time": "2026-11-04",
-          "open": 901.0,
-          "high": 912.6,
-          "low": 887.0,
-          "close": 893.7,
-          "volume": 2450148
-        },
-        {
-          "time": "2026-11-05",
-          "open": 900.0,
-          "high": 918.7,
-          "low": 877.95,
-          "close": 915.25,
-          "volume": 5753357
-        },
-        {
-          "time": "2026-11-06",
-          "open": 910.0,
-          "high": 910.0,
-          "low": 888.2,
-          "close": 900.0,
-          "volume": 1344587
-        },
-        {
-          "time": "2026-11-09",
-          "open": 908.95,
-          "high": 924.0,
-          "low": 903.9,
-          "close": 924.0,
-          "volume": 1340519
-        },
-        {
-          "time": "2026-11-11",
-          "open": 925.95,
-          "high": 933.25,
-          "low": 916.8,
-          "close": 925.0,
-          "volume": 1575344
-        },
-        {
-          "time": "2026-11-12",
-          "open": 925.0,
-          "high": 933.9,
-          "low": 920.5,
-          "close": 926.0,
-          "volume": 1126260
-        },
-        {
-          "time": "2026-11-13",
-          "open": 925.0,
-          "high": 934.9,
-          "low": 914.75,
-          "close": 919.0,
-          "volume": 1409602
-        },
-        {
-          "time": "2026-11-16",
-          "open": 918.35,
-          "high": 925.0,
-          "low": 890.5,
-          "close": 899.0,
-          "volume": 1913321
-        },
-        {
-          "time": "2026-11-17",
-          "open": 903.8,
-          "high": 916.4,
-          "low": 891.0,
-          "close": 899.7,
-          "volume": 1615976
-        },
-        {
-          "time": "2026-11-18",
-          "open": 901.0,
-          "high": 903.5,
-          "low": 882.55,
-          "close": 889.0,
-          "volume": 1325323
-        },
-        {
-          "time": "2026-11-19",
-          "open": 892.0,
-          "high": 906.5,
-          "low": 889.05,
-          "close": 902.1,
-          "volume": 1073863
-        },
-        {
-          "time": "2026-11-20",
-          "open": 896.0,
-          "high": 902.8,
-          "low": 884.7,
-          "close": 892.5,
-          "volume": 1068817
-        },
-        {
-          "time": "2026-11-23",
-          "open": 892.0,
-          "high": 899.8,
-          "low": 879.85,
-          "close": 886.0,
-          "volume": 3490666
-        },
-        {
-          "time": "2026-11-25",
-          "open": 890.0,
-          "high": 893.05,
-          "low": 880.1,
-          "close": 883.15,
-          "volume": 1906811
-        },
-        {
-          "time": "2026-11-26",
-          "open": 885.0,
-          "high": 896.55,
-          "low": 846.75,
-          "close": 881.5,
-          "volume": 3529794
-        },
-        {
-          "time": "2026-11-27",
-          "open": 885.9,
-          "high": 903.9,
-          "low": 877.75,
-          "close": 879.0,
-          "volume": 1816873
-        },
-        {
-          "time": "2026-11-30",
-          "open": 880.0,
-          "high": 918.9,
-          "low": 880.0,
-          "close": 918.9,
-          "volume": 3701360
-        },
-        {
-          "time": "2026-12-01",
-          "open": 918.9,
-          "high": 945.9,
-          "low": 913.4,
-          "close": 942.5,
-          "volume": 3038698
-        },
-        {
-          "time": "2026-12-02",
-          "open": 939.55,
-          "high": 949.35,
-          "low": 930.05,
-          "close": 939.15,
-          "volume": 1891259
-        },
-        {
-          "time": "2026-12-03",
-          "open": 939.0,
-          "high": 969.0,
-          "low": 938.0,
-          "close": 969.0,
-          "volume": 2380647
-        },
-        {
-          "time": "2026-12-04",
-          "open": 967.0,
-          "high": 968.5,
-          "low": 950.1,
-          "close": 958.5,
-          "volume": 718406
-        },
-        {
-          "time": "2026-12-07",
-          "open": 958.4,
-          "high": 994.0,
-          "low": 950.6,
-          "close": 979.0,
-          "volume": 2213861
-        },
-        {
-          "time": "2026-12-08",
-          "open": 981.6,
-          "high": 988.85,
-          "low": 970.0,
-          "close": 977.7,
-          "volume": 1140528
-        },
-        {
-          "time": "2026-12-09",
-          "open": 977.7,
-          "high": 985.7,
-          "low": 972.25,
-          "close": 977.0,
-          "volume": 629007
-        }
-      ],
-      "name": "Sona BLW Precision",
-      "sector": "Auto Components",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 EV Driveline",
-      "current_price": 977.0,
-      "prev_close": 977.7,
-      "day_change_pct": -0.07,
-      "52w_high": 994.0,
-      "52w_low": 435.02,
-      "pct_from_52w_high": -1.71,
-      "pct_from_52w_low": 124.59,
-      "sma_20": 922.19,
-      "sma_50": 866.67,
-      "sma_200": 698.41,
-      "rsi_14": 70.0,
-      "macd_val": 29.41,
-      "macd_signal": 24.22,
-      "macd_hist": 5.19,
-      "vol_surge_ratio": 0.33,
-      "pe_ratio": 81.42,
-      "forward_pe": 55.21,
-      "peg_ratio": 4.78,
-      "pb_ratio": 9.49,
-      "roe": 11.9,
-      "profit_margins": 14.1,
-      "operating_margins": 17.5,
-      "debt_to_equity": 0.1,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 34.9,
-      "earnings_growth_yoy": 28.8,
-      "q_sales_growth": 34.9,
-      "q_pat_growth": 28.8,
-      "free_cash_flow": 1060795008.0,
-      "target_mean_price": 868.0,
-      "analyst_upside_pct": -11.2,
-      "recommendation_key": "Buy",
-      "dividend_yield": 37.0,
-      "promoter_holding": 27.8,
-      "institutional_holding": 58.8,
-      "public_holding": 13.4,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 995.99,
-      "sell_trigger_level": 845.06,
-      "dist_from_prev_close": 1.87,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+34.9%)",
-        "Robust YoY Profit Expansion (+28.8%)",
-        "Healthy Low Debt (D/E 0.10)",
-        "Trading Above 200-Day EMA Long-term Uptrend"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 29.0,
-      "technical_score": 32.0,
-      "composite_score": 63,
-      "long_term_signal": "ACCUMULATE",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 873.01,
-      "swing_target_1": 1121.43,
-      "swing_target_2": 1219.65,
-      "rationale": [
-        "YoY Revenue up 34.9%",
-        "YoY Profit up 28.8%",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 37.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase D",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Last Point of Support (LPS / Backup)",
-      "wyckoff_creek": 995.99,
-      "wyckoff_ice": 845.06,
-      "wyckoff_breakout": 1000.97,
-      "wyckoff_dist_to_breakout_pct": 2.45,
-      "wyckoff_stoploss": 861.96,
-      "wyckoff_stoploss_pct": 11.77,
-      "wyckoff_target_1": 1146.92,
-      "wyckoff_target_2": 1297.85,
-      "wyckoff_signal": "LPS PULLBACK BUY",
-      "wyckoff_rationale": [
-        "Last Point of Support (LPS) successfully holding above Creek (\u20b9995.99).",
-        "Low-volume pullback demonstrates floating supply is exhausted.",
-        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
-      ]
-    },
-    {
-      "symbol": "FEDERALBNK.NS",
-      "clean_symbol": "FEDERALBNK",
-      "candles": [
-        {
-          "time": "2026-09-09",
-          "open": 341.5,
-          "high": 345.0,
-          "low": 341.5,
-          "close": 345.0,
-          "volume": 3903520
-        },
-        {
-          "time": "2026-09-10",
-          "open": 343.85,
-          "high": 347.05,
-          "low": 343.75,
-          "close": 346.0,
-          "volume": 5314983
-        },
-        {
-          "time": "2026-09-11",
-          "open": 343.0,
-          "high": 345.3,
-          "low": 341.15,
-          "close": 344.5,
-          "volume": 3188640
-        },
-        {
-          "time": "2026-09-15",
-          "open": 344.45,
-          "high": 344.5,
-          "low": 339.45,
-          "close": 343.0,
-          "volume": 3090047
-        },
-        {
-          "time": "2026-09-16",
-          "open": 341.8,
-          "high": 346.0,
-          "low": 340.1,
-          "close": 341.8,
-          "volume": 2857474
-        },
-        {
-          "time": "2026-09-17",
-          "open": 342.0,
-          "high": 343.75,
-          "low": 332.45,
-          "close": 332.75,
-          "volume": 5321222
-        },
-        {
-          "time": "2026-09-18",
-          "open": 332.8,
-          "high": 335.4,
-          "low": 325.4,
-          "close": 332.75,
-          "volume": 14568034
-        },
-        {
-          "time": "2026-09-21",
-          "open": 333.1,
-          "high": 335.35,
-          "low": 328.8,
-          "close": 332.0,
-          "volume": 4137418
-        },
-        {
-          "time": "2026-09-22",
-          "open": 332.3,
-          "high": 334.85,
-          "low": 325.5,
-          "close": 327.0,
-          "volume": 5612786
-        },
-        {
-          "time": "2026-09-23",
-          "open": 328.45,
-          "high": 331.3,
-          "low": 325.25,
-          "close": 331.3,
-          "volume": 5137220
-        },
-        {
-          "time": "2026-09-24",
-          "open": 328.0,
-          "high": 332.7,
-          "low": 325.95,
-          "close": 329.5,
-          "volume": 6031916
-        },
-        {
-          "time": "2026-09-25",
-          "open": 327.5,
-          "high": 332.5,
-          "low": 319.5,
-          "close": 322.0,
-          "volume": 6128694
-        },
-        {
-          "time": "2026-09-28",
-          "open": 322.3,
-          "high": 327.3,
-          "low": 320.5,
-          "close": 325.0,
-          "volume": 7819379
-        },
-        {
-          "time": "2026-09-29",
-          "open": 325.65,
-          "high": 326.85,
-          "low": 320.2,
-          "close": 320.2,
-          "volume": 9570469
-        },
-        {
-          "time": "2026-09-30",
-          "open": 321.05,
-          "high": 324.25,
-          "low": 317.4,
-          "close": 317.4,
-          "volume": 5485971
-        },
-        {
-          "time": "2026-10-01",
-          "open": 316.1,
-          "high": 321.35,
-          "low": 313.75,
-          "close": 318.2,
-          "volume": 11278668
-        },
-        {
-          "time": "2026-10-05",
-          "open": 318.95,
-          "high": 328.2,
-          "low": 318.5,
-          "close": 327.35,
-          "volume": 7542230
-        },
-        {
-          "time": "2026-10-06",
-          "open": 328.1,
-          "high": 329.55,
-          "low": 319.25,
-          "close": 320.0,
-          "volume": 4338051
-        },
-        {
-          "time": "2026-10-07",
-          "open": 320.0,
-          "high": 326.15,
-          "low": 317.05,
-          "close": 323.5,
-          "volume": 8632011
-        },
-        {
-          "time": "2026-10-08",
-          "open": 323.5,
-          "high": 326.35,
-          "low": 319.5,
-          "close": 321.0,
-          "volume": 10087249
-        },
-        {
-          "time": "2026-10-09",
-          "open": 321.0,
-          "high": 331.0,
-          "low": 320.9,
-          "close": 330.0,
-          "volume": 5254910
-        },
-        {
-          "time": "2026-10-12",
-          "open": 330.0,
-          "high": 331.9,
-          "low": 326.3,
-          "close": 328.2,
-          "volume": 5094276
-        },
-        {
-          "time": "2026-10-13",
-          "open": 329.4,
-          "high": 332.5,
-          "low": 324.6,
-          "close": 329.5,
-          "volume": 2725301
-        },
-        {
-          "time": "2026-10-14",
-          "open": 329.0,
-          "high": 332.85,
-          "low": 327.15,
-          "close": 330.0,
-          "volume": 6923463
-        },
-        {
-          "time": "2026-10-15",
-          "open": 332.0,
-          "high": 336.2,
-          "low": 329.8,
-          "close": 335.0,
-          "volume": 3920788
-        },
-        {
-          "time": "2026-10-16",
-          "open": 337.0,
-          "high": 344.8,
-          "low": 328.0,
-          "close": 338.0,
-          "volume": 28529726
-        },
-        {
-          "time": "2026-10-19",
-          "open": 335.0,
-          "high": 355.5,
-          "low": 321.35,
-          "close": 348.85,
-          "volume": 31072948
-        },
-        {
-          "time": "2026-10-21",
-          "open": 347.0,
-          "high": 350.2,
-          "low": 339.95,
-          "close": 344.0,
-          "volume": 5910955
-        },
-        {
-          "time": "2026-10-22",
-          "open": 343.0,
-          "high": 350.0,
-          "low": 341.7,
-          "close": 347.8,
-          "volume": 7969392
-        },
-        {
-          "time": "2026-10-23",
-          "open": 348.2,
-          "high": 349.0,
-          "low": 339.0,
-          "close": 340.9,
-          "volume": 10708600
-        },
-        {
-          "time": "2026-10-26",
-          "open": 341.0,
-          "high": 344.8,
-          "low": 337.2,
-          "close": 344.4,
-          "volume": 7054706
-        },
-        {
-          "time": "2026-10-27",
-          "open": 345.25,
-          "high": 348.4,
-          "low": 341.6,
-          "close": 341.6,
-          "volume": 9726140
-        },
-        {
-          "time": "2026-10-28",
-          "open": 343.3,
-          "high": 347.95,
-          "low": 342.35,
-          "close": 346.0,
-          "volume": 5919741
-        },
-        {
-          "time": "2026-10-29",
-          "open": 346.25,
-          "high": 350.85,
-          "low": 346.15,
-          "close": 347.75,
-          "volume": 4842055
-        },
-        {
-          "time": "2026-10-30",
-          "open": 347.85,
-          "high": 349.15,
-          "low": 337.95,
-          "close": 339.7,
-          "volume": 4212280
-        },
-        {
-          "time": "2026-11-02",
-          "open": 340.95,
-          "high": 341.85,
-          "low": 332.7,
-          "close": 337.5,
-          "volume": 3838078
-        },
-        {
-          "time": "2026-11-03",
-          "open": 337.0,
-          "high": 338.1,
-          "low": 329.5,
-          "close": 333.75,
-          "volume": 5730252
-        },
-        {
-          "time": "2026-11-04",
-          "open": 332.95,
-          "high": 335.6,
-          "low": 330.1,
-          "close": 335.2,
-          "volume": 4250209
-        },
-        {
-          "time": "2026-11-05",
-          "open": 338.5,
-          "high": 341.0,
-          "low": 331.15,
-          "close": 338.5,
-          "volume": 7088667
-        },
-        {
-          "time": "2026-11-06",
-          "open": 340.0,
-          "high": 340.7,
-          "low": 335.4,
-          "close": 340.1,
-          "volume": 8075197
-        },
-        {
-          "time": "2026-11-09",
-          "open": 336.7,
-          "high": 344.1,
-          "low": 333.25,
-          "close": 344.1,
-          "volume": 5113514
-        },
-        {
-          "time": "2026-11-11",
-          "open": 346.0,
-          "high": 362.0,
-          "low": 344.0,
-          "close": 361.6,
-          "volume": 14455891
-        },
-        {
-          "time": "2026-11-12",
-          "open": 362.0,
-          "high": 365.75,
-          "low": 360.0,
-          "close": 362.5,
-          "volume": 10149220
-        },
-        {
-          "time": "2026-11-13",
-          "open": 362.0,
-          "high": 362.35,
-          "low": 358.2,
-          "close": 360.95,
-          "volume": 3833460
-        },
-        {
-          "time": "2026-11-16",
-          "open": 362.0,
-          "high": 368.9,
-          "low": 359.0,
-          "close": 362.0,
-          "volume": 5930570
-        },
-        {
-          "time": "2026-11-17",
-          "open": 363.45,
-          "high": 366.6,
-          "low": 361.8,
-          "close": 365.8,
-          "volume": 5756495
-        },
-        {
-          "time": "2026-11-18",
-          "open": 364.1,
-          "high": 367.4,
-          "low": 358.25,
-          "close": 360.35,
-          "volume": 5732488
-        },
-        {
-          "time": "2026-11-19",
-          "open": 359.75,
-          "high": 366.0,
-          "low": 357.15,
-          "close": 364.5,
-          "volume": 3296719
-        },
-        {
-          "time": "2026-11-20",
-          "open": 362.25,
-          "high": 374.3,
-          "low": 360.55,
-          "close": 373.5,
-          "volume": 8701089
-        },
-        {
-          "time": "2026-11-23",
-          "open": 374.7,
-          "high": 376.2,
-          "low": 359.6,
-          "close": 359.8,
-          "volume": 15371120
-        },
-        {
-          "time": "2026-11-25",
-          "open": 363.2,
-          "high": 363.65,
-          "low": 353.6,
-          "close": 356.2,
-          "volume": 8007097
-        },
-        {
-          "time": "2026-11-26",
-          "open": 356.45,
-          "high": 359.9,
-          "low": 354.25,
-          "close": 356.85,
-          "volume": 8365892
-        },
-        {
-          "time": "2026-11-27",
-          "open": 358.0,
-          "high": 363.65,
-          "low": 357.75,
-          "close": 360.0,
-          "volume": 3863576
-        },
-        {
-          "time": "2026-11-30",
-          "open": 364.55,
-          "high": 377.6,
-          "low": 362.55,
-          "close": 377.6,
-          "volume": 16852203
-        },
-        {
-          "time": "2026-12-01",
-          "open": 378.0,
-          "high": 378.05,
-          "low": 360.65,
-          "close": 363.0,
-          "volume": 14415837
-        },
-        {
-          "time": "2026-12-02",
-          "open": 362.9,
-          "high": 362.9,
-          "low": 355.3,
-          "close": 357.0,
-          "volume": 4159433
-        },
-        {
-          "time": "2026-12-03",
-          "open": 358.25,
-          "high": 359.15,
-          "low": 342.1,
-          "close": 349.0,
-          "volume": 11352818
-        },
-        {
-          "time": "2026-12-04",
-          "open": 349.0,
-          "high": 356.8,
-          "low": 343.65,
-          "close": 355.9,
-          "volume": 11870370
-        },
-        {
-          "time": "2026-12-07",
-          "open": 356.0,
-          "high": 358.5,
-          "low": 350.2,
-          "close": 358.5,
-          "volume": 5694948
-        },
-        {
-          "time": "2026-12-09",
-          "open": 357.1,
-          "high": 360.65,
-          "low": 354.35,
-          "close": 354.4,
-          "volume": 2412561
-        }
-      ],
-      "name": "Federal Bank Ltd",
-      "sector": "Private Bank",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Regional Lender",
-      "current_price": 354.4,
-      "prev_close": 358.5,
-      "day_change_pct": -1.14,
-      "52w_high": 378.05,
-      "52w_low": 241.48,
-      "pct_from_52w_high": -6.26,
-      "pct_from_52w_low": 46.76,
-      "sma_20": 360.18,
-      "sma_50": 344.09,
-      "sma_200": 320.1,
-      "rsi_14": 49.8,
-      "macd_val": 2.97,
-      "macd_signal": 4.7,
-      "macd_hist": -1.73,
-      "vol_surge_ratio": 0.29,
-      "pe_ratio": 17.3,
-      "forward_pe": 14.33,
-      "peg_ratio": 0.95,
-      "pb_ratio": 2.05,
-      "roe": 13.3,
-      "profit_margins": 31.4,
-      "operating_margins": 42.9,
-      "debt_to_equity": 0.0,
-      "debt_status": "Acceptable (Financial/Infra Sector)",
-      "rev_growth_yoy": 36.4,
-      "earnings_growth_yoy": 45.5,
-      "q_sales_growth": 36.4,
-      "q_pat_growth": 45.5,
-      "free_cash_flow": 0.0,
-      "target_mean_price": 371.09,
-      "analyst_upside_pct": 4.7,
-      "recommendation_key": "Buy",
-      "dividend_yield": 33.0,
-      "promoter_holding": 11.1,
-      "institutional_holding": 60.2,
-      "public_holding": 28.7,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 378.81,
-      "sell_trigger_level": 332.58,
-      "dist_from_prev_close": 5.67,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+36.4%)",
-        "Robust YoY Profit Expansion (+45.5%)",
-        "Zero Debt Balance Sheet",
-        "Trading Above 200-Day EMA Long-term Uptrend"
-      ],
-      "weaknesses": [
-        "No Major Red Flags Detected"
-      ],
-      "fundamental_score": 32.0,
-      "technical_score": 21.0,
-      "composite_score": 63,
-      "long_term_signal": "ACCUMULATE",
-      "swing_signal": "RANGE CONSOLIDATION",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 335.0,
-      "swing_target_1": 381.35,
-      "swing_target_2": 399.68,
-      "rationale": [
-        "YoY Revenue up 36.4%",
-        "YoY Profit up 45.5%",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 33.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Range Cause Building (Absorption)",
-      "wyckoff_creek": 378.81,
-      "wyckoff_ice": 332.58,
-      "wyckoff_breakout": 378.81,
-      "wyckoff_dist_to_breakout_pct": 6.89,
-      "wyckoff_stoploss": 325.93,
-      "wyckoff_stoploss_pct": 8.03,
-      "wyckoff_target_1": 425.04,
-      "wyckoff_target_2": 471.27,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
-      "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b9332.58 (Ice) to \u20b9378.81 (Creek).",
-        "Consolidation inside 46.23 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b9592.6).",
+        "Volume surge 4.5x confirms institutional demand absorption.",
+        "Cause of 87.61 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -24257,33 +23671,33 @@ window.nifty250Data = {
           "open": 1754.9,
           "high": 1781.0,
           "low": 1745.9,
-          "close": 1758.3,
-          "volume": 79681
+          "close": 1760.7,
+          "volume": 80985
         }
       ],
       "name": "Tata Communications",
       "sector": "Telecom & Cloud",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Enterprise Data",
-      "current_price": 1758.3,
+      "current_price": 1760.7,
       "prev_close": 1756.3,
-      "day_change_pct": 0.11,
+      "day_change_pct": 0.25,
       "52w_high": 2110.0,
       "52w_low": 1310.58,
-      "pct_from_52w_high": -16.67,
-      "pct_from_52w_low": 34.16,
-      "sma_20": 1749.89,
-      "sma_50": 1715.25,
-      "sma_200": 1702.25,
-      "rsi_14": 54.1,
-      "macd_val": 7.37,
-      "macd_signal": 6.21,
-      "macd_hist": 1.16,
+      "pct_from_52w_high": -16.55,
+      "pct_from_52w_low": 34.35,
+      "sma_20": 1750.0,
+      "sma_50": 1715.29,
+      "sma_200": 1702.26,
+      "rsi_14": 54.5,
+      "macd_val": 7.57,
+      "macd_signal": 6.25,
+      "macd_hist": 1.32,
       "vol_surge_ratio": 0.31,
-      "pe_ratio": 45.21,
-      "forward_pe": 22.55,
+      "pe_ratio": 45.54,
+      "forward_pe": 22.58,
       "peg_ratio": 2.55,
-      "pb_ratio": 14.74,
+      "pb_ratio": 14.76,
       "roe": 33.8,
       "profit_margins": 4.2,
       "operating_margins": 8.5,
@@ -24295,7 +23709,7 @@ window.nifty250Data = {
       "q_pat_growth": 86.0,
       "free_cash_flow": 14426099712.0,
       "target_mean_price": 2129.0,
-      "analyst_upside_pct": 21.1,
+      "analyst_upside_pct": 20.9,
       "recommendation_key": "None",
       "dividend_yield": 99.0,
       "promoter_holding": 60.5,
@@ -24325,9 +23739,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1700.7,
-      "swing_target_1": 1838.3,
-      "swing_target_2": 1892.7,
+      "swing_stoploss": 1702.61,
+      "swing_target_1": 1841.38,
+      "swing_target_2": 1896.25,
       "rationale": [
         "YoY Profit up 86.0%",
         "Above 200-day EMA long-term uptrend",
@@ -24343,9 +23757,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1863.72,
       "wyckoff_ice": 1681.03,
       "wyckoff_breakout": 1863.72,
-      "wyckoff_dist_to_breakout_pct": 6.0,
+      "wyckoff_dist_to_breakout_pct": 5.85,
       "wyckoff_stoploss": 1647.41,
-      "wyckoff_stoploss_pct": 6.31,
+      "wyckoff_stoploss_pct": 6.43,
       "wyckoff_target_1": 2046.41,
       "wyckoff_target_2": 2229.1,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -24836,29 +24250,29 @@ window.nifty250Data = {
           "open": 2111.3,
           "high": 2117.9,
           "low": 2091.3,
-          "close": 2114.3,
-          "volume": 346372
+          "close": 2114.2,
+          "volume": 368264
         }
       ],
       "name": "Lupin Ltd",
       "sector": "Pharma",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 US Generics",
-      "current_price": 2114.3,
+      "current_price": 2114.2,
       "prev_close": 2100.1,
-      "day_change_pct": 0.68,
+      "day_change_pct": 0.67,
       "52w_high": 2523.7,
       "52w_low": 1892.9,
-      "pct_from_52w_high": -16.22,
-      "pct_from_52w_low": 11.7,
+      "pct_from_52w_high": -16.23,
+      "pct_from_52w_low": 11.69,
       "sma_20": 2038.63,
       "sma_50": 2010.17,
       "sma_200": 2216.92,
       "rsi_14": 61.3,
-      "macd_val": 30.43,
+      "macd_val": 30.42,
       "macd_signal": 19.73,
-      "macd_hist": 10.7,
-      "vol_surge_ratio": 0.41,
+      "macd_hist": 10.69,
+      "vol_surge_ratio": 0.44,
       "pe_ratio": 18.63,
       "forward_pe": 21.8,
       "peg_ratio": 0.68,
@@ -24904,9 +24318,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1946.38,
-      "swing_target_1": 2347.52,
-      "swing_target_2": 2506.11,
+      "swing_stoploss": 1946.3,
+      "swing_target_1": 2347.4,
+      "swing_target_2": 2505.97,
       "rationale": [
         "YoY Revenue up 11.1%"
       ],
@@ -25414,7 +24828,7 @@ window.nifty250Data = {
           "high": 308.95,
           "low": 301.35,
           "close": 306.0,
-          "volume": 640822
+          "volume": 652522
         }
       ],
       "name": "Happiest Minds Tech",
@@ -25455,8 +24869,8 @@ window.nifty250Data = {
       "recommendation_key": "None",
       "dividend_yield": 223.0,
       "promoter_holding": 46.0,
-      "institutional_holding": 8.9,
-      "public_holding": 45.1,
+      "institutional_holding": 8.8,
+      "public_holding": 45.2,
       "pledged_pct": 0.0,
       "is_20d_high_breakout": 0,
       "is_20d_low_breakdown": 0,
@@ -25989,33 +25403,33 @@ window.nifty250Data = {
           "open": 389.5,
           "high": 401.0,
           "low": 387.9,
-          "close": 389.75,
-          "volume": 7679059
+          "close": 389.2,
+          "volume": 7901016
         }
       ],
       "name": "Angel One Ltd",
       "sector": "Fintech Brokerage",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Trading Volumes",
-      "current_price": 389.75,
+      "current_price": 389.2,
       "prev_close": 388.35,
-      "day_change_pct": 0.36,
+      "day_change_pct": 0.22,
       "52w_high": 401.0,
       "52w_low": 205.49,
-      "pct_from_52w_high": -2.81,
-      "pct_from_52w_low": 89.67,
-      "sma_20": 363.36,
-      "sma_50": 322.99,
+      "pct_from_52w_high": -2.94,
+      "pct_from_52w_low": 89.4,
+      "sma_20": 363.33,
+      "sma_50": 322.98,
       "sma_200": 301.72,
-      "rsi_14": 70.2,
-      "macd_val": 20.04,
-      "macd_signal": 18.89,
-      "macd_hist": 1.15,
-      "vol_surge_ratio": 0.55,
-      "pe_ratio": 31.23,
-      "forward_pe": 22.24,
+      "rsi_14": 70.1,
+      "macd_val": 20.0,
+      "macd_signal": 18.88,
+      "macd_hist": 1.12,
+      "vol_surge_ratio": 0.56,
+      "pe_ratio": 31.19,
+      "forward_pe": 22.2,
       "peg_ratio": 1.63,
-      "pb_ratio": 5.34,
+      "pb_ratio": 5.33,
       "roe": 18.4,
       "profit_margins": 22.4,
       "operating_margins": 30.9,
@@ -26027,7 +25441,7 @@ window.nifty250Data = {
       "q_pat_growth": 57.2,
       "free_cash_flow": 0.0,
       "target_mean_price": 363.92,
-      "analyst_upside_pct": -6.6,
+      "analyst_upside_pct": -6.5,
       "recommendation_key": "None",
       "dividend_yield": 168.0,
       "promoter_holding": 51.0,
@@ -26041,7 +25455,7 @@ window.nifty250Data = {
       "buy_trigger_level": 397.74,
       "sell_trigger_level": 327.84,
       "dist_from_prev_close": 2.42,
-      "is_breakout_done_today": 1,
+      "is_breakout_done_today": 0,
       "upcoming_event_str": "None",
       "strengths": [
         "Strong YoY Sales Growth (+15.4%)",
@@ -26058,9 +25472,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 335.11,
-      "swing_target_1": 465.63,
-      "swing_target_2": 517.23,
+      "swing_stoploss": 334.66,
+      "swing_target_1": 464.95,
+      "swing_target_2": 516.46,
       "rationale": [
         "YoY Revenue up 15.4%",
         "YoY Profit up 57.2%",
@@ -26071,22 +25485,22 @@ window.nifty250Data = {
         "Attractive Dividend Yield: 168.00%"
       ],
       "events": null,
-      "wyckoff_phase": "Phase D",
+      "wyckoff_phase": "Phase B",
       "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Jump Across Creek (Sign of Strength)",
+      "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 397.74,
       "wyckoff_ice": 327.84,
-      "wyckoff_breakout": 398.54,
-      "wyckoff_dist_to_breakout_pct": 2.26,
-      "wyckoff_stoploss": 331.12,
-      "wyckoff_stoploss_pct": 15.04,
+      "wyckoff_breakout": 397.74,
+      "wyckoff_dist_to_breakout_pct": 2.19,
+      "wyckoff_stoploss": 321.28,
+      "wyckoff_stoploss_pct": 17.45,
       "wyckoff_target_1": 467.64,
       "wyckoff_target_2": 537.54,
-      "wyckoff_signal": "JAC BREAKOUT BUY",
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b9397.74).",
-        "Volume surge 0.6x confirms institutional demand absorption.",
-        "Cause of 69.9 pts horizontal accumulation ready to unlock upward effect."
+        "Phase B Cause Building inside Trading Range: \u20b9327.84 (Ice) to \u20b9397.74 (Creek).",
+        "Consolidation inside 69.9 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
     {
@@ -26568,35 +25982,35 @@ window.nifty250Data = {
         {
           "time": "2026-12-09",
           "open": 1419.3,
-          "high": 1465.0,
+          "high": 1467.8,
           "low": 1413.7,
-          "close": 1459.4,
-          "volume": 612515
+          "close": 1465.8,
+          "volume": 644996
         }
       ],
       "name": "Cyient Ltd",
       "sector": "Engineering Services",
       "cap_type": "Small Cap",
       "tracking_notes": "Nifty 250 Aerospace ER&D",
-      "current_price": 1459.4,
+      "current_price": 1465.8,
       "prev_close": 1421.2,
-      "day_change_pct": 2.69,
-      "52w_high": 1465.0,
+      "day_change_pct": 3.14,
+      "52w_high": 1467.8,
       "52w_low": 742.68,
-      "pct_from_52w_high": -0.38,
-      "pct_from_52w_low": 96.5,
-      "sma_20": 1202.32,
-      "sma_50": 1161.4,
-      "sma_200": 966.23,
-      "rsi_14": 84.0,
-      "macd_val": 73.13,
-      "macd_signal": 41.6,
-      "macd_hist": 31.53,
-      "vol_surge_ratio": 0.72,
-      "pe_ratio": 42.96,
-      "forward_pe": 20.23,
+      "pct_from_52w_high": -0.14,
+      "pct_from_52w_low": 97.37,
+      "sma_20": 1202.64,
+      "sma_50": 1161.52,
+      "sma_200": 966.26,
+      "rsi_14": 84.3,
+      "macd_val": 73.64,
+      "macd_signal": 41.7,
+      "macd_hist": 31.94,
+      "vol_surge_ratio": 0.76,
+      "pe_ratio": 43.14,
+      "forward_pe": 20.26,
       "peg_ratio": 13.08,
-      "pb_ratio": 3.01,
+      "pb_ratio": 3.02,
       "roe": 6.9,
       "profit_margins": 4.6,
       "operating_margins": 9.5,
@@ -26608,7 +26022,7 @@ window.nifty250Data = {
       "q_pat_growth": -0.1,
       "free_cash_flow": 3905250048.0,
       "target_mean_price": 1249.62,
-      "analyst_upside_pct": -14.4,
+      "analyst_upside_pct": -14.7,
       "recommendation_key": "Buy",
       "dividend_yield": 173.0,
       "promoter_holding": 25.0,
@@ -26628,12 +26042,12 @@ window.nifty250Data = {
         "Strong YoY Sales Growth (+25.5%)",
         "Healthy Low Debt (D/E 0.49)",
         "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 0.7x Volume Surge"
+        "Breakout Momentum with 0.8x Volume Surge"
       ],
       "weaknesses": [
         "Earnings De-growth YoY (-0.1%)",
         "Weak Return on Capital (6.9% ROE)",
-        "RSI Overbought Warning (84.0)"
+        "RSI Overbought Warning (84.3)"
       ],
       "fundamental_score": 15.0,
       "technical_score": 42.0,
@@ -26641,9 +26055,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1161.66,
-      "swing_target_1": 1872.93,
-      "swing_target_2": 2154.13,
+      "swing_stoploss": 1165.67,
+      "swing_target_1": 1882.64,
+      "swing_target_2": 2166.1,
       "rationale": [
         "YoY Revenue up 25.5%",
         "Trading near 52-Week High",
@@ -26656,19 +26070,19 @@ window.nifty250Data = {
       "wyckoff_phase": "Phase D",
       "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Jump Across Creek (Sign of Strength)",
-      "wyckoff_creek": 1466.7,
+      "wyckoff_creek": 1473.13,
       "wyckoff_ice": 1063.67,
-      "wyckoff_breakout": 1469.63,
+      "wyckoff_breakout": 1476.08,
       "wyckoff_dist_to_breakout_pct": 0.7,
       "wyckoff_stoploss": 1074.31,
-      "wyckoff_stoploss_pct": 26.39,
-      "wyckoff_target_1": 1869.73,
-      "wyckoff_target_2": 2272.76,
+      "wyckoff_stoploss_pct": 26.71,
+      "wyckoff_target_1": 1882.59,
+      "wyckoff_target_2": 2292.05,
       "wyckoff_signal": "JAC BREAKOUT BUY",
       "wyckoff_rationale": [
-        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b91466.7).",
-        "Volume surge 0.7x confirms institutional demand absorption.",
-        "Cause of 403.03 pts horizontal accumulation ready to unlock upward effect."
+        "Jump Across the Creek (JAC / SOS) breaking through Creek resistance (\u20b91473.13).",
+        "Volume surge 0.8x confirms institutional demand absorption.",
+        "Cause of 409.46 pts horizontal accumulation ready to unlock upward effect."
       ]
     },
     {
@@ -27152,33 +26566,33 @@ window.nifty250Data = {
           "open": 1409.0,
           "high": 1465.0,
           "low": 1406.8,
-          "close": 1427.6,
-          "volume": 2730157
+          "close": 1428.2,
+          "volume": 2766392
         }
       ],
       "name": "Central Depository Services",
       "sector": "Financial Depository",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Demat Accounts",
-      "current_price": 1427.6,
+      "current_price": 1428.2,
       "prev_close": 1406.2,
-      "day_change_pct": 1.52,
+      "day_change_pct": 1.56,
       "52w_high": 1523.5,
       "52w_low": 1106.21,
-      "pct_from_52w_high": -6.29,
-      "pct_from_52w_low": 29.05,
-      "sma_20": 1431.72,
-      "sma_50": 1335.42,
+      "pct_from_52w_high": -6.26,
+      "pct_from_52w_low": 29.11,
+      "sma_20": 1431.75,
+      "sma_50": 1335.43,
       "sma_200": 1303.2,
-      "rsi_14": 56.0,
-      "macd_val": 24.03,
-      "macd_signal": 31.15,
-      "macd_hist": -7.12,
-      "vol_surge_ratio": 1.3,
-      "pe_ratio": 59.51,
-      "forward_pe": 47.23,
+      "rsi_14": 56.1,
+      "macd_val": 24.08,
+      "macd_signal": 31.16,
+      "macd_hist": -7.08,
+      "vol_surge_ratio": 1.32,
+      "pe_ratio": 59.53,
+      "forward_pe": 47.25,
       "peg_ratio": 4.01,
-      "pb_ratio": 15.04,
+      "pb_ratio": 15.05,
       "roe": 26.4,
       "profit_margins": 37.2,
       "operating_margins": 49.5,
@@ -27222,9 +26636,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1370.02,
-      "swing_target_1": 1507.57,
-      "swing_target_2": 1561.96,
+      "swing_stoploss": 1370.64,
+      "swing_target_1": 1508.15,
+      "swing_target_2": 1562.51,
       "rationale": [
         "YoY Revenue up 22.2%",
         "YoY Profit up 24.0%",
@@ -27240,9 +26654,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1514.02,
       "wyckoff_ice": 1334.13,
       "wyckoff_breakout": 1514.02,
-      "wyckoff_dist_to_breakout_pct": 6.05,
+      "wyckoff_dist_to_breakout_pct": 6.01,
       "wyckoff_stoploss": 1307.45,
-      "wyckoff_stoploss_pct": 8.42,
+      "wyckoff_stoploss_pct": 8.45,
       "wyckoff_target_1": 1693.91,
       "wyckoff_target_2": 1873.8,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -27733,33 +27147,33 @@ window.nifty250Data = {
           "open": 1407.0,
           "high": 1426.0,
           "low": 1388.8,
-          "close": 1406.3,
-          "volume": 374629
+          "close": 1405.0,
+          "volume": 377496
         }
       ],
       "name": "Max Financial Services",
       "sector": "Life Insurance",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Max Life VNB Growth",
-      "current_price": 1406.3,
+      "current_price": 1405.0,
       "prev_close": 1387.0,
-      "day_change_pct": 1.39,
+      "day_change_pct": 1.3,
       "52w_high": 1892.5,
       "52w_low": 1172.6,
-      "pct_from_52w_high": -25.69,
-      "pct_from_52w_low": 19.93,
-      "sma_20": 1400.26,
-      "sma_50": 1337.83,
-      "sma_200": 1544.1,
-      "rsi_14": 54.9,
-      "macd_val": 19.62,
-      "macd_signal": 23.41,
-      "macd_hist": -3.79,
-      "vol_surge_ratio": 0.35,
-      "pe_ratio": 261.88,
-      "forward_pe": 175.64,
+      "pct_from_52w_high": -25.76,
+      "pct_from_52w_low": 19.82,
+      "sma_20": 1400.19,
+      "sma_50": 1337.8,
+      "sma_200": 1544.09,
+      "rsi_14": 54.7,
+      "macd_val": 19.52,
+      "macd_signal": 23.39,
+      "macd_hist": -3.88,
+      "vol_surge_ratio": 0.36,
+      "pe_ratio": 261.64,
+      "forward_pe": 175.48,
       "peg_ratio": 19.79,
-      "pb_ratio": 8.44,
+      "pb_ratio": 8.43,
       "roe": 3.4,
       "profit_margins": 0.4,
       "operating_margins": 0.9,
@@ -27771,7 +27185,7 @@ window.nifty250Data = {
       "q_pat_growth": 1860.5,
       "free_cash_flow": 14703029248.0,
       "target_mean_price": 1826.6,
-      "analyst_upside_pct": 29.9,
+      "analyst_upside_pct": 30.0,
       "recommendation_key": "Strong Buy",
       "dividend_yield": 0.0,
       "promoter_holding": 2.1,
@@ -27802,9 +27216,9 @@ window.nifty250Data = {
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1345.1,
-      "swing_target_1": 1491.3,
-      "swing_target_2": 1549.1,
+      "swing_stoploss": 1343.7,
+      "swing_target_1": 1490.14,
+      "swing_target_2": 1548.04,
       "rationale": [
         "YoY Revenue up 18.5%",
         "YoY Profit up 1860.5%"
@@ -27817,9 +27231,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1541.88,
       "wyckoff_ice": 1247.5,
       "wyckoff_breakout": 1541.88,
-      "wyckoff_dist_to_breakout_pct": 9.64,
+      "wyckoff_dist_to_breakout_pct": 9.74,
       "wyckoff_stoploss": 1222.55,
-      "wyckoff_stoploss_pct": 13.07,
+      "wyckoff_stoploss_pct": 12.99,
       "wyckoff_target_1": 1836.26,
       "wyckoff_target_2": 2130.64,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -28310,31 +27724,31 @@ window.nifty250Data = {
           "open": 1063.3,
           "high": 1082.9,
           "low": 1051.9,
-          "close": 1073.9,
-          "volume": 704850
+          "close": 1074.3,
+          "volume": 734113
         }
       ],
       "name": "Max Healthcare Institute",
       "sector": "Healthcare",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Hospital Beds Capex",
-      "current_price": 1073.9,
+      "current_price": 1074.3,
       "prev_close": 1072.2,
-      "day_change_pct": 0.16,
+      "day_change_pct": 0.2,
       "52w_high": 1167.9,
       "52w_low": 797.0,
-      "pct_from_52w_high": -8.05,
-      "pct_from_52w_low": 34.74,
-      "sma_20": 1045.07,
-      "sma_50": 950.99,
+      "pct_from_52w_high": -8.01,
+      "pct_from_52w_low": 34.79,
+      "sma_20": 1045.09,
+      "sma_50": 951.0,
       "sma_200": 1013.64,
       "rsi_14": 61.8,
-      "macd_val": 38.47,
-      "macd_signal": 40.01,
-      "macd_hist": -1.54,
-      "vol_surge_ratio": 0.21,
-      "pe_ratio": 77.15,
-      "forward_pe": 46.81,
+      "macd_val": 38.5,
+      "macd_signal": 40.02,
+      "macd_hist": -1.51,
+      "vol_surge_ratio": 0.22,
+      "pe_ratio": 77.18,
+      "forward_pe": 46.83,
       "peg_ratio": 3.24,
       "pb_ratio": 9.23,
       "roe": 12.8,
@@ -28378,9 +27792,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1020.19,
-      "swing_target_1": 1148.5,
-      "swing_target_2": 1199.22,
+      "swing_stoploss": 1020.58,
+      "swing_target_1": 1148.91,
+      "swing_target_2": 1199.64,
       "rationale": [
         "YoY Revenue up 20.3%",
         "Above 200-day EMA long-term uptrend"
@@ -28395,9 +27809,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1117.63,
       "wyckoff_ice": 908.98,
       "wyckoff_breakout": 1117.63,
-      "wyckoff_dist_to_breakout_pct": 4.07,
+      "wyckoff_dist_to_breakout_pct": 4.03,
       "wyckoff_stoploss": 890.8,
-      "wyckoff_stoploss_pct": 17.05,
+      "wyckoff_stoploss_pct": 17.08,
       "wyckoff_target_1": 1326.28,
       "wyckoff_target_2": 1534.93,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -28888,31 +28302,31 @@ window.nifty250Data = {
           "open": 309.85,
           "high": 310.85,
           "low": 304.5,
-          "close": 305.1,
-          "volume": 2608493
+          "close": 304.95,
+          "volume": 2667882
         }
       ],
       "name": "National Aluminium Co",
       "sector": "Metals & Mining",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Aluminium LME",
-      "current_price": 305.1,
+      "current_price": 304.95,
       "prev_close": 312.0,
-      "day_change_pct": -2.21,
+      "day_change_pct": -2.26,
       "52w_high": 437.35,
       "52w_low": 250.72,
-      "pct_from_52w_high": -30.24,
-      "pct_from_52w_low": 21.69,
-      "sma_20": 309.23,
+      "pct_from_52w_high": -30.27,
+      "pct_from_52w_low": 21.63,
+      "sma_20": 309.22,
       "sma_50": 315.98,
       "sma_200": 359.82,
       "rsi_14": 46.2,
-      "macd_val": -3.98,
+      "macd_val": -3.99,
       "macd_signal": -4.87,
-      "macd_hist": 0.89,
-      "vol_surge_ratio": 0.38,
+      "macd_hist": 0.88,
+      "vol_surge_ratio": 0.39,
       "pe_ratio": 7.83,
-      "forward_pe": 7.7,
+      "forward_pe": 7.69,
       "peg_ratio": 0.3,
       "pb_ratio": 2.25,
       "roe": 32.0,
@@ -28957,9 +28371,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 288.16,
-      "swing_target_1": 328.63,
-      "swing_target_2": 344.63,
+      "swing_stoploss": 288.02,
+      "swing_target_1": 328.47,
+      "swing_target_2": 344.46,
       "rationale": [
         "YoY Revenue up 26.3%",
         "YoY Profit up 28.2%"
@@ -28974,592 +28388,15 @@ window.nifty250Data = {
       "wyckoff_creek": 335.42,
       "wyckoff_ice": 284.63,
       "wyckoff_breakout": 335.42,
-      "wyckoff_dist_to_breakout_pct": 9.94,
+      "wyckoff_dist_to_breakout_pct": 9.99,
       "wyckoff_stoploss": 278.94,
-      "wyckoff_stoploss_pct": 8.57,
+      "wyckoff_stoploss_pct": 8.53,
       "wyckoff_target_1": 386.21,
       "wyckoff_target_2": 437.0,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b9284.63 (Ice) to \u20b9335.42 (Creek).",
         "Consolidation inside 50.79 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "FORTIS.NS",
-      "clean_symbol": "FORTIS",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 914.65,
-          "high": 915.0,
-          "low": 900.6,
-          "close": 902.45,
-          "volume": 963139
-        },
-        {
-          "time": "2026-09-11",
-          "open": 897.5,
-          "high": 900.0,
-          "low": 885.0,
-          "close": 887.8,
-          "volume": 784589
-        },
-        {
-          "time": "2026-09-15",
-          "open": 894.0,
-          "high": 896.55,
-          "low": 875.2,
-          "close": 880.1,
-          "volume": 842800
-        },
-        {
-          "time": "2026-09-16",
-          "open": 880.0,
-          "high": 880.1,
-          "low": 861.4,
-          "close": 870.3,
-          "volume": 1094839
-        },
-        {
-          "time": "2026-09-17",
-          "open": 877.0,
-          "high": 897.0,
-          "low": 874.35,
-          "close": 886.1,
-          "volume": 1175220
-        },
-        {
-          "time": "2026-09-18",
-          "open": 884.7,
-          "high": 899.7,
-          "low": 884.7,
-          "close": 886.0,
-          "volume": 1928099
-        },
-        {
-          "time": "2026-09-21",
-          "open": 887.2,
-          "high": 906.5,
-          "low": 887.2,
-          "close": 893.5,
-          "volume": 916405
-        },
-        {
-          "time": "2026-09-22",
-          "open": 894.2,
-          "high": 908.8,
-          "low": 892.35,
-          "close": 896.55,
-          "volume": 808369
-        },
-        {
-          "time": "2026-09-23",
-          "open": 895.0,
-          "high": 898.4,
-          "low": 887.4,
-          "close": 894.0,
-          "volume": 989288
-        },
-        {
-          "time": "2026-09-24",
-          "open": 891.6,
-          "high": 897.15,
-          "low": 877.35,
-          "close": 877.35,
-          "volume": 906861
-        },
-        {
-          "time": "2026-09-25",
-          "open": 878.15,
-          "high": 880.55,
-          "low": 832.0,
-          "close": 837.85,
-          "volume": 2433292
-        },
-        {
-          "time": "2026-09-28",
-          "open": 831.0,
-          "high": 840.2,
-          "low": 817.25,
-          "close": 830.75,
-          "volume": 2608914
-        },
-        {
-          "time": "2026-09-29",
-          "open": 833.0,
-          "high": 838.05,
-          "low": 815.2,
-          "close": 822.0,
-          "volume": 2532368
-        },
-        {
-          "time": "2026-09-30",
-          "open": 817.0,
-          "high": 821.0,
-          "low": 757.45,
-          "close": 770.0,
-          "volume": 5818918
-        },
-        {
-          "time": "2026-10-01",
-          "open": 763.0,
-          "high": 786.4,
-          "low": 745.35,
-          "close": 785.0,
-          "volume": 6942851
-        },
-        {
-          "time": "2026-10-05",
-          "open": 784.95,
-          "high": 785.75,
-          "low": 763.8,
-          "close": 763.8,
-          "volume": 2115546
-        },
-        {
-          "time": "2026-10-06",
-          "open": 770.0,
-          "high": 770.2,
-          "low": 756.3,
-          "close": 764.0,
-          "volume": 1246982
-        },
-        {
-          "time": "2026-10-07",
-          "open": 760.15,
-          "high": 782.45,
-          "low": 753.45,
-          "close": 779.1,
-          "volume": 1858360
-        },
-        {
-          "time": "2026-10-08",
-          "open": 779.1,
-          "high": 779.1,
-          "low": 762.35,
-          "close": 763.0,
-          "volume": 1664438
-        },
-        {
-          "time": "2026-10-09",
-          "open": 788.0,
-          "high": 806.0,
-          "low": 778.0,
-          "close": 786.25,
-          "volume": 3638882
-        },
-        {
-          "time": "2026-10-12",
-          "open": 781.1,
-          "high": 785.55,
-          "low": 755.0,
-          "close": 757.25,
-          "volume": 998167
-        },
-        {
-          "time": "2026-10-13",
-          "open": 757.0,
-          "high": 767.7,
-          "low": 745.2,
-          "close": 756.4,
-          "volume": 2090170
-        },
-        {
-          "time": "2026-10-14",
-          "open": 758.9,
-          "high": 758.9,
-          "low": 737.95,
-          "close": 750.0,
-          "volume": 2191923
-        },
-        {
-          "time": "2026-10-15",
-          "open": 746.5,
-          "high": 758.95,
-          "low": 740.2,
-          "close": 746.25,
-          "volume": 2191136
-        },
-        {
-          "time": "2026-10-16",
-          "open": 749.0,
-          "high": 749.0,
-          "low": 734.15,
-          "close": 736.5,
-          "volume": 1141924
-        },
-        {
-          "time": "2026-10-19",
-          "open": 737.25,
-          "high": 745.15,
-          "low": 731.8,
-          "close": 737.8,
-          "volume": 1076545
-        },
-        {
-          "time": "2026-10-21",
-          "open": 735.0,
-          "high": 741.55,
-          "low": 721.0,
-          "close": 729.0,
-          "volume": 703314
-        },
-        {
-          "time": "2026-10-22",
-          "open": 723.5,
-          "high": 726.65,
-          "low": 710.8,
-          "close": 726.65,
-          "volume": 1261211
-        },
-        {
-          "time": "2026-10-23",
-          "open": 726.65,
-          "high": 728.65,
-          "low": 704.95,
-          "close": 712.9,
-          "volume": 987090
-        },
-        {
-          "time": "2026-10-26",
-          "open": 714.0,
-          "high": 734.7,
-          "low": 705.4,
-          "close": 734.7,
-          "volume": 1365215
-        },
-        {
-          "time": "2026-10-27",
-          "open": 733.45,
-          "high": 747.25,
-          "low": 725.9,
-          "close": 736.5,
-          "volume": 2514312
-        },
-        {
-          "time": "2026-10-28",
-          "open": 734.9,
-          "high": 762.9,
-          "low": 726.85,
-          "close": 759.5,
-          "volume": 1444496
-        },
-        {
-          "time": "2026-10-29",
-          "open": 760.5,
-          "high": 761.0,
-          "low": 750.35,
-          "close": 754.9,
-          "volume": 753813
-        },
-        {
-          "time": "2026-10-30",
-          "open": 754.9,
-          "high": 768.15,
-          "low": 745.0,
-          "close": 768.15,
-          "volume": 1456103
-        },
-        {
-          "time": "2026-11-02",
-          "open": 768.15,
-          "high": 772.65,
-          "low": 754.65,
-          "close": 761.5,
-          "volume": 1312288
-        },
-        {
-          "time": "2026-11-03",
-          "open": 765.0,
-          "high": 785.55,
-          "low": 761.7,
-          "close": 785.55,
-          "volume": 1538588
-        },
-        {
-          "time": "2026-11-04",
-          "open": 783.8,
-          "high": 795.5,
-          "low": 781.35,
-          "close": 790.65,
-          "volume": 611910
-        },
-        {
-          "time": "2026-11-05",
-          "open": 800.5,
-          "high": 822.55,
-          "low": 788.3,
-          "close": 819.8,
-          "volume": 1751962
-        },
-        {
-          "time": "2026-11-06",
-          "open": 804.8,
-          "high": 816.35,
-          "low": 762.6,
-          "close": 766.9,
-          "volume": 2053323
-        },
-        {
-          "time": "2026-11-09",
-          "open": 771.6,
-          "high": 777.0,
-          "low": 762.45,
-          "close": 774.55,
-          "volume": 718558
-        },
-        {
-          "time": "2026-11-11",
-          "open": 781.7,
-          "high": 781.7,
-          "low": 766.4,
-          "close": 772.0,
-          "volume": 1201733
-        },
-        {
-          "time": "2026-11-12",
-          "open": 772.0,
-          "high": 773.75,
-          "low": 755.25,
-          "close": 760.0,
-          "volume": 1942080
-        },
-        {
-          "time": "2026-11-13",
-          "open": 751.0,
-          "high": 772.6,
-          "low": 747.8,
-          "close": 764.0,
-          "volume": 1568490
-        },
-        {
-          "time": "2026-11-16",
-          "open": 764.0,
-          "high": 804.2,
-          "low": 764.0,
-          "close": 803.2,
-          "volume": 3227100
-        },
-        {
-          "time": "2026-11-17",
-          "open": 804.5,
-          "high": 812.0,
-          "low": 797.45,
-          "close": 806.8,
-          "volume": 1269615
-        },
-        {
-          "time": "2026-11-18",
-          "open": 806.4,
-          "high": 811.0,
-          "low": 790.2,
-          "close": 793.55,
-          "volume": 1447144
-        },
-        {
-          "time": "2026-11-19",
-          "open": 791.3,
-          "high": 809.85,
-          "low": 784.0,
-          "close": 809.85,
-          "volume": 780641
-        },
-        {
-          "time": "2026-11-20",
-          "open": 804.0,
-          "high": 829.0,
-          "low": 802.4,
-          "close": 825.0,
-          "volume": 2288213
-        },
-        {
-          "time": "2026-11-23",
-          "open": 826.0,
-          "high": 830.75,
-          "low": 809.0,
-          "close": 809.0,
-          "volume": 1315855
-        },
-        {
-          "time": "2026-11-25",
-          "open": 819.0,
-          "high": 832.5,
-          "low": 815.55,
-          "close": 826.0,
-          "volume": 1096425
-        },
-        {
-          "time": "2026-11-26",
-          "open": 830.8,
-          "high": 831.8,
-          "low": 815.8,
-          "close": 825.9,
-          "volume": 956114
-        },
-        {
-          "time": "2026-11-27",
-          "open": 825.0,
-          "high": 835.0,
-          "low": 823.0,
-          "close": 832.0,
-          "volume": 895198
-        },
-        {
-          "time": "2026-11-30",
-          "open": 820.0,
-          "high": 839.0,
-          "low": 819.8,
-          "close": 839.0,
-          "volume": 2317715
-        },
-        {
-          "time": "2026-12-01",
-          "open": 832.0,
-          "high": 833.5,
-          "low": 824.6,
-          "close": 825.2,
-          "volume": 712672
-        },
-        {
-          "time": "2026-12-02",
-          "open": 825.2,
-          "high": 828.25,
-          "low": 801.75,
-          "close": 806.0,
-          "volume": 1044845
-        },
-        {
-          "time": "2026-12-03",
-          "open": 810.0,
-          "high": 880.5,
-          "low": 810.0,
-          "close": 872.75,
-          "volume": 7264641
-        },
-        {
-          "time": "2026-12-04",
-          "open": 872.0,
-          "high": 882.55,
-          "low": 855.0,
-          "close": 860.5,
-          "volume": 1747007
-        },
-        {
-          "time": "2026-12-07",
-          "open": 866.7,
-          "high": 879.35,
-          "low": 858.35,
-          "close": 871.0,
-          "volume": 1601656
-        },
-        {
-          "time": "2026-12-08",
-          "open": 894.8,
-          "high": 917.6,
-          "low": 874.8,
-          "close": 885.8,
-          "volume": 7285786
-        },
-        {
-          "time": "2026-12-09",
-          "open": 886.95,
-          "high": 888.65,
-          "low": 874.3,
-          "close": 881.5,
-          "volume": 906049
-        }
-      ],
-      "name": "Fortis Healthcare Ltd",
-      "sector": "Hospitals",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Healthcare Services",
-      "current_price": 881.5,
-      "prev_close": 885.8,
-      "day_change_pct": -0.49,
-      "52w_high": 1009.03,
-      "52w_low": 704.95,
-      "pct_from_52w_high": -12.64,
-      "pct_from_52w_low": 25.04,
-      "sma_20": 823.45,
-      "sma_50": 789.53,
-      "sma_200": 887.58,
-      "rsi_14": 64.3,
-      "macd_val": 23.46,
-      "macd_signal": 16.42,
-      "macd_hist": 7.05,
-      "vol_surge_ratio": 0.44,
-      "pe_ratio": 59.16,
-      "forward_pe": 40.31,
-      "peg_ratio": 3.42,
-      "pb_ratio": 6.35,
-      "roe": 10.4,
-      "profit_margins": 10.5,
-      "operating_margins": 17.1,
-      "debt_to_equity": 0.29,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 17.3,
-      "earnings_growth_yoy": -2.8,
-      "q_sales_growth": 17.3,
-      "q_pat_growth": -2.8,
-      "free_cash_flow": 6724083712.0,
-      "target_mean_price": 1018.63,
-      "analyst_upside_pct": 15.6,
-      "recommendation_key": "Strong Buy",
-      "dividend_yield": 11.0,
-      "promoter_holding": 35.2,
-      "institutional_holding": 51.8,
-      "public_holding": 13.0,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 919.44,
-      "sell_trigger_level": 746.3,
-      "dist_from_prev_close": 3.8,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+17.3%)",
-        "Healthy Low Debt (D/E 0.29)"
-      ],
-      "weaknesses": [
-        "Earnings De-growth YoY (-2.8%)",
-        "Trading Below 200-Day EMA Trendline"
-      ],
-      "fundamental_score": 19.0,
-      "technical_score": 31.0,
-      "composite_score": 59,
-      "long_term_signal": "HOLD",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 808.63,
-      "swing_target_1": 982.71,
-      "swing_target_2": 1051.53,
-      "rationale": [
-        "YoY Revenue up 17.3%"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 11.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Range Cause Building (Absorption)",
-      "wyckoff_creek": 919.44,
-      "wyckoff_ice": 746.3,
-      "wyckoff_breakout": 919.44,
-      "wyckoff_dist_to_breakout_pct": 4.3,
-      "wyckoff_stoploss": 731.37,
-      "wyckoff_stoploss_pct": 17.03,
-      "wyckoff_target_1": 1092.58,
-      "wyckoff_target_2": 1265.72,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
-      "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b9746.3 (Ice) to \u20b9919.44 (Creek).",
-        "Consolidation inside 173.14 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -30044,31 +28881,31 @@ window.nifty250Data = {
           "open": 1854.0,
           "high": 1857.9,
           "low": 1809.1,
-          "close": 1821.7,
-          "volume": 84216
+          "close": 1820.2,
+          "volume": 89676
         }
       ],
       "name": "IPCA Laboratories",
       "sector": "Pharma",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Anti-Malarial & Active Ingredients",
-      "current_price": 1821.7,
+      "current_price": 1820.2,
       "prev_close": 1845.4,
-      "day_change_pct": -1.28,
+      "day_change_pct": -1.37,
       "52w_high": 2038.0,
       "52w_low": 1356.99,
-      "pct_from_52w_high": -10.61,
-      "pct_from_52w_low": 34.25,
-      "sma_20": 1831.15,
-      "sma_50": 1890.08,
-      "sma_200": 1722.72,
-      "rsi_14": 46.2,
-      "macd_val": -25.52,
-      "macd_signal": -29.99,
-      "macd_hist": 4.47,
-      "vol_surge_ratio": 0.25,
-      "pe_ratio": 32.12,
-      "forward_pe": 25.45,
+      "pct_from_52w_high": -10.69,
+      "pct_from_52w_low": 34.14,
+      "sma_20": 1831.08,
+      "sma_50": 1890.05,
+      "sma_200": 1722.71,
+      "rsi_14": 46.0,
+      "macd_val": -25.64,
+      "macd_signal": -30.02,
+      "macd_hist": 4.38,
+      "vol_surge_ratio": 0.26,
+      "pe_ratio": 32.1,
+      "forward_pe": 25.43,
       "peg_ratio": 36.18,
       "pb_ratio": 5.15,
       "roe": 15.6,
@@ -30082,7 +28919,7 @@ window.nifty250Data = {
       "q_pat_growth": 23.8,
       "free_cash_flow": 5572437504.0,
       "target_mean_price": 2098.11,
-      "analyst_upside_pct": 15.2,
+      "analyst_upside_pct": 15.3,
       "recommendation_key": "None",
       "dividend_yield": 33.0,
       "promoter_holding": 45.1,
@@ -30112,9 +28949,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1731.91,
-      "swing_target_1": 1946.41,
-      "swing_target_2": 2031.21,
+      "swing_stoploss": 1730.5,
+      "swing_target_1": 1944.78,
+      "swing_target_2": 2029.5,
       "rationale": [
         "YoY Revenue up 13.8%",
         "YoY Profit up 23.8%",
@@ -30130,9 +28967,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1995.68,
       "wyckoff_ice": 1455.48,
       "wyckoff_breakout": 1995.68,
-      "wyckoff_dist_to_breakout_pct": 9.55,
+      "wyckoff_dist_to_breakout_pct": 9.64,
       "wyckoff_stoploss": 1426.37,
-      "wyckoff_stoploss_pct": 21.7,
+      "wyckoff_stoploss_pct": 21.64,
       "wyckoff_target_1": 2535.88,
       "wyckoff_target_2": 3076.08,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -30140,586 +28977,6 @@ window.nifty250Data = {
         "Phase B Cause Building inside Trading Range: \u20b91455.48 (Ice) to \u20b91995.68 (Creek).",
         "Consolidation inside 540.2 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "GLENMARK.NS",
-      "clean_symbol": "GLENMARK",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 2445.9,
-          "high": 2449.9,
-          "low": 2403.1,
-          "close": 2415.0,
-          "volume": 262107
-        },
-        {
-          "time": "2026-09-11",
-          "open": 2411.2,
-          "high": 2431.9,
-          "low": 2384.1,
-          "close": 2419.2,
-          "volume": 346692
-        },
-        {
-          "time": "2026-09-15",
-          "open": 2420.8,
-          "high": 2429.8,
-          "low": 2346.6,
-          "close": 2371.7,
-          "volume": 275789
-        },
-        {
-          "time": "2026-09-16",
-          "open": 2371.7,
-          "high": 2425.8,
-          "low": 2306.3,
-          "close": 2410.0,
-          "volume": 677704
-        },
-        {
-          "time": "2026-09-17",
-          "open": 2406.8,
-          "high": 2416.9,
-          "low": 2388.4,
-          "close": 2416.0,
-          "volume": 227416
-        },
-        {
-          "time": "2026-09-18",
-          "open": 2409.8,
-          "high": 2447.4,
-          "low": 2396.8,
-          "close": 2447.4,
-          "volume": 545520
-        },
-        {
-          "time": "2026-09-21",
-          "open": 2425.0,
-          "high": 2473.6,
-          "low": 2424.0,
-          "close": 2450.0,
-          "volume": 405696
-        },
-        {
-          "time": "2026-09-22",
-          "open": 2460.4,
-          "high": 2472.0,
-          "low": 2443.0,
-          "close": 2461.4,
-          "volume": 402355
-        },
-        {
-          "time": "2026-09-23",
-          "open": 2472.0,
-          "high": 2482.6,
-          "low": 2453.6,
-          "close": 2475.0,
-          "volume": 597118
-        },
-        {
-          "time": "2026-09-24",
-          "open": 2460.0,
-          "high": 2470.0,
-          "low": 2422.0,
-          "close": 2430.4,
-          "volume": 453221
-        },
-        {
-          "time": "2026-09-25",
-          "open": 2425.0,
-          "high": 2435.2,
-          "low": 2365.7,
-          "close": 2380.0,
-          "volume": 785299
-        },
-        {
-          "time": "2026-09-28",
-          "open": 2380.0,
-          "high": 2392.5,
-          "low": 2307.3,
-          "close": 2325.7,
-          "volume": 985878
-        },
-        {
-          "time": "2026-09-29",
-          "open": 2330.4,
-          "high": 2441.5,
-          "low": 2292.0,
-          "close": 2441.5,
-          "volume": 1277155
-        },
-        {
-          "time": "2026-09-30",
-          "open": 2391.0,
-          "high": 2410.0,
-          "low": 2334.7,
-          "close": 2334.7,
-          "volume": 1261905
-        },
-        {
-          "time": "2026-10-01",
-          "open": 2339.0,
-          "high": 2360.0,
-          "low": 2279.3,
-          "close": 2331.0,
-          "volume": 972522
-        },
-        {
-          "time": "2026-10-05",
-          "open": 2325.0,
-          "high": 2340.5,
-          "low": 2273.5,
-          "close": 2295.0,
-          "volume": 490378
-        },
-        {
-          "time": "2026-10-06",
-          "open": 2312.2,
-          "high": 2320.0,
-          "low": 2277.3,
-          "close": 2311.0,
-          "volume": 493823
-        },
-        {
-          "time": "2026-10-07",
-          "open": 2314.9,
-          "high": 2326.8,
-          "low": 2274.4,
-          "close": 2282.3,
-          "volume": 500247
-        },
-        {
-          "time": "2026-10-08",
-          "open": 2280.0,
-          "high": 2284.0,
-          "low": 2181.2,
-          "close": 2192.2,
-          "volume": 816490
-        },
-        {
-          "time": "2026-10-09",
-          "open": 2207.0,
-          "high": 2293.0,
-          "low": 2203.0,
-          "close": 2293.0,
-          "volume": 414339
-        },
-        {
-          "time": "2026-10-12",
-          "open": 2275.0,
-          "high": 2293.9,
-          "low": 2252.0,
-          "close": 2283.0,
-          "volume": 695528
-        },
-        {
-          "time": "2026-10-13",
-          "open": 2278.0,
-          "high": 2289.3,
-          "low": 2253.0,
-          "close": 2265.3,
-          "volume": 259977
-        },
-        {
-          "time": "2026-10-14",
-          "open": 2275.0,
-          "high": 2286.4,
-          "low": 2242.0,
-          "close": 2246.0,
-          "volume": 257936
-        },
-        {
-          "time": "2026-10-15",
-          "open": 2242.0,
-          "high": 2289.5,
-          "low": 2241.2,
-          "close": 2250.5,
-          "volume": 488525
-        },
-        {
-          "time": "2026-10-16",
-          "open": 2250.5,
-          "high": 2266.9,
-          "low": 2223.7,
-          "close": 2226.7,
-          "volume": 695427
-        },
-        {
-          "time": "2026-10-19",
-          "open": 2230.1,
-          "high": 2269.9,
-          "low": 2200.0,
-          "close": 2210.2,
-          "volume": 285702
-        },
-        {
-          "time": "2026-10-21",
-          "open": 2216.0,
-          "high": 2249.8,
-          "low": 2163.1,
-          "close": 2194.1,
-          "volume": 568717
-        },
-        {
-          "time": "2026-10-22",
-          "open": 2168.0,
-          "high": 2218.8,
-          "low": 2160.3,
-          "close": 2198.5,
-          "volume": 576619
-        },
-        {
-          "time": "2026-10-23",
-          "open": 2196.0,
-          "high": 2203.8,
-          "low": 2101.6,
-          "close": 2166.6,
-          "volume": 892797
-        },
-        {
-          "time": "2026-10-26",
-          "open": 2135.6,
-          "high": 2229.0,
-          "low": 2133.0,
-          "close": 2225.8,
-          "volume": 969672
-        },
-        {
-          "time": "2026-10-27",
-          "open": 2214.7,
-          "high": 2275.0,
-          "low": 2214.6,
-          "close": 2265.7,
-          "volume": 483378
-        },
-        {
-          "time": "2026-10-28",
-          "open": 2268.0,
-          "high": 2318.0,
-          "low": 2261.9,
-          "close": 2300.0,
-          "volume": 455830
-        },
-        {
-          "time": "2026-10-29",
-          "open": 2311.0,
-          "high": 2339.0,
-          "low": 2295.3,
-          "close": 2339.0,
-          "volume": 232396
-        },
-        {
-          "time": "2026-10-30",
-          "open": 2336.0,
-          "high": 2337.3,
-          "low": 2291.3,
-          "close": 2298.7,
-          "volume": 428887
-        },
-        {
-          "time": "2026-11-02",
-          "open": 2306.0,
-          "high": 2400.1,
-          "low": 2306.0,
-          "close": 2382.0,
-          "volume": 1549673
-        },
-        {
-          "time": "2026-11-03",
-          "open": 2393.8,
-          "high": 2420.0,
-          "low": 2360.1,
-          "close": 2408.0,
-          "volume": 930049
-        },
-        {
-          "time": "2026-11-04",
-          "open": 2405.0,
-          "high": 2516.8,
-          "low": 2380.1,
-          "close": 2504.7,
-          "volume": 717669
-        },
-        {
-          "time": "2026-11-05",
-          "open": 2538.0,
-          "high": 2542.2,
-          "low": 2456.9,
-          "close": 2481.8,
-          "volume": 901870
-        },
-        {
-          "time": "2026-11-06",
-          "open": 2365.5,
-          "high": 2682.5,
-          "low": 2365.5,
-          "close": 2590.0,
-          "volume": 5036760
-        },
-        {
-          "time": "2026-11-09",
-          "open": 2590.0,
-          "high": 2714.0,
-          "low": 2572.2,
-          "close": 2671.1,
-          "volume": 1798925
-        },
-        {
-          "time": "2026-11-11",
-          "open": 2670.0,
-          "high": 2689.2,
-          "low": 2635.7,
-          "close": 2677.2,
-          "volume": 665196
-        },
-        {
-          "time": "2026-11-12",
-          "open": 2665.0,
-          "high": 2680.0,
-          "low": 2634.0,
-          "close": 2659.8,
-          "volume": 904182
-        },
-        {
-          "time": "2026-11-13",
-          "open": 2657.8,
-          "high": 2679.9,
-          "low": 2628.6,
-          "close": 2640.0,
-          "volume": 440861
-        },
-        {
-          "time": "2026-11-16",
-          "open": 2643.0,
-          "high": 2686.3,
-          "low": 2620.0,
-          "close": 2632.9,
-          "volume": 351491
-        },
-        {
-          "time": "2026-11-17",
-          "open": 2632.9,
-          "high": 2648.0,
-          "low": 2600.2,
-          "close": 2615.8,
-          "volume": 292746
-        },
-        {
-          "time": "2026-11-18",
-          "open": 2663.6,
-          "high": 2691.5,
-          "low": 2625.1,
-          "close": 2646.1,
-          "volume": 1088198
-        },
-        {
-          "time": "2026-11-19",
-          "open": 2655.8,
-          "high": 2666.7,
-          "low": 2608.5,
-          "close": 2608.5,
-          "volume": 392816
-        },
-        {
-          "time": "2026-11-20",
-          "open": 2607.9,
-          "high": 2657.7,
-          "low": 2601.9,
-          "close": 2648.0,
-          "volume": 540171
-        },
-        {
-          "time": "2026-11-23",
-          "open": 2658.0,
-          "high": 2678.8,
-          "low": 2626.5,
-          "close": 2657.0,
-          "volume": 501557
-        },
-        {
-          "time": "2026-11-25",
-          "open": 2681.0,
-          "high": 2737.0,
-          "low": 2660.1,
-          "close": 2719.0,
-          "volume": 840504
-        },
-        {
-          "time": "2026-11-26",
-          "open": 2719.0,
-          "high": 2754.0,
-          "low": 2705.4,
-          "close": 2740.2,
-          "volume": 429240
-        },
-        {
-          "time": "2026-11-27",
-          "open": 2749.1,
-          "high": 2847.0,
-          "low": 2742.0,
-          "close": 2834.9,
-          "volume": 913711
-        },
-        {
-          "time": "2026-11-30",
-          "open": 2834.9,
-          "high": 2838.0,
-          "low": 2779.0,
-          "close": 2779.0,
-          "volume": 746509
-        },
-        {
-          "time": "2026-12-01",
-          "open": 2789.0,
-          "high": 2926.0,
-          "low": 2789.0,
-          "close": 2915.0,
-          "volume": 1150419
-        },
-        {
-          "time": "2026-12-02",
-          "open": 2904.5,
-          "high": 2930.9,
-          "low": 2887.6,
-          "close": 2912.4,
-          "volume": 834658
-        },
-        {
-          "time": "2026-12-03",
-          "open": 2913.9,
-          "high": 2956.4,
-          "low": 2885.6,
-          "close": 2932.0,
-          "volume": 507411
-        },
-        {
-          "time": "2026-12-04",
-          "open": 2945.0,
-          "high": 3041.0,
-          "low": 2900.3,
-          "close": 3015.6,
-          "volume": 775409
-        },
-        {
-          "time": "2026-12-07",
-          "open": 3025.0,
-          "high": 3041.5,
-          "low": 2970.1,
-          "close": 2977.0,
-          "volume": 501629
-        },
-        {
-          "time": "2026-12-08",
-          "open": 2984.0,
-          "high": 3002.8,
-          "low": 2936.2,
-          "close": 2984.9,
-          "volume": 899533
-        },
-        {
-          "time": "2026-12-09",
-          "open": 2993.4,
-          "high": 3016.9,
-          "low": 2940.3,
-          "close": 2997.7,
-          "volume": 562468
-        }
-      ],
-      "name": "Glenmark Pharmaceuticals",
-      "sector": "Pharma",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Respiratory Generics",
-      "current_price": 2997.7,
-      "prev_close": 2984.9,
-      "day_change_pct": 0.43,
-      "52w_high": 3041.5,
-      "52w_low": 1840.17,
-      "pct_from_52w_high": -1.44,
-      "pct_from_52w_low": 62.9,
-      "sma_20": 2779.65,
-      "sma_50": 2505.74,
-      "sma_200": 2316.86,
-      "rsi_14": 75.4,
-      "macd_val": 142.39,
-      "macd_signal": 127.15,
-      "macd_hist": 15.24,
-      "vol_surge_ratio": 0.84,
-      "pe_ratio": 58.15,
-      "forward_pe": 31.09,
-      "peg_ratio": 8.58,
-      "pb_ratio": 7.55,
-      "roe": 14.0,
-      "profit_margins": 9.1,
-      "operating_margins": 16.9,
-      "debt_to_equity": 0.13,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": -29.8,
-      "earnings_growth_yoy": -56.8,
-      "q_sales_growth": -29.8,
-      "q_pat_growth": -56.8,
-      "free_cash_flow": -16178270208.0,
-      "target_mean_price": 2745.82,
-      "analyst_upside_pct": -8.4,
-      "recommendation_key": "Buy",
-      "dividend_yield": 8.0,
-      "promoter_holding": 48.8,
-      "institutional_holding": 27.0,
-      "public_holding": 24.2,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 1,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 3047.58,
-      "sell_trigger_level": 2567.06,
-      "dist_from_prev_close": 2.1,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Healthy Low Debt (D/E 0.13)",
-        "Trading Above 200-Day EMA Long-term Uptrend",
-        "Breakout Momentum with 0.8x Volume Surge"
-      ],
-      "weaknesses": [
-        "Revenue Contracting YoY (-29.8%)",
-        "Earnings De-growth YoY (-56.8%)",
-        "RSI Overbought Warning (75.4)"
-      ],
-      "fundamental_score": 12.0,
-      "technical_score": 42.0,
-      "composite_score": 58,
-      "long_term_signal": "HOLD",
-      "swing_signal": "MOMENTUM BUY",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2624.84,
-      "swing_target_1": 3515.56,
-      "swing_target_2": 3867.7,
-      "rationale": [
-        "Trading near 52-Week High",
-        "Above 200-day EMA long-term uptrend"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 8.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase D",
-      "wyckoff_structure": "Accumulation",
-      "wyckoff_event": "Last Point of Support (LPS / Backup)",
-      "wyckoff_creek": 3047.58,
-      "wyckoff_ice": 2567.06,
-      "wyckoff_breakout": 3062.82,
-      "wyckoff_dist_to_breakout_pct": 2.17,
-      "wyckoff_stoploss": 2618.4,
-      "wyckoff_stoploss_pct": 12.65,
-      "wyckoff_target_1": 3528.1,
-      "wyckoff_target_2": 4008.62,
-      "wyckoff_signal": "LPS PULLBACK BUY",
-      "wyckoff_rationale": [
-        "Last Point of Support (LPS) successfully holding above Creek (\u20b93047.58).",
-        "Low-volume pullback demonstrates floating supply is exhausted.",
-        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -31202,32 +29459,32 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 83.69,
           "high": 84.4,
-          "low": 82.93,
-          "close": 82.95,
-          "volume": 7448638
+          "low": 82.9,
+          "close": 83.09,
+          "volume": 7834725
         }
       ],
       "name": "IDFC First Bank Ltd",
       "sector": "Private Bank",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Retail Lending",
-      "current_price": 82.95,
+      "current_price": 83.09,
       "prev_close": 83.69,
-      "day_change_pct": -0.88,
+      "day_change_pct": -0.72,
       "52w_high": 89.61,
       "52w_low": 57.91,
-      "pct_from_52w_high": -7.43,
-      "pct_from_52w_low": 43.24,
+      "pct_from_52w_high": -7.28,
+      "pct_from_52w_low": 43.48,
       "sma_20": 84.74,
       "sma_50": 80.22,
       "sma_200": 76.73,
-      "rsi_14": 49.0,
-      "macd_val": 1.46,
+      "rsi_14": 49.4,
+      "macd_val": 1.47,
       "macd_signal": 1.98,
-      "macd_hist": -0.51,
-      "vol_surge_ratio": 0.27,
-      "pe_ratio": 24.11,
-      "forward_pe": 12.04,
+      "macd_hist": -0.5,
+      "vol_surge_ratio": 0.28,
+      "pe_ratio": 24.15,
+      "forward_pe": 12.06,
       "peg_ratio": 1.46,
       "pb_ratio": 1.44,
       "roe": 6.3,
@@ -31241,7 +29498,7 @@ window.nifty250Data = {
       "q_pat_growth": 245.7,
       "free_cash_flow": 0.0,
       "target_mean_price": 91.62,
-      "analyst_upside_pct": 10.5,
+      "analyst_upside_pct": 10.3,
       "recommendation_key": "Buy",
       "dividend_yield": 30.0,
       "promoter_holding": 12.9,
@@ -31272,9 +29529,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 78.44,
-      "swing_target_1": 89.21,
-      "swing_target_2": 93.47,
+      "swing_stoploss": 78.63,
+      "swing_target_1": 89.28,
+      "swing_target_2": 93.49,
       "rationale": [
         "YoY Revenue up 32.5%",
         "YoY Profit up 245.7%",
@@ -31290,15 +29547,1169 @@ window.nifty250Data = {
       "wyckoff_creek": 89.17,
       "wyckoff_ice": 76.49,
       "wyckoff_breakout": 89.17,
-      "wyckoff_dist_to_breakout_pct": 7.5,
+      "wyckoff_dist_to_breakout_pct": 7.32,
       "wyckoff_stoploss": 74.96,
-      "wyckoff_stoploss_pct": 9.63,
+      "wyckoff_stoploss_pct": 9.78,
       "wyckoff_target_1": 101.85,
       "wyckoff_target_2": 114.53,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b976.49 (Ice) to \u20b989.17 (Creek).",
         "Consolidation inside 12.68 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "BALKRISIND.NS",
+      "clean_symbol": "BALKRISIND",
+      "candles": [
+        {
+          "time": "2026-09-09",
+          "open": 2216.21,
+          "high": 2244.66,
+          "low": 2187.56,
+          "close": 2204.83,
+          "volume": 491646
+        },
+        {
+          "time": "2026-09-10",
+          "open": 2206.23,
+          "high": 2230.99,
+          "low": 2184.27,
+          "close": 2189.26,
+          "volume": 353459
+        },
+        {
+          "time": "2026-09-11",
+          "open": 2176.48,
+          "high": 2186.36,
+          "low": 2152.72,
+          "close": 2160.91,
+          "volume": 177906
+        },
+        {
+          "time": "2026-09-15",
+          "open": 2160.91,
+          "high": 2172.59,
+          "low": 2113.49,
+          "close": 2125.37,
+          "volume": 166038
+        },
+        {
+          "time": "2026-09-16",
+          "open": 2120.87,
+          "high": 2136.35,
+          "low": 2096.52,
+          "close": 2121.27,
+          "volume": 151993
+        },
+        {
+          "time": "2026-09-17",
+          "open": 2121.27,
+          "high": 2176.28,
+          "low": 2116.38,
+          "close": 2167.09,
+          "volume": 216828
+        },
+        {
+          "time": "2026-09-18",
+          "open": 2166.99,
+          "high": 2292.08,
+          "low": 2162.3,
+          "close": 2261.43,
+          "volume": 616772
+        },
+        {
+          "time": "2026-09-21",
+          "open": 2255.14,
+          "high": 2255.14,
+          "low": 2196.74,
+          "close": 2213.02,
+          "volume": 180232
+        },
+        {
+          "time": "2026-09-22",
+          "open": 2220.2,
+          "high": 2227.19,
+          "low": 2198.54,
+          "close": 2213.12,
+          "volume": 103064
+        },
+        {
+          "time": "2026-09-23",
+          "open": 2201.24,
+          "high": 2222.1,
+          "low": 2186.26,
+          "close": 2195.85,
+          "volume": 93043
+        },
+        {
+          "time": "2026-09-24",
+          "open": 2181.27,
+          "high": 2197.94,
+          "low": 2157.41,
+          "close": 2164.1,
+          "volume": 49847
+        },
+        {
+          "time": "2026-09-25",
+          "open": 2162.8,
+          "high": 2188.46,
+          "low": 2146.33,
+          "close": 2181.57,
+          "volume": 114990
+        },
+        {
+          "time": "2026-09-28",
+          "open": 2173.28,
+          "high": 2174.88,
+          "low": 2144.33,
+          "close": 2150.12,
+          "volume": 74316
+        },
+        {
+          "time": "2026-09-29",
+          "open": 2147.63,
+          "high": 2159.11,
+          "low": 2112.19,
+          "close": 2122.57,
+          "volume": 142506
+        },
+        {
+          "time": "2026-09-30",
+          "open": 2117.98,
+          "high": 2151.32,
+          "low": 2102.11,
+          "close": 2113.39,
+          "volume": 119706
+        },
+        {
+          "time": "2026-10-01",
+          "open": 2097.41,
+          "high": 2104.4,
+          "low": 2045.4,
+          "close": 2079.94,
+          "volume": 326468
+        },
+        {
+          "time": "2026-10-05",
+          "open": 2079.94,
+          "high": 2094.32,
+          "low": 2055.49,
+          "close": 2062.97,
+          "volume": 95715
+        },
+        {
+          "time": "2026-10-06",
+          "open": 2066.37,
+          "high": 2100.31,
+          "low": 2047.1,
+          "close": 2079.15,
+          "volume": 122686
+        },
+        {
+          "time": "2026-10-07",
+          "open": 2075.45,
+          "high": 2075.45,
+          "low": 1998.58,
+          "close": 2003.18,
+          "volume": 295283
+        },
+        {
+          "time": "2026-10-08",
+          "open": 2011.36,
+          "high": 2024.34,
+          "low": 1973.23,
+          "close": 1993.49,
+          "volume": 189701
+        },
+        {
+          "time": "2026-10-09",
+          "open": 2001.58,
+          "high": 2020.55,
+          "low": 1980.31,
+          "close": 2006.87,
+          "volume": 134321
+        },
+        {
+          "time": "2026-10-12",
+          "open": 2021.54,
+          "high": 2025.14,
+          "low": 1980.71,
+          "close": 1993.39,
+          "volume": 123221
+        },
+        {
+          "time": "2026-10-13",
+          "open": 1993.39,
+          "high": 2010.36,
+          "low": 1961.35,
+          "close": 2002.78,
+          "volume": 114774
+        },
+        {
+          "time": "2026-10-14",
+          "open": 2004.87,
+          "high": 2008.27,
+          "low": 1976.62,
+          "close": 1997.19,
+          "volume": 130338
+        },
+        {
+          "time": "2026-10-15",
+          "open": 1997.19,
+          "high": 2070.46,
+          "low": 1985.21,
+          "close": 2048.8,
+          "volume": 366513
+        },
+        {
+          "time": "2026-10-16",
+          "open": 2041.01,
+          "high": 2070.56,
+          "low": 2026.64,
+          "close": 2049.3,
+          "volume": 98502
+        },
+        {
+          "time": "2026-10-19",
+          "open": 2063.97,
+          "high": 2076.55,
+          "low": 2029.53,
+          "close": 2067.66,
+          "volume": 187143
+        },
+        {
+          "time": "2026-10-21",
+          "open": 2084.44,
+          "high": 2084.44,
+          "low": 2018.45,
+          "close": 2036.12,
+          "volume": 198517
+        },
+        {
+          "time": "2026-10-22",
+          "open": 2036.12,
+          "high": 2127.26,
+          "low": 2006.67,
+          "close": 2106.6,
+          "volume": 741971
+        },
+        {
+          "time": "2026-10-23",
+          "open": 2125.37,
+          "high": 2126.36,
+          "low": 2050.69,
+          "close": 2106.2,
+          "volume": 869395
+        },
+        {
+          "time": "2026-10-26",
+          "open": 2111.19,
+          "high": 2125.37,
+          "low": 2078.85,
+          "close": 2105.8,
+          "volume": 122109
+        },
+        {
+          "time": "2026-10-27",
+          "open": 2117.38,
+          "high": 2165.3,
+          "low": 2080.44,
+          "close": 2140.64,
+          "volume": 309253
+        },
+        {
+          "time": "2026-10-28",
+          "open": 2126.36,
+          "high": 2134.85,
+          "low": 2089.43,
+          "close": 2098.01,
+          "volume": 121362
+        },
+        {
+          "time": "2026-10-29",
+          "open": 2106.4,
+          "high": 2106.4,
+          "low": 2068.06,
+          "close": 2095.72,
+          "volume": 89647
+        },
+        {
+          "time": "2026-10-30",
+          "open": 2095.52,
+          "high": 2095.52,
+          "low": 2061.97,
+          "close": 2069.06,
+          "volume": 71665
+        },
+        {
+          "time": "2026-11-02",
+          "open": 2070.46,
+          "high": 2133.15,
+          "low": 2069.06,
+          "close": 2116.18,
+          "volume": 81957
+        },
+        {
+          "time": "2026-11-03",
+          "open": 2133.35,
+          "high": 2195.25,
+          "low": 2106.9,
+          "close": 2186.76,
+          "volume": 154515
+        },
+        {
+          "time": "2026-11-04",
+          "open": 2200.24,
+          "high": 2244.16,
+          "low": 2180.27,
+          "close": 2239.87,
+          "volume": 159005
+        },
+        {
+          "time": "2026-11-05",
+          "open": 2290.08,
+          "high": 2419.86,
+          "low": 2262.53,
+          "close": 2397.8,
+          "volume": 1082070
+        },
+        {
+          "time": "2026-11-06",
+          "open": 2395.9,
+          "high": 2412.48,
+          "low": 2338.7,
+          "close": 2405.89,
+          "volume": 174581
+        },
+        {
+          "time": "2026-11-09",
+          "open": 2358.57,
+          "high": 2382.13,
+          "low": 2317.14,
+          "close": 2339.6,
+          "volume": 190037
+        },
+        {
+          "time": "2026-11-11",
+          "open": 2348.7,
+          "high": 2368.9,
+          "low": 2291.5,
+          "close": 2304.8,
+          "volume": 239059
+        },
+        {
+          "time": "2026-11-12",
+          "open": 2300.0,
+          "high": 2334.2,
+          "low": 2281.0,
+          "close": 2296.7,
+          "volume": 100997
+        },
+        {
+          "time": "2026-11-13",
+          "open": 2296.7,
+          "high": 2302.3,
+          "low": 2251.2,
+          "close": 2271.4,
+          "volume": 116058
+        },
+        {
+          "time": "2026-11-16",
+          "open": 2265.0,
+          "high": 2346.9,
+          "low": 2260.7,
+          "close": 2288.2,
+          "volume": 123447
+        },
+        {
+          "time": "2026-11-17",
+          "open": 2300.0,
+          "high": 2350.1,
+          "low": 2290.0,
+          "close": 2326.4,
+          "volume": 125933
+        },
+        {
+          "time": "2026-11-18",
+          "open": 2329.0,
+          "high": 2329.0,
+          "low": 2278.7,
+          "close": 2286.4,
+          "volume": 65263
+        },
+        {
+          "time": "2026-11-19",
+          "open": 2280.0,
+          "high": 2337.0,
+          "low": 2272.0,
+          "close": 2327.3,
+          "volume": 93796
+        },
+        {
+          "time": "2026-11-20",
+          "open": 2298.1,
+          "high": 2369.0,
+          "low": 2296.1,
+          "close": 2363.8,
+          "volume": 71743
+        },
+        {
+          "time": "2026-11-23",
+          "open": 2374.0,
+          "high": 2374.0,
+          "low": 2325.0,
+          "close": 2345.3,
+          "volume": 75394
+        },
+        {
+          "time": "2026-11-25",
+          "open": 2350.0,
+          "high": 2388.1,
+          "low": 2335.3,
+          "close": 2357.0,
+          "volume": 92676
+        },
+        {
+          "time": "2026-11-26",
+          "open": 2360.0,
+          "high": 2372.9,
+          "low": 2317.0,
+          "close": 2327.8,
+          "volume": 131990
+        },
+        {
+          "time": "2026-11-27",
+          "open": 2328.1,
+          "high": 2375.0,
+          "low": 2327.8,
+          "close": 2360.5,
+          "volume": 145189
+        },
+        {
+          "time": "2026-11-30",
+          "open": 2368.9,
+          "high": 2438.2,
+          "low": 2349.0,
+          "close": 2424.1,
+          "volume": 302790
+        },
+        {
+          "time": "2026-12-01",
+          "open": 2442.8,
+          "high": 2458.4,
+          "low": 2380.4,
+          "close": 2414.5,
+          "volume": 186481
+        },
+        {
+          "time": "2026-12-02",
+          "open": 2402.5,
+          "high": 2402.5,
+          "low": 2319.1,
+          "close": 2327.8,
+          "volume": 125107
+        },
+        {
+          "time": "2026-12-03",
+          "open": 2332.1,
+          "high": 2337.0,
+          "low": 2285.5,
+          "close": 2314.3,
+          "volume": 190275
+        },
+        {
+          "time": "2026-12-04",
+          "open": 2314.6,
+          "high": 2371.3,
+          "low": 2302.0,
+          "close": 2356.7,
+          "volume": 146165
+        },
+        {
+          "time": "2026-12-07",
+          "open": 2345.5,
+          "high": 2353.0,
+          "low": 2310.1,
+          "close": 2321.6,
+          "volume": 101983
+        },
+        {
+          "time": "2026-12-09",
+          "open": 2354.0,
+          "high": 2375.0,
+          "low": 2331.3,
+          "close": 2334.0,
+          "volume": 41473
+        }
+      ],
+      "name": "Balkrishna Industries",
+      "sector": "Auto Tyres",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Off-Highway Tyres",
+      "current_price": 2334.0,
+      "prev_close": 2321.6,
+      "day_change_pct": 0.53,
+      "52w_high": 2760.66,
+      "52w_low": 1959.82,
+      "pct_from_52w_high": -15.45,
+      "pct_from_52w_low": 19.09,
+      "sma_20": 2334.41,
+      "sma_50": 2198.19,
+      "sma_200": 2225.79,
+      "rsi_14": 54.0,
+      "macd_val": 37.01,
+      "macd_signal": 46.81,
+      "macd_hist": -9.79,
+      "vol_surge_ratio": 0.31,
+      "pe_ratio": 31.66,
+      "forward_pe": 23.48,
+      "peg_ratio": 75.39,
+      "pb_ratio": 3.87,
+      "roe": 12.9,
+      "profit_margins": 11.3,
+      "operating_margins": 16.9,
+      "debt_to_equity": 0.52,
+      "debt_status": "Moderate Debt",
+      "rev_growth_yoy": 45.1,
+      "earnings_growth_yoy": 7.1,
+      "q_sales_growth": 45.1,
+      "q_pat_growth": 7.1,
+      "free_cash_flow": -22705362944.0,
+      "target_mean_price": 2477.28,
+      "analyst_upside_pct": 6.1,
+      "recommendation_key": "None",
+      "dividend_yield": 69.0,
+      "promoter_holding": 58.5,
+      "institutional_holding": 31.1,
+      "public_holding": 10.4,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 2463.32,
+      "sell_trigger_level": 2246.7,
+      "dist_from_prev_close": 6.1,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+45.1%)",
+        "Trading Above 200-Day EMA Long-term Uptrend"
+      ],
+      "weaknesses": [
+        "No Major Red Flags Detected"
+      ],
+      "fundamental_score": 23.0,
+      "technical_score": 24.0,
+      "composite_score": 57,
+      "long_term_signal": "HOLD",
+      "swing_signal": "RANGE CONSOLIDATION",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 2237.61,
+      "swing_target_1": 2467.87,
+      "swing_target_2": 2558.91,
+      "rationale": [
+        "YoY Revenue up 45.1%",
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 69.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase B",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_creek": 2463.32,
+      "wyckoff_ice": 2246.7,
+      "wyckoff_breakout": 2463.32,
+      "wyckoff_dist_to_breakout_pct": 5.54,
+      "wyckoff_stoploss": 2201.77,
+      "wyckoff_stoploss_pct": 5.67,
+      "wyckoff_target_1": 2679.94,
+      "wyckoff_target_2": 2896.56,
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_rationale": [
+        "Phase B Cause Building inside Trading Range: \u20b92246.7 (Ice) to \u20b92463.32 (Creek).",
+        "Consolidation inside 216.62 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "FORTIS.NS",
+      "clean_symbol": "FORTIS",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 914.65,
+          "high": 915.0,
+          "low": 900.6,
+          "close": 902.45,
+          "volume": 963139
+        },
+        {
+          "time": "2026-09-11",
+          "open": 897.5,
+          "high": 900.0,
+          "low": 885.0,
+          "close": 887.8,
+          "volume": 784589
+        },
+        {
+          "time": "2026-09-15",
+          "open": 894.0,
+          "high": 896.55,
+          "low": 875.2,
+          "close": 880.1,
+          "volume": 842800
+        },
+        {
+          "time": "2026-09-16",
+          "open": 880.0,
+          "high": 880.1,
+          "low": 861.4,
+          "close": 870.3,
+          "volume": 1094839
+        },
+        {
+          "time": "2026-09-17",
+          "open": 877.0,
+          "high": 897.0,
+          "low": 874.35,
+          "close": 886.1,
+          "volume": 1175220
+        },
+        {
+          "time": "2026-09-18",
+          "open": 884.7,
+          "high": 899.7,
+          "low": 884.7,
+          "close": 886.0,
+          "volume": 1928099
+        },
+        {
+          "time": "2026-09-21",
+          "open": 887.2,
+          "high": 906.5,
+          "low": 887.2,
+          "close": 893.5,
+          "volume": 916405
+        },
+        {
+          "time": "2026-09-22",
+          "open": 894.2,
+          "high": 908.8,
+          "low": 892.35,
+          "close": 896.55,
+          "volume": 808369
+        },
+        {
+          "time": "2026-09-23",
+          "open": 895.0,
+          "high": 898.4,
+          "low": 887.4,
+          "close": 894.0,
+          "volume": 989288
+        },
+        {
+          "time": "2026-09-24",
+          "open": 891.6,
+          "high": 897.15,
+          "low": 877.35,
+          "close": 877.35,
+          "volume": 906861
+        },
+        {
+          "time": "2026-09-25",
+          "open": 878.15,
+          "high": 880.55,
+          "low": 832.0,
+          "close": 837.85,
+          "volume": 2433292
+        },
+        {
+          "time": "2026-09-28",
+          "open": 831.0,
+          "high": 840.2,
+          "low": 817.25,
+          "close": 830.75,
+          "volume": 2608914
+        },
+        {
+          "time": "2026-09-29",
+          "open": 833.0,
+          "high": 838.05,
+          "low": 815.2,
+          "close": 822.0,
+          "volume": 2532368
+        },
+        {
+          "time": "2026-09-30",
+          "open": 817.0,
+          "high": 821.0,
+          "low": 757.45,
+          "close": 770.0,
+          "volume": 5818918
+        },
+        {
+          "time": "2026-10-01",
+          "open": 763.0,
+          "high": 786.4,
+          "low": 745.35,
+          "close": 785.0,
+          "volume": 6942851
+        },
+        {
+          "time": "2026-10-05",
+          "open": 784.95,
+          "high": 785.75,
+          "low": 763.8,
+          "close": 763.8,
+          "volume": 2115546
+        },
+        {
+          "time": "2026-10-06",
+          "open": 770.0,
+          "high": 770.2,
+          "low": 756.3,
+          "close": 764.0,
+          "volume": 1246982
+        },
+        {
+          "time": "2026-10-07",
+          "open": 760.15,
+          "high": 782.45,
+          "low": 753.45,
+          "close": 779.1,
+          "volume": 1858360
+        },
+        {
+          "time": "2026-10-08",
+          "open": 779.1,
+          "high": 779.1,
+          "low": 762.35,
+          "close": 763.0,
+          "volume": 1664438
+        },
+        {
+          "time": "2026-10-09",
+          "open": 788.0,
+          "high": 806.0,
+          "low": 778.0,
+          "close": 786.25,
+          "volume": 3638882
+        },
+        {
+          "time": "2026-10-12",
+          "open": 781.1,
+          "high": 785.55,
+          "low": 755.0,
+          "close": 757.25,
+          "volume": 998167
+        },
+        {
+          "time": "2026-10-13",
+          "open": 757.0,
+          "high": 767.7,
+          "low": 745.2,
+          "close": 756.4,
+          "volume": 2090170
+        },
+        {
+          "time": "2026-10-14",
+          "open": 758.9,
+          "high": 758.9,
+          "low": 737.95,
+          "close": 750.0,
+          "volume": 2191923
+        },
+        {
+          "time": "2026-10-15",
+          "open": 746.5,
+          "high": 758.95,
+          "low": 740.2,
+          "close": 746.25,
+          "volume": 2191136
+        },
+        {
+          "time": "2026-10-16",
+          "open": 749.0,
+          "high": 749.0,
+          "low": 734.15,
+          "close": 736.5,
+          "volume": 1141924
+        },
+        {
+          "time": "2026-10-19",
+          "open": 737.25,
+          "high": 745.15,
+          "low": 731.8,
+          "close": 737.8,
+          "volume": 1076545
+        },
+        {
+          "time": "2026-10-21",
+          "open": 735.0,
+          "high": 741.55,
+          "low": 721.0,
+          "close": 729.0,
+          "volume": 703314
+        },
+        {
+          "time": "2026-10-22",
+          "open": 723.5,
+          "high": 726.65,
+          "low": 710.8,
+          "close": 726.65,
+          "volume": 1261211
+        },
+        {
+          "time": "2026-10-23",
+          "open": 726.65,
+          "high": 728.65,
+          "low": 704.95,
+          "close": 712.9,
+          "volume": 987090
+        },
+        {
+          "time": "2026-10-26",
+          "open": 714.0,
+          "high": 734.7,
+          "low": 705.4,
+          "close": 734.7,
+          "volume": 1365215
+        },
+        {
+          "time": "2026-10-27",
+          "open": 733.45,
+          "high": 747.25,
+          "low": 725.9,
+          "close": 736.5,
+          "volume": 2514312
+        },
+        {
+          "time": "2026-10-28",
+          "open": 734.9,
+          "high": 762.9,
+          "low": 726.85,
+          "close": 759.5,
+          "volume": 1444496
+        },
+        {
+          "time": "2026-10-29",
+          "open": 760.5,
+          "high": 761.0,
+          "low": 750.35,
+          "close": 754.9,
+          "volume": 753813
+        },
+        {
+          "time": "2026-10-30",
+          "open": 754.9,
+          "high": 768.15,
+          "low": 745.0,
+          "close": 768.15,
+          "volume": 1456103
+        },
+        {
+          "time": "2026-11-02",
+          "open": 768.15,
+          "high": 772.65,
+          "low": 754.65,
+          "close": 761.5,
+          "volume": 1312288
+        },
+        {
+          "time": "2026-11-03",
+          "open": 765.0,
+          "high": 785.55,
+          "low": 761.7,
+          "close": 785.55,
+          "volume": 1538588
+        },
+        {
+          "time": "2026-11-04",
+          "open": 783.8,
+          "high": 795.5,
+          "low": 781.35,
+          "close": 790.65,
+          "volume": 611910
+        },
+        {
+          "time": "2026-11-05",
+          "open": 800.5,
+          "high": 822.55,
+          "low": 788.3,
+          "close": 819.8,
+          "volume": 1751962
+        },
+        {
+          "time": "2026-11-06",
+          "open": 804.8,
+          "high": 816.35,
+          "low": 762.6,
+          "close": 766.9,
+          "volume": 2053323
+        },
+        {
+          "time": "2026-11-09",
+          "open": 771.6,
+          "high": 777.0,
+          "low": 762.45,
+          "close": 774.55,
+          "volume": 718558
+        },
+        {
+          "time": "2026-11-11",
+          "open": 781.7,
+          "high": 781.7,
+          "low": 766.4,
+          "close": 772.0,
+          "volume": 1201733
+        },
+        {
+          "time": "2026-11-12",
+          "open": 772.0,
+          "high": 773.75,
+          "low": 755.25,
+          "close": 760.0,
+          "volume": 1942080
+        },
+        {
+          "time": "2026-11-13",
+          "open": 751.0,
+          "high": 772.6,
+          "low": 747.8,
+          "close": 764.0,
+          "volume": 1568490
+        },
+        {
+          "time": "2026-11-16",
+          "open": 764.0,
+          "high": 804.2,
+          "low": 764.0,
+          "close": 803.2,
+          "volume": 3227100
+        },
+        {
+          "time": "2026-11-17",
+          "open": 804.5,
+          "high": 812.0,
+          "low": 797.45,
+          "close": 806.8,
+          "volume": 1269615
+        },
+        {
+          "time": "2026-11-18",
+          "open": 806.4,
+          "high": 811.0,
+          "low": 790.2,
+          "close": 793.55,
+          "volume": 1447144
+        },
+        {
+          "time": "2026-11-19",
+          "open": 791.3,
+          "high": 809.85,
+          "low": 784.0,
+          "close": 809.85,
+          "volume": 780641
+        },
+        {
+          "time": "2026-11-20",
+          "open": 804.0,
+          "high": 829.0,
+          "low": 802.4,
+          "close": 825.0,
+          "volume": 2288213
+        },
+        {
+          "time": "2026-11-23",
+          "open": 826.0,
+          "high": 830.75,
+          "low": 809.0,
+          "close": 809.0,
+          "volume": 1315855
+        },
+        {
+          "time": "2026-11-25",
+          "open": 819.0,
+          "high": 832.5,
+          "low": 815.55,
+          "close": 826.0,
+          "volume": 1096425
+        },
+        {
+          "time": "2026-11-26",
+          "open": 830.8,
+          "high": 831.8,
+          "low": 815.8,
+          "close": 825.9,
+          "volume": 956114
+        },
+        {
+          "time": "2026-11-27",
+          "open": 825.0,
+          "high": 835.0,
+          "low": 823.0,
+          "close": 832.0,
+          "volume": 895198
+        },
+        {
+          "time": "2026-11-30",
+          "open": 820.0,
+          "high": 839.0,
+          "low": 819.8,
+          "close": 839.0,
+          "volume": 2317715
+        },
+        {
+          "time": "2026-12-01",
+          "open": 832.0,
+          "high": 833.5,
+          "low": 824.6,
+          "close": 825.2,
+          "volume": 712672
+        },
+        {
+          "time": "2026-12-02",
+          "open": 825.2,
+          "high": 828.25,
+          "low": 801.75,
+          "close": 806.0,
+          "volume": 1044845
+        },
+        {
+          "time": "2026-12-03",
+          "open": 810.0,
+          "high": 880.5,
+          "low": 810.0,
+          "close": 872.75,
+          "volume": 7264641
+        },
+        {
+          "time": "2026-12-04",
+          "open": 872.0,
+          "high": 882.55,
+          "low": 855.0,
+          "close": 860.5,
+          "volume": 1747007
+        },
+        {
+          "time": "2026-12-07",
+          "open": 866.7,
+          "high": 879.35,
+          "low": 858.35,
+          "close": 871.0,
+          "volume": 1601656
+        },
+        {
+          "time": "2026-12-08",
+          "open": 894.8,
+          "high": 917.6,
+          "low": 874.8,
+          "close": 885.8,
+          "volume": 7285786
+        },
+        {
+          "time": "2026-12-09",
+          "open": 886.95,
+          "high": 888.65,
+          "low": 874.3,
+          "close": 880.0,
+          "volume": 978911
+        }
+      ],
+      "name": "Fortis Healthcare Ltd",
+      "sector": "Hospitals",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Healthcare Services",
+      "current_price": 880.0,
+      "prev_close": 885.8,
+      "day_change_pct": -0.65,
+      "52w_high": 1009.03,
+      "52w_low": 704.95,
+      "pct_from_52w_high": -12.79,
+      "pct_from_52w_low": 24.83,
+      "sma_20": 823.38,
+      "sma_50": 789.5,
+      "sma_200": 887.58,
+      "rsi_14": 63.9,
+      "macd_val": 23.34,
+      "macd_signal": 16.39,
+      "macd_hist": 6.95,
+      "vol_surge_ratio": 0.48,
+      "pe_ratio": 63.95,
+      "forward_pe": 40.24,
+      "peg_ratio": 3.42,
+      "pb_ratio": 6.34,
+      "roe": 10.4,
+      "profit_margins": 10.5,
+      "operating_margins": 17.1,
+      "debt_to_equity": 0.29,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 17.3,
+      "earnings_growth_yoy": -2.8,
+      "q_sales_growth": 17.3,
+      "q_pat_growth": -2.8,
+      "free_cash_flow": 6724083712.0,
+      "target_mean_price": 1018.63,
+      "analyst_upside_pct": 15.8,
+      "recommendation_key": "Strong Buy",
+      "dividend_yield": 11.0,
+      "promoter_holding": 35.2,
+      "institutional_holding": 51.8,
+      "public_holding": 13.0,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 919.44,
+      "sell_trigger_level": 746.3,
+      "dist_from_prev_close": 3.8,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+17.3%)",
+        "Healthy Low Debt (D/E 0.29)"
+      ],
+      "weaknesses": [
+        "Earnings De-growth YoY (-2.8%)",
+        "Trading Below 200-Day EMA Trendline"
+      ],
+      "fundamental_score": 19.0,
+      "technical_score": 31.0,
+      "composite_score": 57,
+      "long_term_signal": "HOLD",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 807.56,
+      "swing_target_1": 980.61,
+      "swing_target_2": 1049.02,
+      "rationale": [
+        "YoY Revenue up 17.3%"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 11.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase B",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_creek": 919.44,
+      "wyckoff_ice": 746.3,
+      "wyckoff_breakout": 919.44,
+      "wyckoff_dist_to_breakout_pct": 4.48,
+      "wyckoff_stoploss": 731.37,
+      "wyckoff_stoploss_pct": 16.89,
+      "wyckoff_target_1": 1092.58,
+      "wyckoff_target_2": 1265.72,
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_rationale": [
+        "Phase B Cause Building inside Trading Range: \u20b9746.3 (Ice) to \u20b9919.44 (Creek).",
+        "Consolidation inside 173.14 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -31782,34 +31193,34 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 7600.0,
           "high": 7640.5,
-          "low": 7485.0,
-          "close": 7490.0,
-          "volume": 177735
+          "low": 7472.0,
+          "close": 7482.5,
+          "volume": 186030
         }
       ],
       "name": "Polycab India Ltd",
       "sector": "Cables & Wires",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 FMEG Leader",
-      "current_price": 7490.0,
+      "current_price": 7482.5,
       "prev_close": 7648.0,
-      "day_change_pct": -2.07,
+      "day_change_pct": -2.16,
       "52w_high": 10126.0,
       "52w_low": 6631.53,
-      "pct_from_52w_high": -26.03,
-      "pct_from_52w_low": 12.95,
-      "sma_20": 7581.48,
-      "sma_50": 7831.23,
-      "sma_200": 8450.64,
-      "rsi_14": 45.4,
-      "macd_val": -112.39,
-      "macd_signal": -129.84,
-      "macd_hist": 17.45,
-      "vol_surge_ratio": 0.37,
-      "pe_ratio": 35.69,
-      "forward_pe": 28.62,
+      "pct_from_52w_high": -26.11,
+      "pct_from_52w_low": 12.83,
+      "sma_20": 7581.1,
+      "sma_50": 7831.08,
+      "sma_200": 8450.6,
+      "rsi_14": 45.2,
+      "macd_val": -112.99,
+      "macd_signal": -129.96,
+      "macd_hist": 16.97,
+      "vol_surge_ratio": 0.39,
+      "pe_ratio": 35.65,
+      "forward_pe": 28.59,
       "peg_ratio": 1.08,
-      "pb_ratio": 8.62,
+      "pb_ratio": 8.61,
       "roe": 26.8,
       "profit_margins": 9.1,
       "operating_margins": 12.6,
@@ -31821,7 +31232,7 @@ window.nifty250Data = {
       "q_pat_growth": 42.5,
       "free_cash_flow": 19082391552.0,
       "target_mean_price": 9819.8,
-      "analyst_upside_pct": 31.1,
+      "analyst_upside_pct": 31.2,
       "recommendation_key": "Buy",
       "dividend_yield": 64.0,
       "promoter_holding": 64.4,
@@ -31852,9 +31263,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 7213.0,
-      "swing_target_1": 7874.72,
-      "swing_target_2": 8136.33,
+      "swing_stoploss": 7205.58,
+      "swing_target_1": 7867.11,
+      "swing_target_2": 8128.65,
       "rationale": [
         "YoY Revenue up 52.8%",
         "YoY Profit up 42.5%"
@@ -31869,9 +31280,9 @@ window.nifty250Data = {
       "wyckoff_creek": 8293.55,
       "wyckoff_ice": 7223.52,
       "wyckoff_breakout": 8293.55,
-      "wyckoff_dist_to_breakout_pct": 10.73,
+      "wyckoff_dist_to_breakout_pct": 10.84,
       "wyckoff_stoploss": 7079.05,
-      "wyckoff_stoploss_pct": 5.49,
+      "wyckoff_stoploss_pct": 5.39,
       "wyckoff_target_1": 9363.58,
       "wyckoff_target_2": 10433.61,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -32362,33 +31773,33 @@ window.nifty250Data = {
           "open": 1951.0,
           "high": 2017.4,
           "low": 1941.0,
-          "close": 1942.0,
-          "volume": 1190056
+          "close": 1949.2,
+          "volume": 1215132
         }
       ],
       "name": "Mazagon Dock Shipbuilders",
       "sector": "Defense Shipbuilding",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Submarine Orderbook",
-      "current_price": 1942.0,
+      "current_price": 1949.2,
       "prev_close": 1948.0,
-      "day_change_pct": -0.31,
+      "day_change_pct": 0.06,
       "52w_high": 2796.86,
       "52w_low": 1682.64,
-      "pct_from_52w_high": -30.56,
-      "pct_from_52w_low": 15.41,
-      "sma_20": 1885.78,
-      "sma_50": 1929.01,
-      "sma_200": 2302.23,
-      "rsi_14": 55.4,
-      "macd_val": 6.81,
-      "macd_signal": -10.37,
-      "macd_hist": 17.18,
-      "vol_surge_ratio": 1.42,
-      "pe_ratio": 31.81,
-      "forward_pe": 28.98,
+      "pct_from_52w_high": -30.31,
+      "pct_from_52w_low": 15.84,
+      "sma_20": 1886.14,
+      "sma_50": 1929.15,
+      "sma_200": 2302.27,
+      "rsi_14": 56.5,
+      "macd_val": 7.38,
+      "macd_signal": -10.26,
+      "macd_hist": 17.64,
+      "vol_surge_ratio": 1.45,
+      "pe_ratio": 31.93,
+      "forward_pe": 29.09,
       "peg_ratio": 1.03,
-      "pb_ratio": 7.49,
+      "pb_ratio": 7.52,
       "roe": 23.2,
       "profit_margins": 17.7,
       "operating_margins": 14.1,
@@ -32400,7 +31811,7 @@ window.nifty250Data = {
       "q_pat_growth": -54.1,
       "free_cash_flow": -24482211840.0,
       "target_mean_price": 2160.43,
-      "analyst_upside_pct": 11.2,
+      "analyst_upside_pct": 10.8,
       "recommendation_key": "Hold",
       "dividend_yield": 88.0,
       "promoter_holding": 81.2,
@@ -32431,9 +31842,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "BREAKOUT BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1791.46,
-      "swing_target_1": 2151.09,
-      "swing_target_2": 2293.26,
+      "swing_stoploss": 1797.33,
+      "swing_target_1": 2160.13,
+      "swing_target_2": 2303.56,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -32447,9 +31858,9 @@ window.nifty250Data = {
       "wyckoff_creek": 2008.41,
       "wyckoff_ice": 1787.52,
       "wyckoff_breakout": 2008.41,
-      "wyckoff_dist_to_breakout_pct": 3.42,
+      "wyckoff_dist_to_breakout_pct": 3.04,
       "wyckoff_stoploss": 1751.77,
-      "wyckoff_stoploss_pct": 9.8,
+      "wyckoff_stoploss_pct": 10.13,
       "wyckoff_target_1": 2229.3,
       "wyckoff_target_2": 2450.19,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -32939,34 +32350,34 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 1252.2,
           "high": 1259.0,
-          "low": 1226.5,
-          "close": 1228.2,
-          "volume": 646958
+          "low": 1225.7,
+          "close": 1226.8,
+          "volume": 663323
         }
       ],
       "name": "Voltas Ltd",
       "sector": "Consumer Cooling",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Room AC Leadership",
-      "current_price": 1228.2,
+      "current_price": 1226.8,
       "prev_close": 1204.8,
-      "day_change_pct": 1.94,
+      "day_change_pct": 1.83,
       "52w_high": 1577.54,
       "52w_low": 930.5,
-      "pct_from_52w_high": -22.14,
-      "pct_from_52w_low": 31.99,
-      "sma_20": 1179.95,
-      "sma_50": 1098.14,
+      "pct_from_52w_high": -22.23,
+      "pct_from_52w_low": 31.84,
+      "sma_20": 1179.89,
+      "sma_50": 1098.11,
       "sma_200": 1264.17,
-      "rsi_14": 63.1,
-      "macd_val": 32.66,
-      "macd_signal": 33.12,
-      "macd_hist": -0.46,
-      "vol_surge_ratio": 0.45,
-      "pe_ratio": 86.92,
-      "forward_pe": 41.58,
+      "rsi_14": 62.9,
+      "macd_val": 32.55,
+      "macd_signal": 33.1,
+      "macd_hist": -0.55,
+      "vol_surge_ratio": 0.46,
+      "pe_ratio": 86.82,
+      "forward_pe": 41.44,
       "peg_ratio": 36.29,
-      "pb_ratio": 6.03,
+      "pb_ratio": 6.02,
       "roe": 7.0,
       "profit_margins": 3.0,
       "operating_margins": 5.1,
@@ -32978,7 +32389,7 @@ window.nifty250Data = {
       "q_pat_growth": 54.4,
       "free_cash_flow": -2991812608.0,
       "target_mean_price": 1250.12,
-      "analyst_upside_pct": 1.8,
+      "analyst_upside_pct": 1.9,
       "recommendation_key": "Buy",
       "dividend_yield": 33.0,
       "promoter_holding": 37.2,
@@ -33009,9 +32420,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1151.33,
-      "swing_target_1": 1334.96,
-      "swing_target_2": 1407.56,
+      "swing_stoploss": 1150.17,
+      "swing_target_1": 1333.23,
+      "swing_target_2": 1405.61,
       "rationale": [
         "YoY Revenue up 15.3%",
         "YoY Profit up 54.4%"
@@ -33026,9 +32437,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1264.92,
       "wyckoff_ice": 1014.47,
       "wyckoff_breakout": 1264.92,
-      "wyckoff_dist_to_breakout_pct": 2.99,
+      "wyckoff_dist_to_breakout_pct": 3.11,
       "wyckoff_stoploss": 994.18,
-      "wyckoff_stoploss_pct": 19.05,
+      "wyckoff_stoploss_pct": 18.96,
       "wyckoff_target_1": 1515.37,
       "wyckoff_target_2": 1765.82,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -33519,30 +32930,30 @@ window.nifty250Data = {
           "open": 1924.7,
           "high": 1941.4,
           "low": 1877.2,
-          "close": 1887.4,
-          "volume": 412014
+          "close": 1887.5,
+          "volume": 419316
         }
       ],
       "name": "Oberoi Realty Ltd",
       "sector": "Real Estate",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Premium Housing",
-      "current_price": 1887.4,
+      "current_price": 1887.5,
       "prev_close": 1924.7,
-      "day_change_pct": -1.94,
+      "day_change_pct": -1.93,
       "52w_high": 2002.3,
       "52w_low": 1386.27,
-      "pct_from_52w_high": -5.74,
-      "pct_from_52w_low": 36.15,
+      "pct_from_52w_high": -5.73,
+      "pct_from_52w_low": 36.16,
       "sma_20": 1869.53,
       "sma_50": 1767.85,
       "sma_200": 1716.11,
       "rsi_14": 55.4,
-      "macd_val": 48.52,
+      "macd_val": 48.53,
       "macd_signal": 50.73,
-      "macd_hist": -2.21,
-      "vol_surge_ratio": 0.73,
-      "pe_ratio": 26.09,
+      "macd_hist": -2.2,
+      "vol_surge_ratio": 0.74,
+      "pe_ratio": 25.89,
       "forward_pe": 17.69,
       "peg_ratio": 1.13,
       "pb_ratio": 3.59,
@@ -33586,9 +32997,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1762.88,
-      "swing_target_1": 2060.34,
-      "swing_target_2": 2177.95,
+      "swing_stoploss": 1762.99,
+      "swing_target_1": 2060.43,
+      "swing_target_2": 2178.03,
       "rationale": [
         "Above 200-day EMA long-term uptrend"
       ],
@@ -33602,7 +33013,7 @@ window.nifty250Data = {
       "wyckoff_creek": 2006.3,
       "wyckoff_ice": 1718.56,
       "wyckoff_breakout": 2006.3,
-      "wyckoff_dist_to_breakout_pct": 6.3,
+      "wyckoff_dist_to_breakout_pct": 6.29,
       "wyckoff_stoploss": 1684.19,
       "wyckoff_stoploss_pct": 10.77,
       "wyckoff_target_1": 2294.04,
@@ -34095,33 +33506,33 @@ window.nifty250Data = {
           "open": 3150.0,
           "high": 3160.1,
           "low": 3117.6,
-          "close": 3125.1,
-          "volume": 89113
+          "close": 3119.9,
+          "volume": 91980
         }
       ],
       "name": "Supreme Industries",
       "sector": "Plastics & Piping",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Industrial Plastics",
-      "current_price": 3125.1,
+      "current_price": 3119.9,
       "prev_close": 3160.2,
-      "day_change_pct": -1.11,
+      "day_change_pct": -1.28,
       "52w_high": 4031.06,
       "52w_low": 3078.5,
-      "pct_from_52w_high": -22.47,
-      "pct_from_52w_low": 1.51,
-      "sma_20": 3228.54,
-      "sma_50": 3334.74,
-      "sma_200": 3511.57,
-      "rsi_14": 40.7,
-      "macd_val": -42.02,
-      "macd_signal": -40.04,
-      "macd_hist": -1.97,
-      "vol_surge_ratio": 0.53,
-      "pe_ratio": 35.13,
-      "forward_pe": 29.68,
+      "pct_from_52w_high": -22.6,
+      "pct_from_52w_low": 1.34,
+      "sma_20": 3228.28,
+      "sma_50": 3334.63,
+      "sma_200": 3511.54,
+      "rsi_14": 40.4,
+      "macd_val": -42.43,
+      "macd_signal": -40.13,
+      "macd_hist": -2.3,
+      "vol_surge_ratio": 0.55,
+      "pe_ratio": 35.07,
+      "forward_pe": 29.63,
       "peg_ratio": 7.44,
-      "pb_ratio": 6.21,
+      "pb_ratio": 6.2,
       "roe": 18.7,
       "profit_margins": 9.2,
       "operating_margins": 10.7,
@@ -34133,7 +33544,7 @@ window.nifty250Data = {
       "q_pat_growth": 59.3,
       "free_cash_flow": 8853012480.0,
       "target_mean_price": 3898.24,
-      "analyst_upside_pct": 24.7,
+      "analyst_upside_pct": 24.9,
       "recommendation_key": "None",
       "dividend_yield": 117.0,
       "promoter_holding": 51.6,
@@ -34143,7 +33554,7 @@ window.nifty250Data = {
       "is_20d_high_breakout": 0,
       "is_20d_low_breakdown": 0,
       "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
+      "is_52w_low_breakdown": 1,
       "buy_trigger_level": 3425.64,
       "sell_trigger_level": 3072.34,
       "dist_from_prev_close": 8.4,
@@ -34164,9 +33575,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2961.6,
-      "swing_target_1": 3352.19,
-      "swing_target_2": 3506.61,
+      "swing_stoploss": 2955.11,
+      "swing_target_1": 3348.78,
+      "swing_target_2": 3504.41,
       "rationale": [
         "YoY Revenue up 40.4%",
         "YoY Profit up 59.3%"
@@ -34179,18 +33590,596 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 3425.64,
-      "wyckoff_ice": 3062.6,
+      "wyckoff_ice": 3057.5,
       "wyckoff_breakout": 3425.64,
-      "wyckoff_dist_to_breakout_pct": 9.62,
-      "wyckoff_stoploss": 3001.35,
+      "wyckoff_dist_to_breakout_pct": 9.8,
+      "wyckoff_stoploss": 2996.35,
       "wyckoff_stoploss_pct": 3.96,
-      "wyckoff_target_1": 3788.68,
-      "wyckoff_target_2": 4151.72,
+      "wyckoff_target_1": 3793.78,
+      "wyckoff_target_2": 4161.92,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b93062.6 (Ice) to \u20b93425.64 (Creek).",
-        "Consolidation inside 363.04 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b93057.5 (Ice) to \u20b93425.64 (Creek).",
+        "Consolidation inside 368.14 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "GLENMARK.NS",
+      "clean_symbol": "GLENMARK",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 2445.9,
+          "high": 2449.9,
+          "low": 2403.1,
+          "close": 2415.0,
+          "volume": 262107
+        },
+        {
+          "time": "2026-09-11",
+          "open": 2411.2,
+          "high": 2431.9,
+          "low": 2384.1,
+          "close": 2419.2,
+          "volume": 346692
+        },
+        {
+          "time": "2026-09-15",
+          "open": 2420.8,
+          "high": 2429.8,
+          "low": 2346.6,
+          "close": 2371.7,
+          "volume": 275789
+        },
+        {
+          "time": "2026-09-16",
+          "open": 2371.7,
+          "high": 2425.8,
+          "low": 2306.3,
+          "close": 2410.0,
+          "volume": 677704
+        },
+        {
+          "time": "2026-09-17",
+          "open": 2406.8,
+          "high": 2416.9,
+          "low": 2388.4,
+          "close": 2416.0,
+          "volume": 227416
+        },
+        {
+          "time": "2026-09-18",
+          "open": 2409.8,
+          "high": 2447.4,
+          "low": 2396.8,
+          "close": 2447.4,
+          "volume": 545520
+        },
+        {
+          "time": "2026-09-21",
+          "open": 2425.0,
+          "high": 2473.6,
+          "low": 2424.0,
+          "close": 2450.0,
+          "volume": 405696
+        },
+        {
+          "time": "2026-09-22",
+          "open": 2460.4,
+          "high": 2472.0,
+          "low": 2443.0,
+          "close": 2461.4,
+          "volume": 402355
+        },
+        {
+          "time": "2026-09-23",
+          "open": 2472.0,
+          "high": 2482.6,
+          "low": 2453.6,
+          "close": 2475.0,
+          "volume": 597118
+        },
+        {
+          "time": "2026-09-24",
+          "open": 2460.0,
+          "high": 2470.0,
+          "low": 2422.0,
+          "close": 2430.4,
+          "volume": 453221
+        },
+        {
+          "time": "2026-09-25",
+          "open": 2425.0,
+          "high": 2435.2,
+          "low": 2365.7,
+          "close": 2380.0,
+          "volume": 785299
+        },
+        {
+          "time": "2026-09-28",
+          "open": 2380.0,
+          "high": 2392.5,
+          "low": 2307.3,
+          "close": 2325.7,
+          "volume": 985878
+        },
+        {
+          "time": "2026-09-29",
+          "open": 2330.4,
+          "high": 2441.5,
+          "low": 2292.0,
+          "close": 2441.5,
+          "volume": 1277155
+        },
+        {
+          "time": "2026-09-30",
+          "open": 2391.0,
+          "high": 2410.0,
+          "low": 2334.7,
+          "close": 2334.7,
+          "volume": 1261905
+        },
+        {
+          "time": "2026-10-01",
+          "open": 2339.0,
+          "high": 2360.0,
+          "low": 2279.3,
+          "close": 2331.0,
+          "volume": 972522
+        },
+        {
+          "time": "2026-10-05",
+          "open": 2325.0,
+          "high": 2340.5,
+          "low": 2273.5,
+          "close": 2295.0,
+          "volume": 490378
+        },
+        {
+          "time": "2026-10-06",
+          "open": 2312.2,
+          "high": 2320.0,
+          "low": 2277.3,
+          "close": 2311.0,
+          "volume": 493823
+        },
+        {
+          "time": "2026-10-07",
+          "open": 2314.9,
+          "high": 2326.8,
+          "low": 2274.4,
+          "close": 2282.3,
+          "volume": 500247
+        },
+        {
+          "time": "2026-10-08",
+          "open": 2280.0,
+          "high": 2284.0,
+          "low": 2181.2,
+          "close": 2192.2,
+          "volume": 816490
+        },
+        {
+          "time": "2026-10-09",
+          "open": 2207.0,
+          "high": 2293.0,
+          "low": 2203.0,
+          "close": 2293.0,
+          "volume": 414339
+        },
+        {
+          "time": "2026-10-12",
+          "open": 2275.0,
+          "high": 2293.9,
+          "low": 2252.0,
+          "close": 2283.0,
+          "volume": 695528
+        },
+        {
+          "time": "2026-10-13",
+          "open": 2278.0,
+          "high": 2289.3,
+          "low": 2253.0,
+          "close": 2265.3,
+          "volume": 259977
+        },
+        {
+          "time": "2026-10-14",
+          "open": 2275.0,
+          "high": 2286.4,
+          "low": 2242.0,
+          "close": 2246.0,
+          "volume": 257936
+        },
+        {
+          "time": "2026-10-15",
+          "open": 2242.0,
+          "high": 2289.5,
+          "low": 2241.2,
+          "close": 2250.5,
+          "volume": 488525
+        },
+        {
+          "time": "2026-10-16",
+          "open": 2250.5,
+          "high": 2266.9,
+          "low": 2223.7,
+          "close": 2226.7,
+          "volume": 695427
+        },
+        {
+          "time": "2026-10-19",
+          "open": 2230.1,
+          "high": 2269.9,
+          "low": 2200.0,
+          "close": 2210.2,
+          "volume": 285702
+        },
+        {
+          "time": "2026-10-21",
+          "open": 2216.0,
+          "high": 2249.8,
+          "low": 2163.1,
+          "close": 2194.1,
+          "volume": 568717
+        },
+        {
+          "time": "2026-10-22",
+          "open": 2168.0,
+          "high": 2218.8,
+          "low": 2160.3,
+          "close": 2198.5,
+          "volume": 576619
+        },
+        {
+          "time": "2026-10-23",
+          "open": 2196.0,
+          "high": 2203.8,
+          "low": 2101.6,
+          "close": 2166.6,
+          "volume": 892797
+        },
+        {
+          "time": "2026-10-26",
+          "open": 2135.6,
+          "high": 2229.0,
+          "low": 2133.0,
+          "close": 2225.8,
+          "volume": 969672
+        },
+        {
+          "time": "2026-10-27",
+          "open": 2214.7,
+          "high": 2275.0,
+          "low": 2214.6,
+          "close": 2265.7,
+          "volume": 483378
+        },
+        {
+          "time": "2026-10-28",
+          "open": 2268.0,
+          "high": 2318.0,
+          "low": 2261.9,
+          "close": 2300.0,
+          "volume": 455830
+        },
+        {
+          "time": "2026-10-29",
+          "open": 2311.0,
+          "high": 2339.0,
+          "low": 2295.3,
+          "close": 2339.0,
+          "volume": 232396
+        },
+        {
+          "time": "2026-10-30",
+          "open": 2336.0,
+          "high": 2337.3,
+          "low": 2291.3,
+          "close": 2298.7,
+          "volume": 428887
+        },
+        {
+          "time": "2026-11-02",
+          "open": 2306.0,
+          "high": 2400.1,
+          "low": 2306.0,
+          "close": 2382.0,
+          "volume": 1549673
+        },
+        {
+          "time": "2026-11-03",
+          "open": 2393.8,
+          "high": 2420.0,
+          "low": 2360.1,
+          "close": 2408.0,
+          "volume": 930049
+        },
+        {
+          "time": "2026-11-04",
+          "open": 2405.0,
+          "high": 2516.8,
+          "low": 2380.1,
+          "close": 2504.7,
+          "volume": 717669
+        },
+        {
+          "time": "2026-11-05",
+          "open": 2538.0,
+          "high": 2542.2,
+          "low": 2456.9,
+          "close": 2481.8,
+          "volume": 901870
+        },
+        {
+          "time": "2026-11-06",
+          "open": 2365.5,
+          "high": 2682.5,
+          "low": 2365.5,
+          "close": 2590.0,
+          "volume": 5036760
+        },
+        {
+          "time": "2026-11-09",
+          "open": 2590.0,
+          "high": 2714.0,
+          "low": 2572.2,
+          "close": 2671.1,
+          "volume": 1798925
+        },
+        {
+          "time": "2026-11-11",
+          "open": 2670.0,
+          "high": 2689.2,
+          "low": 2635.7,
+          "close": 2677.2,
+          "volume": 665196
+        },
+        {
+          "time": "2026-11-12",
+          "open": 2665.0,
+          "high": 2680.0,
+          "low": 2634.0,
+          "close": 2659.8,
+          "volume": 904182
+        },
+        {
+          "time": "2026-11-13",
+          "open": 2657.8,
+          "high": 2679.9,
+          "low": 2628.6,
+          "close": 2640.0,
+          "volume": 440861
+        },
+        {
+          "time": "2026-11-16",
+          "open": 2643.0,
+          "high": 2686.3,
+          "low": 2620.0,
+          "close": 2632.9,
+          "volume": 351491
+        },
+        {
+          "time": "2026-11-17",
+          "open": 2632.9,
+          "high": 2648.0,
+          "low": 2600.2,
+          "close": 2615.8,
+          "volume": 292746
+        },
+        {
+          "time": "2026-11-18",
+          "open": 2663.6,
+          "high": 2691.5,
+          "low": 2625.1,
+          "close": 2646.1,
+          "volume": 1088198
+        },
+        {
+          "time": "2026-11-19",
+          "open": 2655.8,
+          "high": 2666.7,
+          "low": 2608.5,
+          "close": 2608.5,
+          "volume": 392816
+        },
+        {
+          "time": "2026-11-20",
+          "open": 2607.9,
+          "high": 2657.7,
+          "low": 2601.9,
+          "close": 2648.0,
+          "volume": 540171
+        },
+        {
+          "time": "2026-11-23",
+          "open": 2658.0,
+          "high": 2678.8,
+          "low": 2626.5,
+          "close": 2657.0,
+          "volume": 501557
+        },
+        {
+          "time": "2026-11-25",
+          "open": 2681.0,
+          "high": 2737.0,
+          "low": 2660.1,
+          "close": 2719.0,
+          "volume": 840504
+        },
+        {
+          "time": "2026-11-26",
+          "open": 2719.0,
+          "high": 2754.0,
+          "low": 2705.4,
+          "close": 2740.2,
+          "volume": 429240
+        },
+        {
+          "time": "2026-11-27",
+          "open": 2749.1,
+          "high": 2847.0,
+          "low": 2742.0,
+          "close": 2834.9,
+          "volume": 913711
+        },
+        {
+          "time": "2026-11-30",
+          "open": 2834.9,
+          "high": 2838.0,
+          "low": 2779.0,
+          "close": 2779.0,
+          "volume": 746509
+        },
+        {
+          "time": "2026-12-01",
+          "open": 2789.0,
+          "high": 2926.0,
+          "low": 2789.0,
+          "close": 2915.0,
+          "volume": 1150419
+        },
+        {
+          "time": "2026-12-02",
+          "open": 2904.5,
+          "high": 2930.9,
+          "low": 2887.6,
+          "close": 2912.4,
+          "volume": 834658
+        },
+        {
+          "time": "2026-12-03",
+          "open": 2913.9,
+          "high": 2956.4,
+          "low": 2885.6,
+          "close": 2932.0,
+          "volume": 507411
+        },
+        {
+          "time": "2026-12-04",
+          "open": 2945.0,
+          "high": 3041.0,
+          "low": 2900.3,
+          "close": 3015.6,
+          "volume": 775409
+        },
+        {
+          "time": "2026-12-07",
+          "open": 3025.0,
+          "high": 3041.5,
+          "low": 2970.1,
+          "close": 2977.0,
+          "volume": 501629
+        },
+        {
+          "time": "2026-12-08",
+          "open": 2984.0,
+          "high": 3002.8,
+          "low": 2936.2,
+          "close": 2984.9,
+          "volume": 899533
+        },
+        {
+          "time": "2026-12-09",
+          "open": 2993.4,
+          "high": 3016.9,
+          "low": 2940.3,
+          "close": 2994.0,
+          "volume": 570395
+        }
+      ],
+      "name": "Glenmark Pharmaceuticals",
+      "sector": "Pharma",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Respiratory Generics",
+      "current_price": 2994.0,
+      "prev_close": 2984.9,
+      "day_change_pct": 0.3,
+      "52w_high": 3041.5,
+      "52w_low": 1840.17,
+      "pct_from_52w_high": -1.56,
+      "pct_from_52w_low": 62.7,
+      "sma_20": 2779.46,
+      "sma_50": 2505.67,
+      "sma_200": 2316.84,
+      "rsi_14": 75.2,
+      "macd_val": 142.1,
+      "macd_signal": 127.1,
+      "macd_hist": 15.0,
+      "vol_surge_ratio": 0.85,
+      "pe_ratio": 58.08,
+      "forward_pe": 31.05,
+      "peg_ratio": 8.58,
+      "pb_ratio": 7.54,
+      "roe": 14.0,
+      "profit_margins": 9.1,
+      "operating_margins": 16.9,
+      "debt_to_equity": 0.13,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": -29.8,
+      "earnings_growth_yoy": -56.8,
+      "q_sales_growth": -29.8,
+      "q_pat_growth": -56.8,
+      "free_cash_flow": -16178270208.0,
+      "target_mean_price": 2745.82,
+      "analyst_upside_pct": -8.3,
+      "recommendation_key": "Buy",
+      "dividend_yield": 8.0,
+      "promoter_holding": 48.8,
+      "institutional_holding": 27.0,
+      "public_holding": 24.2,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 3047.58,
+      "sell_trigger_level": 2567.06,
+      "dist_from_prev_close": 2.1,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Healthy Low Debt (D/E 0.13)",
+        "Trading Above 200-Day EMA Long-term Uptrend"
+      ],
+      "weaknesses": [
+        "Revenue Contracting YoY (-29.8%)",
+        "Earnings De-growth YoY (-56.8%)",
+        "RSI Overbought Warning (75.2)"
+      ],
+      "fundamental_score": 12.0,
+      "technical_score": 34.0,
+      "composite_score": 50,
+      "long_term_signal": "HOLD",
+      "swing_signal": "MOMENTUM BUY",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 2621.96,
+      "swing_target_1": 3510.72,
+      "swing_target_2": 3862.09,
+      "rationale": [
+        "Above 200-day EMA long-term uptrend"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 8.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase D",
+      "wyckoff_structure": "Accumulation",
+      "wyckoff_event": "Last Point of Support (LPS / Backup)",
+      "wyckoff_creek": 3047.58,
+      "wyckoff_ice": 2567.06,
+      "wyckoff_breakout": 3062.82,
+      "wyckoff_dist_to_breakout_pct": 2.3,
+      "wyckoff_stoploss": 2618.4,
+      "wyckoff_stoploss_pct": 12.55,
+      "wyckoff_target_1": 3528.1,
+      "wyckoff_target_2": 4008.62,
+      "wyckoff_signal": "LPS PULLBACK BUY",
+      "wyckoff_rationale": [
+        "Last Point of Support (LPS) successfully holding above Creek (\u20b93047.58).",
+        "Low-volume pullback demonstrates floating supply is exhausted.",
+        "Prime Wyckoff low-risk entry before Phase E markup acceleration."
       ]
     },
     {
@@ -34674,31 +34663,31 @@ window.nifty250Data = {
           "open": 503.0,
           "high": 507.65,
           "low": 496.6,
-          "close": 501.0,
-          "volume": 2159662
+          "close": 501.7,
+          "volume": 2272142
         }
       ],
       "name": "Poonawalla Fincorp",
       "sector": "NBFC",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Consumer Lending",
-      "current_price": 501.0,
+      "current_price": 501.7,
       "prev_close": 504.95,
-      "day_change_pct": -0.78,
+      "day_change_pct": -0.64,
       "52w_high": 532.3,
       "52w_low": 361.2,
-      "pct_from_52w_high": -5.88,
-      "pct_from_52w_low": 38.7,
-      "sma_20": 502.02,
-      "sma_50": 468.49,
-      "sma_200": 446.18,
-      "rsi_14": 54.6,
-      "macd_val": 9.75,
-      "macd_signal": 12.11,
-      "macd_hist": -2.36,
-      "vol_surge_ratio": 1.16,
-      "pe_ratio": 39.32,
-      "forward_pe": 18.16,
+      "pct_from_52w_high": -5.75,
+      "pct_from_52w_low": 38.9,
+      "sma_20": 502.06,
+      "sma_50": 468.51,
+      "sma_200": 446.19,
+      "rsi_14": 55.0,
+      "macd_val": 9.8,
+      "macd_signal": 12.12,
+      "macd_hist": -2.32,
+      "vol_surge_ratio": 1.22,
+      "pe_ratio": 39.38,
+      "forward_pe": 18.19,
       "peg_ratio": 2.24,
       "pb_ratio": 3.2,
       "roe": 9.2,
@@ -34712,7 +34701,7 @@ window.nifty250Data = {
       "q_pat_growth": 348.4,
       "free_cash_flow": 0.0,
       "target_mean_price": 530.33,
-      "analyst_upside_pct": 5.9,
+      "analyst_upside_pct": 5.7,
       "recommendation_key": "Buy",
       "dividend_yield": 0.0,
       "promoter_holding": 56.4,
@@ -34742,9 +34731,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 479.77,
-      "swing_target_1": 530.48,
-      "swing_target_2": 550.53,
+      "swing_stoploss": 480.57,
+      "swing_target_1": 531.05,
+      "swing_target_2": 551.01,
       "rationale": [
         "YoY Revenue up 92.1%",
         "YoY Profit up 348.4%",
@@ -34758,592 +34747,15 @@ window.nifty250Data = {
       "wyckoff_creek": 533.36,
       "wyckoff_ice": 467.56,
       "wyckoff_breakout": 533.36,
-      "wyckoff_dist_to_breakout_pct": 6.46,
+      "wyckoff_dist_to_breakout_pct": 6.31,
       "wyckoff_stoploss": 458.21,
-      "wyckoff_stoploss_pct": 8.54,
+      "wyckoff_stoploss_pct": 8.67,
       "wyckoff_target_1": 599.16,
       "wyckoff_target_2": 664.96,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b9467.56 (Ice) to \u20b9533.36 (Creek).",
         "Consolidation inside 65.8 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "ASTRAL.NS",
-      "clean_symbol": "ASTRAL",
-      "candles": [
-        {
-          "time": "2026-09-09",
-          "open": 1491.04,
-          "high": 1505.23,
-          "low": 1463.88,
-          "close": 1473.06,
-          "volume": 769503
-        },
-        {
-          "time": "2026-09-10",
-          "open": 1466.47,
-          "high": 1473.07,
-          "low": 1449.99,
-          "close": 1457.28,
-          "volume": 914375
-        },
-        {
-          "time": "2026-09-11",
-          "open": 1450.29,
-          "high": 1454.29,
-          "low": 1400.85,
-          "close": 1409.74,
-          "volume": 872167
-        },
-        {
-          "time": "2026-09-15",
-          "open": 1408.34,
-          "high": 1412.44,
-          "low": 1371.19,
-          "close": 1377.98,
-          "volume": 609291
-        },
-        {
-          "time": "2026-09-16",
-          "open": 1374.38,
-          "high": 1386.67,
-          "low": 1356.0,
-          "close": 1380.87,
-          "volume": 523897
-        },
-        {
-          "time": "2026-09-17",
-          "open": 1368.49,
-          "high": 1399.35,
-          "low": 1353.41,
-          "close": 1397.25,
-          "volume": 473351
-        },
-        {
-          "time": "2026-09-18",
-          "open": 1398.35,
-          "high": 1426.02,
-          "low": 1395.86,
-          "close": 1426.02,
-          "volume": 1389183
-        },
-        {
-          "time": "2026-09-21",
-          "open": 1420.13,
-          "high": 1424.42,
-          "low": 1399.25,
-          "close": 1399.25,
-          "volume": 184200
-        },
-        {
-          "time": "2026-09-22",
-          "open": 1399.35,
-          "high": 1406.24,
-          "low": 1379.97,
-          "close": 1379.97,
-          "volume": 419577
-        },
-        {
-          "time": "2026-09-23",
-          "open": 1387.27,
-          "high": 1402.35,
-          "low": 1381.37,
-          "close": 1393.16,
-          "volume": 271088
-        },
-        {
-          "time": "2026-09-24",
-          "open": 1386.17,
-          "high": 1400.65,
-          "low": 1382.37,
-          "close": 1390.36,
-          "volume": 539189
-        },
-        {
-          "time": "2026-09-25",
-          "open": 1388.16,
-          "high": 1397.35,
-          "low": 1383.97,
-          "close": 1397.35,
-          "volume": 358868
-        },
-        {
-          "time": "2026-09-28",
-          "open": 1391.26,
-          "high": 1391.26,
-          "low": 1361.4,
-          "close": 1368.89,
-          "volume": 233641
-        },
-        {
-          "time": "2026-09-29",
-          "open": 1368.89,
-          "high": 1382.57,
-          "low": 1344.92,
-          "close": 1373.38,
-          "volume": 933913
-        },
-        {
-          "time": "2026-09-30",
-          "open": 1374.38,
-          "high": 1382.47,
-          "low": 1364.39,
-          "close": 1368.79,
-          "volume": 258131
-        },
-        {
-          "time": "2026-10-01",
-          "open": 1366.49,
-          "high": 1366.89,
-          "low": 1314.55,
-          "close": 1342.42,
-          "volume": 299231
-        },
-        {
-          "time": "2026-10-05",
-          "open": 1347.41,
-          "high": 1365.59,
-          "low": 1337.82,
-          "close": 1360.5,
-          "volume": 325806
-        },
-        {
-          "time": "2026-10-06",
-          "open": 1353.51,
-          "high": 1403.35,
-          "low": 1347.01,
-          "close": 1400.65,
-          "volume": 359782
-        },
-        {
-          "time": "2026-10-07",
-          "open": 1399.65,
-          "high": 1446.3,
-          "low": 1388.56,
-          "close": 1426.02,
-          "volume": 759824
-        },
-        {
-          "time": "2026-10-08",
-          "open": 1426.32,
-          "high": 1450.29,
-          "low": 1406.84,
-          "close": 1406.84,
-          "volume": 579289
-        },
-        {
-          "time": "2026-10-09",
-          "open": 1406.44,
-          "high": 1429.22,
-          "low": 1403.35,
-          "close": 1408.14,
-          "volume": 171437
-        },
-        {
-          "time": "2026-10-12",
-          "open": 1413.53,
-          "high": 1443.1,
-          "low": 1411.14,
-          "close": 1428.72,
-          "volume": 459978
-        },
-        {
-          "time": "2026-10-13",
-          "open": 1429.22,
-          "high": 1440.3,
-          "low": 1416.63,
-          "close": 1440.3,
-          "volume": 263841
-        },
-        {
-          "time": "2026-10-14",
-          "open": 1431.21,
-          "high": 1453.89,
-          "low": 1424.32,
-          "close": 1441.5,
-          "volume": 283864
-        },
-        {
-          "time": "2026-10-15",
-          "open": 1442.3,
-          "high": 1467.67,
-          "low": 1436.51,
-          "close": 1441.6,
-          "volume": 364134
-        },
-        {
-          "time": "2026-10-16",
-          "open": 1438.61,
-          "high": 1446.6,
-          "low": 1424.32,
-          "close": 1425.72,
-          "volume": 288583
-        },
-        {
-          "time": "2026-10-19",
-          "open": 1421.13,
-          "high": 1436.51,
-          "low": 1416.83,
-          "close": 1426.32,
-          "volume": 243811
-        },
-        {
-          "time": "2026-10-21",
-          "open": 1423.32,
-          "high": 1436.51,
-          "low": 1380.27,
-          "close": 1394.16,
-          "volume": 317688
-        },
-        {
-          "time": "2026-10-22",
-          "open": 1379.38,
-          "high": 1385.27,
-          "low": 1355.8,
-          "close": 1384.87,
-          "volume": 518585
-        },
-        {
-          "time": "2026-10-23",
-          "open": 1378.38,
-          "high": 1395.46,
-          "low": 1345.72,
-          "close": 1355.4,
-          "volume": 318950
-        },
-        {
-          "time": "2026-10-26",
-          "open": 1355.4,
-          "high": 1395.46,
-          "low": 1331.53,
-          "close": 1347.41,
-          "volume": 752007
-        },
-        {
-          "time": "2026-10-27",
-          "open": 1349.41,
-          "high": 1374.38,
-          "low": 1335.83,
-          "close": 1374.38,
-          "volume": 544479
-        },
-        {
-          "time": "2026-10-28",
-          "open": 1359.4,
-          "high": 1369.89,
-          "low": 1338.42,
-          "close": 1359.0,
-          "volume": 281594
-        },
-        {
-          "time": "2026-10-29",
-          "open": 1360.4,
-          "high": 1366.59,
-          "low": 1347.41,
-          "close": 1363.79,
-          "volume": 199010
-        },
-        {
-          "time": "2026-10-30",
-          "open": 1363.79,
-          "high": 1363.79,
-          "low": 1331.43,
-          "close": 1340.32,
-          "volume": 300895
-        },
-        {
-          "time": "2026-11-02",
-          "open": 1340.62,
-          "high": 1364.99,
-          "low": 1335.33,
-          "close": 1354.01,
-          "volume": 402628
-        },
-        {
-          "time": "2026-11-03",
-          "open": 1354.01,
-          "high": 1392.76,
-          "low": 1352.01,
-          "close": 1386.57,
-          "volume": 234427
-        },
-        {
-          "time": "2026-11-04",
-          "open": 1386.37,
-          "high": 1423.32,
-          "low": 1373.88,
-          "close": 1422.03,
-          "volume": 360190
-        },
-        {
-          "time": "2026-11-05",
-          "open": 1436.31,
-          "high": 1436.31,
-          "low": 1382.07,
-          "close": 1386.37,
-          "volume": 493779
-        },
-        {
-          "time": "2026-11-06",
-          "open": 1367.99,
-          "high": 1367.99,
-          "low": 1214.07,
-          "close": 1252.13,
-          "volume": 4860138
-        },
-        {
-          "time": "2026-11-09",
-          "open": 1260.12,
-          "high": 1291.48,
-          "low": 1250.83,
-          "close": 1271.3,
-          "volume": 984411
-        },
-        {
-          "time": "2026-11-11",
-          "open": 1283.49,
-          "high": 1284.29,
-          "low": 1266.11,
-          "close": 1274.5,
-          "volume": 683069
-        },
-        {
-          "time": "2026-11-12",
-          "open": 1278.99,
-          "high": 1301.47,
-          "low": 1270.8,
-          "close": 1273.5,
-          "volume": 638349
-        },
-        {
-          "time": "2026-11-13",
-          "open": 1275.0,
-          "high": 1280.0,
-          "low": 1254.0,
-          "close": 1254.0,
-          "volume": 460614
-        },
-        {
-          "time": "2026-11-16",
-          "open": 1259.0,
-          "high": 1261.1,
-          "low": 1248.1,
-          "close": 1257.0,
-          "volume": 248562
-        },
-        {
-          "time": "2026-11-17",
-          "open": 1260.1,
-          "high": 1267.5,
-          "low": 1241.9,
-          "close": 1242.6,
-          "volume": 318187
-        },
-        {
-          "time": "2026-11-18",
-          "open": 1241.4,
-          "high": 1243.7,
-          "low": 1230.0,
-          "close": 1230.3,
-          "volume": 253130
-        },
-        {
-          "time": "2026-11-19",
-          "open": 1236.0,
-          "high": 1254.4,
-          "low": 1228.0,
-          "close": 1254.4,
-          "volume": 306861
-        },
-        {
-          "time": "2026-11-20",
-          "open": 1248.0,
-          "high": 1252.6,
-          "low": 1236.5,
-          "close": 1252.6,
-          "volume": 359659
-        },
-        {
-          "time": "2026-11-23",
-          "open": 1255.0,
-          "high": 1255.6,
-          "low": 1225.0,
-          "close": 1225.0,
-          "volume": 321890
-        },
-        {
-          "time": "2026-11-25",
-          "open": 1237.0,
-          "high": 1252.5,
-          "low": 1226.7,
-          "close": 1246.2,
-          "volume": 366409
-        },
-        {
-          "time": "2026-11-26",
-          "open": 1248.0,
-          "high": 1287.4,
-          "low": 1246.0,
-          "close": 1258.3,
-          "volume": 594602
-        },
-        {
-          "time": "2026-11-27",
-          "open": 1260.0,
-          "high": 1274.8,
-          "low": 1258.0,
-          "close": 1262.5,
-          "volume": 293899
-        },
-        {
-          "time": "2026-11-30",
-          "open": 1266.2,
-          "high": 1280.8,
-          "low": 1262.7,
-          "close": 1278.4,
-          "volume": 404826
-        },
-        {
-          "time": "2026-12-01",
-          "open": 1278.4,
-          "high": 1279.4,
-          "low": 1250.0,
-          "close": 1257.7,
-          "volume": 477301
-        },
-        {
-          "time": "2026-12-02",
-          "open": 1262.0,
-          "high": 1262.0,
-          "low": 1246.1,
-          "close": 1255.1,
-          "volume": 495519
-        },
-        {
-          "time": "2026-12-03",
-          "open": 1254.5,
-          "high": 1276.3,
-          "low": 1253.4,
-          "close": 1262.0,
-          "volume": 348883
-        },
-        {
-          "time": "2026-12-04",
-          "open": 1260.0,
-          "high": 1260.0,
-          "low": 1222.6,
-          "close": 1226.0,
-          "volume": 677108
-        },
-        {
-          "time": "2026-12-07",
-          "open": 1226.9,
-          "high": 1227.9,
-          "low": 1215.8,
-          "close": 1227.2,
-          "volume": 269440
-        },
-        {
-          "time": "2026-12-09",
-          "open": 1242.3,
-          "high": 1251.5,
-          "low": 1229.2,
-          "close": 1245.4,
-          "volume": 179619
-        }
-      ],
-      "name": "Astral Ltd",
-      "sector": "Building Materials",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Plumbing & Pipes",
-      "current_price": 1245.4,
-      "prev_close": 1227.2,
-      "day_change_pct": 1.48,
-      "52w_high": 1763.84,
-      "52w_low": 1214.07,
-      "pct_from_52w_high": -29.39,
-      "pct_from_52w_low": 2.58,
-      "sma_20": 1252.7,
-      "sma_50": 1332.44,
-      "sma_200": 1473.26,
-      "rsi_14": 42.0,
-      "macd_val": -26.81,
-      "macd_signal": -30.18,
-      "macd_hist": 3.37,
-      "vol_surge_ratio": 0.41,
-      "pe_ratio": 58.91,
-      "forward_pe": 38.59,
-      "peg_ratio": 28.69,
-      "pb_ratio": 7.9,
-      "roe": 14.2,
-      "profit_margins": 7.9,
-      "operating_margins": 11.3,
-      "debt_to_equity": 0.08,
-      "debt_status": "Low Debt (Healthy)",
-      "rev_growth_yoy": 26.0,
-      "earnings_growth_yoy": -5.8,
-      "q_sales_growth": 26.0,
-      "q_pat_growth": -5.8,
-      "free_cash_flow": -383875008.0,
-      "target_mean_price": 1643.96,
-      "analyst_upside_pct": 32.0,
-      "recommendation_key": "None",
-      "dividend_yield": 33.0,
-      "promoter_holding": 54.4,
-      "institutional_holding": 29.5,
-      "public_holding": 16.1,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 1370.72,
-      "sell_trigger_level": 1211.64,
-      "dist_from_prev_close": 11.69,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+26.0%)",
-        "Healthy Low Debt (D/E 0.08)"
-      ],
-      "weaknesses": [
-        "Earnings De-growth YoY (-5.8%)",
-        "Trading Below 200-Day EMA Trendline"
-      ],
-      "fundamental_score": 22.0,
-      "technical_score": 12.0,
-      "composite_score": 46,
-      "long_term_signal": "HOLD",
-      "swing_signal": "NEUTRAL / WATCH",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1203.29,
-      "swing_target_1": 1303.89,
-      "swing_target_2": 1343.67,
-      "rationale": [
-        "YoY Revenue up 26.0%"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 33.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Distribution",
-      "wyckoff_event": "Range Cause Building (Absorption)",
-      "wyckoff_creek": 1370.72,
-      "wyckoff_ice": 1211.64,
-      "wyckoff_breakout": 1370.72,
-      "wyckoff_dist_to_breakout_pct": 10.06,
-      "wyckoff_stoploss": 1187.41,
-      "wyckoff_stoploss_pct": 4.66,
-      "wyckoff_target_1": 1529.8,
-      "wyckoff_target_2": 1688.88,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
-      "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b91211.64 (Ice) to \u20b91370.72 (Creek).",
-        "Consolidation inside 159.08 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -35828,33 +35240,33 @@ window.nifty250Data = {
           "open": 1967.2,
           "high": 1985.0,
           "low": 1893.0,
-          "close": 1903.0,
-          "volume": 1524533
+          "close": 1908.0,
+          "volume": 1635112
         }
       ],
       "name": "Bharat Forge Ltd",
       "sector": "Auto & Defense",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Forging & Defense Exports",
-      "current_price": 1903.0,
+      "current_price": 1908.0,
       "prev_close": 1967.2,
-      "day_change_pct": -3.26,
+      "day_change_pct": -3.01,
       "52w_high": 2295.0,
       "52w_low": 1341.89,
-      "pct_from_52w_high": -17.08,
-      "pct_from_52w_low": 41.81,
-      "sma_20": 1780.79,
-      "sma_50": 1799.92,
-      "sma_200": 1917.13,
-      "rsi_14": 60.4,
-      "macd_val": 26.77,
-      "macd_signal": 4.59,
-      "macd_hist": 22.19,
-      "vol_surge_ratio": 0.81,
-      "pe_ratio": 133.26,
-      "forward_pe": 41.93,
+      "pct_from_52w_high": -16.86,
+      "pct_from_52w_low": 42.19,
+      "sma_20": 1781.04,
+      "sma_50": 1800.02,
+      "sma_200": 1917.15,
+      "rsi_14": 61.0,
+      "macd_val": 27.17,
+      "macd_signal": 4.67,
+      "macd_hist": 22.5,
+      "vol_surge_ratio": 0.87,
+      "pe_ratio": 133.61,
+      "forward_pe": 42.19,
       "peg_ratio": 13.71,
-      "pb_ratio": 7.91,
+      "pb_ratio": 7.93,
       "roe": 6.7,
       "profit_margins": 3.7,
       "operating_margins": 10.7,
@@ -35866,7 +35278,7 @@ window.nifty250Data = {
       "q_pat_growth": -7.8,
       "free_cash_flow": -7801287680.0,
       "target_mean_price": 1936.0,
-      "analyst_upside_pct": 1.7,
+      "analyst_upside_pct": 1.5,
       "recommendation_key": "Hold",
       "dividend_yield": 46.0,
       "promoter_holding": 47.0,
@@ -35896,9 +35308,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1719.98,
-      "swing_target_1": 2157.19,
-      "swing_target_2": 2330.05,
+      "swing_stoploss": 1723.53,
+      "swing_target_1": 2164.21,
+      "swing_target_2": 2338.43,
       "rationale": [
         "YoY Revenue up 20.8%"
       ],
@@ -35912,15 +35324,592 @@ window.nifty250Data = {
       "wyckoff_creek": 2053.1,
       "wyckoff_ice": 1678.94,
       "wyckoff_breakout": 2053.1,
-      "wyckoff_dist_to_breakout_pct": 7.89,
+      "wyckoff_dist_to_breakout_pct": 7.6,
       "wyckoff_stoploss": 1645.36,
-      "wyckoff_stoploss_pct": 13.54,
+      "wyckoff_stoploss_pct": 13.77,
       "wyckoff_target_1": 2427.26,
       "wyckoff_target_2": 2801.42,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b91678.94 (Ice) to \u20b92053.1 (Creek).",
         "Consolidation inside 374.16 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "ASTRAL.NS",
+      "clean_symbol": "ASTRAL",
+      "candles": [
+        {
+          "time": "2026-09-09",
+          "open": 1491.04,
+          "high": 1505.23,
+          "low": 1463.88,
+          "close": 1473.06,
+          "volume": 769503
+        },
+        {
+          "time": "2026-09-10",
+          "open": 1466.47,
+          "high": 1473.07,
+          "low": 1449.99,
+          "close": 1457.28,
+          "volume": 914375
+        },
+        {
+          "time": "2026-09-11",
+          "open": 1450.29,
+          "high": 1454.29,
+          "low": 1400.85,
+          "close": 1409.74,
+          "volume": 872167
+        },
+        {
+          "time": "2026-09-15",
+          "open": 1408.34,
+          "high": 1412.44,
+          "low": 1371.19,
+          "close": 1377.98,
+          "volume": 609291
+        },
+        {
+          "time": "2026-09-16",
+          "open": 1374.38,
+          "high": 1386.67,
+          "low": 1356.0,
+          "close": 1380.87,
+          "volume": 523897
+        },
+        {
+          "time": "2026-09-17",
+          "open": 1368.49,
+          "high": 1399.35,
+          "low": 1353.41,
+          "close": 1397.25,
+          "volume": 473351
+        },
+        {
+          "time": "2026-09-18",
+          "open": 1398.35,
+          "high": 1426.02,
+          "low": 1395.86,
+          "close": 1426.02,
+          "volume": 1389183
+        },
+        {
+          "time": "2026-09-21",
+          "open": 1420.13,
+          "high": 1424.42,
+          "low": 1399.25,
+          "close": 1399.25,
+          "volume": 184200
+        },
+        {
+          "time": "2026-09-22",
+          "open": 1399.35,
+          "high": 1406.24,
+          "low": 1379.97,
+          "close": 1379.97,
+          "volume": 419577
+        },
+        {
+          "time": "2026-09-23",
+          "open": 1387.27,
+          "high": 1402.35,
+          "low": 1381.37,
+          "close": 1393.16,
+          "volume": 271088
+        },
+        {
+          "time": "2026-09-24",
+          "open": 1386.17,
+          "high": 1400.65,
+          "low": 1382.37,
+          "close": 1390.36,
+          "volume": 539189
+        },
+        {
+          "time": "2026-09-25",
+          "open": 1388.16,
+          "high": 1397.35,
+          "low": 1383.97,
+          "close": 1397.35,
+          "volume": 358868
+        },
+        {
+          "time": "2026-09-28",
+          "open": 1391.26,
+          "high": 1391.26,
+          "low": 1361.4,
+          "close": 1368.89,
+          "volume": 233641
+        },
+        {
+          "time": "2026-09-29",
+          "open": 1368.89,
+          "high": 1382.57,
+          "low": 1344.92,
+          "close": 1373.38,
+          "volume": 933913
+        },
+        {
+          "time": "2026-09-30",
+          "open": 1374.38,
+          "high": 1382.47,
+          "low": 1364.39,
+          "close": 1368.79,
+          "volume": 258131
+        },
+        {
+          "time": "2026-10-01",
+          "open": 1366.49,
+          "high": 1366.89,
+          "low": 1314.55,
+          "close": 1342.42,
+          "volume": 299231
+        },
+        {
+          "time": "2026-10-05",
+          "open": 1347.41,
+          "high": 1365.59,
+          "low": 1337.82,
+          "close": 1360.5,
+          "volume": 325806
+        },
+        {
+          "time": "2026-10-06",
+          "open": 1353.51,
+          "high": 1403.35,
+          "low": 1347.01,
+          "close": 1400.65,
+          "volume": 359782
+        },
+        {
+          "time": "2026-10-07",
+          "open": 1399.65,
+          "high": 1446.3,
+          "low": 1388.56,
+          "close": 1426.02,
+          "volume": 759824
+        },
+        {
+          "time": "2026-10-08",
+          "open": 1426.32,
+          "high": 1450.29,
+          "low": 1406.84,
+          "close": 1406.84,
+          "volume": 579289
+        },
+        {
+          "time": "2026-10-09",
+          "open": 1406.44,
+          "high": 1429.22,
+          "low": 1403.35,
+          "close": 1408.14,
+          "volume": 171437
+        },
+        {
+          "time": "2026-10-12",
+          "open": 1413.53,
+          "high": 1443.1,
+          "low": 1411.14,
+          "close": 1428.72,
+          "volume": 459978
+        },
+        {
+          "time": "2026-10-13",
+          "open": 1429.22,
+          "high": 1440.3,
+          "low": 1416.63,
+          "close": 1440.3,
+          "volume": 263841
+        },
+        {
+          "time": "2026-10-14",
+          "open": 1431.21,
+          "high": 1453.89,
+          "low": 1424.32,
+          "close": 1441.5,
+          "volume": 283864
+        },
+        {
+          "time": "2026-10-15",
+          "open": 1442.3,
+          "high": 1467.67,
+          "low": 1436.51,
+          "close": 1441.6,
+          "volume": 364134
+        },
+        {
+          "time": "2026-10-16",
+          "open": 1438.61,
+          "high": 1446.6,
+          "low": 1424.32,
+          "close": 1425.72,
+          "volume": 288583
+        },
+        {
+          "time": "2026-10-19",
+          "open": 1421.13,
+          "high": 1436.51,
+          "low": 1416.83,
+          "close": 1426.32,
+          "volume": 243811
+        },
+        {
+          "time": "2026-10-21",
+          "open": 1423.32,
+          "high": 1436.51,
+          "low": 1380.27,
+          "close": 1394.16,
+          "volume": 317688
+        },
+        {
+          "time": "2026-10-22",
+          "open": 1379.38,
+          "high": 1385.27,
+          "low": 1355.8,
+          "close": 1384.87,
+          "volume": 518585
+        },
+        {
+          "time": "2026-10-23",
+          "open": 1378.38,
+          "high": 1395.46,
+          "low": 1345.72,
+          "close": 1355.4,
+          "volume": 318950
+        },
+        {
+          "time": "2026-10-26",
+          "open": 1355.4,
+          "high": 1395.46,
+          "low": 1331.53,
+          "close": 1347.41,
+          "volume": 752007
+        },
+        {
+          "time": "2026-10-27",
+          "open": 1349.41,
+          "high": 1374.38,
+          "low": 1335.83,
+          "close": 1374.38,
+          "volume": 544479
+        },
+        {
+          "time": "2026-10-28",
+          "open": 1359.4,
+          "high": 1369.89,
+          "low": 1338.42,
+          "close": 1359.0,
+          "volume": 281594
+        },
+        {
+          "time": "2026-10-29",
+          "open": 1360.4,
+          "high": 1366.59,
+          "low": 1347.41,
+          "close": 1363.79,
+          "volume": 199010
+        },
+        {
+          "time": "2026-10-30",
+          "open": 1363.79,
+          "high": 1363.79,
+          "low": 1331.43,
+          "close": 1340.32,
+          "volume": 300895
+        },
+        {
+          "time": "2026-11-02",
+          "open": 1340.62,
+          "high": 1364.99,
+          "low": 1335.33,
+          "close": 1354.01,
+          "volume": 402628
+        },
+        {
+          "time": "2026-11-03",
+          "open": 1354.01,
+          "high": 1392.76,
+          "low": 1352.01,
+          "close": 1386.57,
+          "volume": 234427
+        },
+        {
+          "time": "2026-11-04",
+          "open": 1386.37,
+          "high": 1423.32,
+          "low": 1373.88,
+          "close": 1422.03,
+          "volume": 360190
+        },
+        {
+          "time": "2026-11-05",
+          "open": 1436.31,
+          "high": 1436.31,
+          "low": 1382.07,
+          "close": 1386.37,
+          "volume": 493779
+        },
+        {
+          "time": "2026-11-06",
+          "open": 1367.99,
+          "high": 1367.99,
+          "low": 1214.07,
+          "close": 1252.13,
+          "volume": 4860138
+        },
+        {
+          "time": "2026-11-09",
+          "open": 1260.12,
+          "high": 1291.48,
+          "low": 1250.83,
+          "close": 1271.3,
+          "volume": 984411
+        },
+        {
+          "time": "2026-11-11",
+          "open": 1283.49,
+          "high": 1284.29,
+          "low": 1266.11,
+          "close": 1274.5,
+          "volume": 683069
+        },
+        {
+          "time": "2026-11-12",
+          "open": 1278.99,
+          "high": 1301.47,
+          "low": 1270.8,
+          "close": 1273.5,
+          "volume": 638349
+        },
+        {
+          "time": "2026-11-13",
+          "open": 1275.0,
+          "high": 1280.0,
+          "low": 1254.0,
+          "close": 1254.0,
+          "volume": 460614
+        },
+        {
+          "time": "2026-11-16",
+          "open": 1259.0,
+          "high": 1261.1,
+          "low": 1248.1,
+          "close": 1257.0,
+          "volume": 248562
+        },
+        {
+          "time": "2026-11-17",
+          "open": 1260.1,
+          "high": 1267.5,
+          "low": 1241.9,
+          "close": 1242.6,
+          "volume": 318187
+        },
+        {
+          "time": "2026-11-18",
+          "open": 1241.4,
+          "high": 1243.7,
+          "low": 1230.0,
+          "close": 1230.3,
+          "volume": 253130
+        },
+        {
+          "time": "2026-11-19",
+          "open": 1236.0,
+          "high": 1254.4,
+          "low": 1228.0,
+          "close": 1254.4,
+          "volume": 306861
+        },
+        {
+          "time": "2026-11-20",
+          "open": 1248.0,
+          "high": 1252.6,
+          "low": 1236.5,
+          "close": 1252.6,
+          "volume": 359659
+        },
+        {
+          "time": "2026-11-23",
+          "open": 1255.0,
+          "high": 1255.6,
+          "low": 1225.0,
+          "close": 1225.0,
+          "volume": 321890
+        },
+        {
+          "time": "2026-11-25",
+          "open": 1237.0,
+          "high": 1252.5,
+          "low": 1226.7,
+          "close": 1246.2,
+          "volume": 366409
+        },
+        {
+          "time": "2026-11-26",
+          "open": 1248.0,
+          "high": 1287.4,
+          "low": 1246.0,
+          "close": 1258.3,
+          "volume": 594602
+        },
+        {
+          "time": "2026-11-27",
+          "open": 1260.0,
+          "high": 1274.8,
+          "low": 1258.0,
+          "close": 1262.5,
+          "volume": 293899
+        },
+        {
+          "time": "2026-11-30",
+          "open": 1266.2,
+          "high": 1280.8,
+          "low": 1262.7,
+          "close": 1278.4,
+          "volume": 404826
+        },
+        {
+          "time": "2026-12-01",
+          "open": 1278.4,
+          "high": 1279.4,
+          "low": 1250.0,
+          "close": 1257.7,
+          "volume": 477301
+        },
+        {
+          "time": "2026-12-02",
+          "open": 1262.0,
+          "high": 1262.0,
+          "low": 1246.1,
+          "close": 1255.1,
+          "volume": 495519
+        },
+        {
+          "time": "2026-12-03",
+          "open": 1254.5,
+          "high": 1276.3,
+          "low": 1253.4,
+          "close": 1262.0,
+          "volume": 348883
+        },
+        {
+          "time": "2026-12-04",
+          "open": 1260.0,
+          "high": 1260.0,
+          "low": 1222.6,
+          "close": 1226.0,
+          "volume": 677108
+        },
+        {
+          "time": "2026-12-07",
+          "open": 1226.9,
+          "high": 1227.9,
+          "low": 1215.8,
+          "close": 1227.2,
+          "volume": 269440
+        },
+        {
+          "time": "2026-12-09",
+          "open": 1242.3,
+          "high": 1251.5,
+          "low": 1229.2,
+          "close": 1243.4,
+          "volume": 182473
+        }
+      ],
+      "name": "Astral Ltd",
+      "sector": "Building Materials",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Plumbing & Pipes",
+      "current_price": 1243.4,
+      "prev_close": 1227.2,
+      "day_change_pct": 1.32,
+      "52w_high": 1763.84,
+      "52w_low": 1214.07,
+      "pct_from_52w_high": -29.51,
+      "pct_from_52w_low": 2.42,
+      "sma_20": 1252.6,
+      "sma_50": 1332.4,
+      "sma_200": 1473.25,
+      "rsi_14": 41.5,
+      "macd_val": -26.97,
+      "macd_signal": -30.21,
+      "macd_hist": 3.24,
+      "vol_surge_ratio": 0.42,
+      "pe_ratio": 58.82,
+      "forward_pe": 38.53,
+      "peg_ratio": 28.69,
+      "pb_ratio": 7.89,
+      "roe": 14.2,
+      "profit_margins": 7.9,
+      "operating_margins": 11.3,
+      "debt_to_equity": 0.08,
+      "debt_status": "Low Debt (Healthy)",
+      "rev_growth_yoy": 26.0,
+      "earnings_growth_yoy": -5.8,
+      "q_sales_growth": 26.0,
+      "q_pat_growth": -5.8,
+      "free_cash_flow": -383875008.0,
+      "target_mean_price": 1643.96,
+      "analyst_upside_pct": 32.2,
+      "recommendation_key": "None",
+      "dividend_yield": 33.0,
+      "promoter_holding": 54.4,
+      "institutional_holding": 29.5,
+      "public_holding": 16.1,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 1370.72,
+      "sell_trigger_level": 1211.64,
+      "dist_from_prev_close": 11.69,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+26.0%)",
+        "Healthy Low Debt (D/E 0.08)"
+      ],
+      "weaknesses": [
+        "Earnings De-growth YoY (-5.8%)",
+        "Trading Below 200-Day EMA Trendline"
+      ],
+      "fundamental_score": 22.0,
+      "technical_score": 12.0,
+      "composite_score": 46,
+      "long_term_signal": "HOLD",
+      "swing_signal": "NEUTRAL / WATCH",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 1201.18,
+      "swing_target_1": 1302.04,
+      "swing_target_2": 1341.91,
+      "rationale": [
+        "YoY Revenue up 26.0%"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 33.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase B",
+      "wyckoff_structure": "Distribution",
+      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_creek": 1370.72,
+      "wyckoff_ice": 1211.64,
+      "wyckoff_breakout": 1370.72,
+      "wyckoff_dist_to_breakout_pct": 10.24,
+      "wyckoff_stoploss": 1187.41,
+      "wyckoff_stoploss_pct": 4.5,
+      "wyckoff_target_1": 1529.8,
+      "wyckoff_target_2": 1688.88,
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_rationale": [
+        "Phase B Cause Building inside Trading Range: \u20b91211.64 (Ice) to \u20b91370.72 (Creek).",
+        "Consolidation inside 159.08 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -36405,33 +36394,33 @@ window.nifty250Data = {
           "open": 2567.3,
           "high": 2586.5,
           "low": 2544.0,
-          "close": 2546.7,
-          "volume": 19318
+          "close": 2544.7,
+          "volume": 20312
         }
       ],
       "name": "Escorts Kubota Ltd",
       "sector": "Agri Machinery",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Tractor Demand",
-      "current_price": 2546.7,
+      "current_price": 2544.7,
       "prev_close": 2554.3,
-      "day_change_pct": -0.3,
+      "day_change_pct": -0.38,
       "52w_high": 3923.39,
       "52w_low": 2361.0,
-      "pct_from_52w_high": -35.09,
-      "pct_from_52w_low": 7.87,
-      "sma_20": 2505.41,
-      "sma_50": 2602.2,
-      "sma_200": 2920.79,
-      "rsi_14": 48.8,
-      "macd_val": 6.24,
-      "macd_signal": -11.11,
-      "macd_hist": 17.35,
-      "vol_surge_ratio": 0.14,
-      "pe_ratio": 21.31,
-      "forward_pe": 19.57,
+      "pct_from_52w_high": -35.14,
+      "pct_from_52w_low": 7.78,
+      "sma_20": 2505.31,
+      "sma_50": 2602.16,
+      "sma_200": 2920.78,
+      "rsi_14": 48.7,
+      "macd_val": 6.08,
+      "macd_signal": -11.14,
+      "macd_hist": 17.22,
+      "vol_surge_ratio": 0.15,
+      "pe_ratio": 21.3,
+      "forward_pe": 19.55,
       "peg_ratio": 3.99,
-      "pb_ratio": 2.22,
+      "pb_ratio": 2.21,
       "roe": 10.7,
       "profit_margins": 10.4,
       "operating_margins": 9.4,
@@ -36443,7 +36432,7 @@ window.nifty250Data = {
       "q_pat_growth": -21.3,
       "free_cash_flow": 3545487616.0,
       "target_mean_price": 2766.21,
-      "analyst_upside_pct": 8.6,
+      "analyst_upside_pct": 8.7,
       "recommendation_key": "Hold",
       "dividend_yield": 129.0,
       "promoter_holding": 74.7,
@@ -36473,9 +36462,9 @@ window.nifty250Data = {
       "long_term_signal": "HOLD",
       "swing_signal": "MOMENTUM BUY",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2267.61,
-      "swing_target_1": 2934.33,
-      "swing_target_2": 3197.91,
+      "swing_stoploss": 2265.61,
+      "swing_target_1": 2932.32,
+      "swing_target_2": 3195.9,
       "rationale": [
         "YoY Revenue up 16.2%"
       ],
@@ -36489,9 +36478,9 @@ window.nifty250Data = {
       "wyckoff_creek": 2799.19,
       "wyckoff_ice": 2356.28,
       "wyckoff_breakout": 2799.19,
-      "wyckoff_dist_to_breakout_pct": 9.91,
+      "wyckoff_dist_to_breakout_pct": 10.0,
       "wyckoff_stoploss": 2309.15,
-      "wyckoff_stoploss_pct": 9.33,
+      "wyckoff_stoploss_pct": 9.26,
       "wyckoff_target_1": 3242.1,
       "wyckoff_target_2": 3685.01,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -36982,31 +36971,31 @@ window.nifty250Data = {
           "open": 34.55,
           "high": 35.0,
           "low": 34.5,
-          "close": 34.74,
-          "volume": 29767816
+          "close": 34.72,
+          "volume": 30022928
         }
       ],
       "name": "Suzlon Energy Ltd",
       "sector": "Renewable Energy",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Wind Turnaround",
-      "current_price": 34.74,
+      "current_price": 34.72,
       "prev_close": 34.88,
-      "day_change_pct": -0.4,
+      "day_change_pct": -0.46,
       "52w_high": 60.45,
       "52w_low": 33.15,
-      "pct_from_52w_high": -42.53,
-      "pct_from_52w_low": 4.8,
-      "sma_20": 36.48,
+      "pct_from_52w_high": -42.56,
+      "pct_from_52w_low": 4.74,
+      "sma_20": 36.47,
       "sma_50": 37.69,
       "sma_200": 46.36,
-      "rsi_14": 33.7,
+      "rsi_14": 33.6,
       "macd_val": -0.9,
       "macd_signal": -0.81,
       "macd_hist": -0.09,
-      "vol_surge_ratio": 0.65,
-      "pe_ratio": 21.18,
-      "forward_pe": 17.05,
+      "vol_surge_ratio": 0.66,
+      "pe_ratio": 21.17,
+      "forward_pe": 17.04,
       "peg_ratio": 0.54,
       "pb_ratio": 4.59,
       "roe": 24.9,
@@ -37020,7 +37009,7 @@ window.nifty250Data = {
       "q_pat_growth": -68.8,
       "free_cash_flow": -3417187584.0,
       "target_mean_price": 54.58,
-      "analyst_upside_pct": 57.1,
+      "analyst_upside_pct": 57.2,
       "recommendation_key": "Strong Buy",
       "dividend_yield": 0.0,
       "promoter_holding": 17.6,
@@ -37044,7 +37033,7 @@ window.nifty250Data = {
       "weaknesses": [
         "Earnings De-growth YoY (-68.8%)",
         "Trading Below 200-Day EMA Trendline",
-        "RSI Weak Momentum (33.7)"
+        "RSI Weak Momentum (33.6)"
       ],
       "fundamental_score": 25.0,
       "technical_score": 4.0,
@@ -37052,8 +37041,8 @@ window.nifty250Data = {
       "long_term_signal": "REDUCE",
       "swing_signal": "STOPLOSS / SELL",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 32.73,
-      "swing_target_1": 37.54,
+      "swing_stoploss": 32.7,
+      "swing_target_1": 37.53,
       "swing_target_2": 39.44,
       "rationale": [
         "YoY Revenue up 26.0%"
@@ -37064,17 +37053,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 39.67,
-      "wyckoff_ice": 34.05,
+      "wyckoff_ice": 34.03,
       "wyckoff_breakout": 39.67,
-      "wyckoff_dist_to_breakout_pct": 14.19,
-      "wyckoff_stoploss": 33.37,
-      "wyckoff_stoploss_pct": 3.94,
-      "wyckoff_target_1": 45.29,
-      "wyckoff_target_2": 50.91,
+      "wyckoff_dist_to_breakout_pct": 14.26,
+      "wyckoff_stoploss": 33.35,
+      "wyckoff_stoploss_pct": 3.95,
+      "wyckoff_target_1": 45.31,
+      "wyckoff_target_2": 50.95,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b934.05 (Ice) to \u20b939.67 (Creek).",
-        "Consolidation inside 5.62 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b934.03 (Ice) to \u20b939.67 (Creek).",
+        "Consolidation inside 5.64 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -37559,30 +37548,30 @@ window.nifty250Data = {
           "open": 463.5,
           "high": 464.15,
           "low": 451.6,
-          "close": 452.95,
-          "volume": 308216
+          "close": 452.9,
+          "volume": 336313
         }
       ],
       "name": "Syngene International",
       "sector": "Biotech R&D",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Contract Research (CRO)",
-      "current_price": 452.95,
+      "current_price": 452.9,
       "prev_close": 467.0,
-      "day_change_pct": -3.01,
+      "day_change_pct": -3.02,
       "52w_high": 677.03,
       "52w_low": 344.45,
       "pct_from_52w_high": -33.1,
-      "pct_from_52w_low": 31.5,
+      "pct_from_52w_low": 31.48,
       "sma_20": 446.59,
       "sma_50": 407.34,
       "sma_200": 417.87,
-      "rsi_14": 58.3,
+      "rsi_14": 58.2,
       "macd_val": 12.93,
       "macd_signal": 13.9,
-      "macd_hist": -0.96,
-      "vol_surge_ratio": 0.35,
-      "pe_ratio": 98.04,
+      "macd_hist": -0.97,
+      "vol_surge_ratio": 0.38,
+      "pe_ratio": 98.03,
       "forward_pe": 44.36,
       "peg_ratio": 18.39,
       "pb_ratio": 3.75,
@@ -37628,9 +37617,9 @@ window.nifty250Data = {
       "long_term_signal": "REDUCE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 432.52,
-      "swing_target_1": 481.32,
-      "swing_target_2": 500.61,
+      "swing_stoploss": 432.48,
+      "swing_target_1": 481.26,
+      "swing_target_2": 500.55,
       "rationale": [
         "Above 200-day EMA long-term uptrend"
       ],
@@ -37644,9 +37633,9 @@ window.nifty250Data = {
       "wyckoff_creek": 471.29,
       "wyckoff_ice": 407.33,
       "wyckoff_breakout": 471.29,
-      "wyckoff_dist_to_breakout_pct": 4.05,
+      "wyckoff_dist_to_breakout_pct": 4.06,
       "wyckoff_stoploss": 399.18,
-      "wyckoff_stoploss_pct": 11.87,
+      "wyckoff_stoploss_pct": 11.86,
       "wyckoff_target_1": 535.25,
       "wyckoff_target_2": 599.21,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -38137,33 +38126,33 @@ window.nifty250Data = {
           "open": 161.88,
           "high": 162.8,
           "low": 161.03,
-          "close": 161.26,
-          "volume": 2932375
+          "close": 161.39,
+          "volume": 3002420
         }
       ],
       "name": "Steel Authority of India",
       "sector": "Steel & Mining",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 PSU Steel",
-      "current_price": 161.26,
+      "current_price": 161.39,
       "prev_close": 161.55,
-      "day_change_pct": -0.18,
+      "day_change_pct": -0.1,
       "52w_high": 206.99,
       "52w_low": 122.4,
-      "pct_from_52w_high": -22.09,
-      "pct_from_52w_low": 31.75,
+      "pct_from_52w_high": -22.03,
+      "pct_from_52w_low": 31.85,
       "sma_20": 164.95,
       "sma_50": 168.71,
       "sma_200": 171.14,
-      "rsi_14": 43.2,
-      "macd_val": -2.45,
+      "rsi_14": 43.4,
+      "macd_val": -2.44,
       "macd_signal": -2.44,
-      "macd_hist": -0.01,
-      "vol_surge_ratio": 0.24,
-      "pe_ratio": 11.88,
+      "macd_hist": 0.0,
+      "vol_surge_ratio": 0.25,
+      "pe_ratio": 11.89,
       "forward_pe": 9.29,
       "peg_ratio": 1.09,
-      "pb_ratio": 1.06,
+      "pb_ratio": 1.07,
       "roe": 9.3,
       "profit_margins": 4.8,
       "operating_margins": 8.1,
@@ -38175,7 +38164,7 @@ window.nifty250Data = {
       "q_pat_growth": 319.8,
       "free_cash_flow": 71540162560.0,
       "target_mean_price": 183.96,
-      "analyst_upside_pct": 14.1,
+      "analyst_upside_pct": 14.0,
       "recommendation_key": "None",
       "dividend_yield": 145.0,
       "promoter_holding": 65.1,
@@ -38205,9 +38194,9 @@ window.nifty250Data = {
       "long_term_signal": "REDUCE",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 157.26,
-      "swing_target_1": 166.82,
-      "swing_target_2": 170.6,
+      "swing_stoploss": 157.4,
+      "swing_target_1": 166.94,
+      "swing_target_2": 170.71,
       "rationale": [
         "YoY Revenue up 19.8%",
         "YoY Profit up 319.8%"
@@ -38222,593 +38211,15 @@ window.nifty250Data = {
       "wyckoff_creek": 181.56,
       "wyckoff_ice": 156.45,
       "wyckoff_breakout": 181.56,
-      "wyckoff_dist_to_breakout_pct": 12.59,
+      "wyckoff_dist_to_breakout_pct": 12.5,
       "wyckoff_stoploss": 153.32,
-      "wyckoff_stoploss_pct": 4.92,
+      "wyckoff_stoploss_pct": 5.0,
       "wyckoff_target_1": 206.67,
       "wyckoff_target_2": 231.78,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b9156.45 (Ice) to \u20b9181.56 (Creek).",
         "Consolidation inside 25.11 pts horizontal range.",
-        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
-      ]
-    },
-    {
-      "symbol": "TORNTPOWER.NS",
-      "clean_symbol": "TORNTPOWER",
-      "candles": [
-        {
-          "time": "2026-09-10",
-          "open": 1305.7,
-          "high": 1309.3,
-          "low": 1287.8,
-          "close": 1296.3,
-          "volume": 110609
-        },
-        {
-          "time": "2026-09-11",
-          "open": 1281.7,
-          "high": 1300.4,
-          "low": 1278.3,
-          "close": 1297.6,
-          "volume": 194814
-        },
-        {
-          "time": "2026-09-15",
-          "open": 1325.0,
-          "high": 1326.9,
-          "low": 1291.5,
-          "close": 1300.9,
-          "volume": 436537
-        },
-        {
-          "time": "2026-09-16",
-          "open": 1294.2,
-          "high": 1309.3,
-          "low": 1267.4,
-          "close": 1295.3,
-          "volume": 389154
-        },
-        {
-          "time": "2026-09-17",
-          "open": 1300.0,
-          "high": 1310.6,
-          "low": 1271.0,
-          "close": 1276.4,
-          "volume": 154452
-        },
-        {
-          "time": "2026-09-18",
-          "open": 1277.0,
-          "high": 1285.7,
-          "low": 1232.0,
-          "close": 1258.8,
-          "volume": 462594
-        },
-        {
-          "time": "2026-09-21",
-          "open": 1250.0,
-          "high": 1269.8,
-          "low": 1250.0,
-          "close": 1262.0,
-          "volume": 121302
-        },
-        {
-          "time": "2026-09-22",
-          "open": 1261.0,
-          "high": 1268.4,
-          "low": 1242.0,
-          "close": 1246.3,
-          "volume": 126940
-        },
-        {
-          "time": "2026-09-23",
-          "open": 1247.1,
-          "high": 1268.0,
-          "low": 1247.1,
-          "close": 1259.4,
-          "volume": 156538
-        },
-        {
-          "time": "2026-09-24",
-          "open": 1238.0,
-          "high": 1254.0,
-          "low": 1235.1,
-          "close": 1244.2,
-          "volume": 67834
-        },
-        {
-          "time": "2026-09-25",
-          "open": 1244.0,
-          "high": 1264.9,
-          "low": 1233.8,
-          "close": 1254.6,
-          "volume": 120680
-        },
-        {
-          "time": "2026-09-28",
-          "open": 1255.9,
-          "high": 1256.0,
-          "low": 1234.6,
-          "close": 1237.2,
-          "volume": 87994
-        },
-        {
-          "time": "2026-09-29",
-          "open": 1237.3,
-          "high": 1243.9,
-          "low": 1211.5,
-          "close": 1220.2,
-          "volume": 224598
-        },
-        {
-          "time": "2026-09-30",
-          "open": 1230.0,
-          "high": 1256.4,
-          "low": 1230.0,
-          "close": 1245.9,
-          "volume": 187402
-        },
-        {
-          "time": "2026-10-01",
-          "open": 1237.8,
-          "high": 1249.0,
-          "low": 1212.0,
-          "close": 1242.9,
-          "volume": 156392
-        },
-        {
-          "time": "2026-10-05",
-          "open": 1245.4,
-          "high": 1249.1,
-          "low": 1226.0,
-          "close": 1234.2,
-          "volume": 191786
-        },
-        {
-          "time": "2026-10-06",
-          "open": 1234.6,
-          "high": 1240.1,
-          "low": 1220.5,
-          "close": 1234.9,
-          "volume": 206066
-        },
-        {
-          "time": "2026-10-07",
-          "open": 1238.9,
-          "high": 1247.8,
-          "low": 1223.2,
-          "close": 1236.5,
-          "volume": 175635
-        },
-        {
-          "time": "2026-10-08",
-          "open": 1231.4,
-          "high": 1232.7,
-          "low": 1195.0,
-          "close": 1214.6,
-          "volume": 386016
-        },
-        {
-          "time": "2026-10-09",
-          "open": 1220.0,
-          "high": 1220.1,
-          "low": 1178.5,
-          "close": 1188.6,
-          "volume": 380383
-        },
-        {
-          "time": "2026-10-12",
-          "open": 1196.1,
-          "high": 1203.8,
-          "low": 1165.0,
-          "close": 1174.4,
-          "volume": 388539
-        },
-        {
-          "time": "2026-10-13",
-          "open": 1174.4,
-          "high": 1193.2,
-          "low": 1169.9,
-          "close": 1189.3,
-          "volume": 459497
-        },
-        {
-          "time": "2026-10-14",
-          "open": 1190.1,
-          "high": 1249.3,
-          "low": 1190.1,
-          "close": 1240.3,
-          "volume": 652080
-        },
-        {
-          "time": "2026-10-15",
-          "open": 1240.3,
-          "high": 1260.0,
-          "low": 1225.9,
-          "close": 1238.6,
-          "volume": 186145
-        },
-        {
-          "time": "2026-10-16",
-          "open": 1239.0,
-          "high": 1240.0,
-          "low": 1220.0,
-          "close": 1226.3,
-          "volume": 142333
-        },
-        {
-          "time": "2026-10-19",
-          "open": 1225.0,
-          "high": 1227.0,
-          "low": 1202.0,
-          "close": 1210.0,
-          "volume": 118498
-        },
-        {
-          "time": "2026-10-21",
-          "open": 1206.0,
-          "high": 1209.5,
-          "low": 1173.1,
-          "close": 1181.9,
-          "volume": 198504
-        },
-        {
-          "time": "2026-10-22",
-          "open": 1175.0,
-          "high": 1215.8,
-          "low": 1166.0,
-          "close": 1204.0,
-          "volume": 220573
-        },
-        {
-          "time": "2026-10-23",
-          "open": 1195.0,
-          "high": 1195.0,
-          "low": 1150.0,
-          "close": 1169.0,
-          "volume": 244368
-        },
-        {
-          "time": "2026-10-26",
-          "open": 1168.0,
-          "high": 1189.0,
-          "low": 1147.5,
-          "close": 1157.6,
-          "volume": 173293
-        },
-        {
-          "time": "2026-10-27",
-          "open": 1160.3,
-          "high": 1184.8,
-          "low": 1158.1,
-          "close": 1179.7,
-          "volume": 136183
-        },
-        {
-          "time": "2026-10-28",
-          "open": 1173.0,
-          "high": 1178.4,
-          "low": 1157.8,
-          "close": 1160.0,
-          "volume": 74224
-        },
-        {
-          "time": "2026-10-29",
-          "open": 1157.0,
-          "high": 1194.0,
-          "low": 1151.9,
-          "close": 1177.4,
-          "volume": 236860
-        },
-        {
-          "time": "2026-10-30",
-          "open": 1184.4,
-          "high": 1187.9,
-          "low": 1151.0,
-          "close": 1172.9,
-          "volume": 221430
-        },
-        {
-          "time": "2026-11-02",
-          "open": 1184.4,
-          "high": 1241.7,
-          "low": 1172.0,
-          "close": 1218.7,
-          "volume": 373744
-        },
-        {
-          "time": "2026-11-03",
-          "open": 1230.7,
-          "high": 1237.9,
-          "low": 1195.8,
-          "close": 1203.3,
-          "volume": 147432
-        },
-        {
-          "time": "2026-11-04",
-          "open": 1205.0,
-          "high": 1240.0,
-          "low": 1195.0,
-          "close": 1234.4,
-          "volume": 235078
-        },
-        {
-          "time": "2026-11-05",
-          "open": 1255.0,
-          "high": 1271.0,
-          "low": 1243.4,
-          "close": 1265.4,
-          "volume": 323377
-        },
-        {
-          "time": "2026-11-06",
-          "open": 1259.9,
-          "high": 1274.2,
-          "low": 1243.8,
-          "close": 1271.1,
-          "volume": 176767
-        },
-        {
-          "time": "2026-11-09",
-          "open": 1274.2,
-          "high": 1283.0,
-          "low": 1229.0,
-          "close": 1236.0,
-          "volume": 268817
-        },
-        {
-          "time": "2026-11-11",
-          "open": 1237.6,
-          "high": 1268.7,
-          "low": 1232.4,
-          "close": 1236.4,
-          "volume": 204734
-        },
-        {
-          "time": "2026-11-12",
-          "open": 1243.0,
-          "high": 1243.7,
-          "low": 1225.8,
-          "close": 1230.1,
-          "volume": 152108
-        },
-        {
-          "time": "2026-11-13",
-          "open": 1230.1,
-          "high": 1237.0,
-          "low": 1218.0,
-          "close": 1221.0,
-          "volume": 86969
-        },
-        {
-          "time": "2026-11-16",
-          "open": 1220.5,
-          "high": 1239.9,
-          "low": 1219.4,
-          "close": 1224.7,
-          "volume": 129065
-        },
-        {
-          "time": "2026-11-17",
-          "open": 1229.0,
-          "high": 1233.5,
-          "low": 1206.0,
-          "close": 1216.0,
-          "volume": 291714
-        },
-        {
-          "time": "2026-11-18",
-          "open": 1213.5,
-          "high": 1222.1,
-          "low": 1205.0,
-          "close": 1211.8,
-          "volume": 712724
-        },
-        {
-          "time": "2026-11-19",
-          "open": 1212.0,
-          "high": 1236.9,
-          "low": 1206.1,
-          "close": 1234.1,
-          "volume": 129070
-        },
-        {
-          "time": "2026-11-20",
-          "open": 1230.1,
-          "high": 1239.9,
-          "low": 1220.6,
-          "close": 1225.4,
-          "volume": 212849
-        },
-        {
-          "time": "2026-11-23",
-          "open": 1226.5,
-          "high": 1235.4,
-          "low": 1193.0,
-          "close": 1198.4,
-          "volume": 217287
-        },
-        {
-          "time": "2026-11-25",
-          "open": 1208.0,
-          "high": 1231.9,
-          "low": 1156.1,
-          "close": 1162.8,
-          "volume": 783447
-        },
-        {
-          "time": "2026-11-26",
-          "open": 1174.7,
-          "high": 1192.2,
-          "low": 1149.5,
-          "close": 1151.4,
-          "volume": 243889
-        },
-        {
-          "time": "2026-11-27",
-          "open": 1156.8,
-          "high": 1160.1,
-          "low": 1149.0,
-          "close": 1152.2,
-          "volume": 195007
-        },
-        {
-          "time": "2026-11-30",
-          "open": 1159.5,
-          "high": 1178.1,
-          "low": 1154.2,
-          "close": 1172.1,
-          "volume": 365597
-        },
-        {
-          "time": "2026-12-01",
-          "open": 1180.0,
-          "high": 1188.6,
-          "low": 1169.0,
-          "close": 1181.7,
-          "volume": 233748
-        },
-        {
-          "time": "2026-12-02",
-          "open": 1181.7,
-          "high": 1189.4,
-          "low": 1169.2,
-          "close": 1181.2,
-          "volume": 104005
-        },
-        {
-          "time": "2026-12-03",
-          "open": 1185.0,
-          "high": 1186.0,
-          "low": 1167.1,
-          "close": 1172.9,
-          "volume": 176869
-        },
-        {
-          "time": "2026-12-04",
-          "open": 1169.0,
-          "high": 1174.1,
-          "low": 1164.3,
-          "close": 1166.4,
-          "volume": 69808
-        },
-        {
-          "time": "2026-12-07",
-          "open": 1166.4,
-          "high": 1174.3,
-          "low": 1160.8,
-          "close": 1171.3,
-          "volume": 103701
-        },
-        {
-          "time": "2026-12-08",
-          "open": 1183.0,
-          "high": 1204.9,
-          "low": 1169.0,
-          "close": 1194.6,
-          "volume": 269287
-        },
-        {
-          "time": "2026-12-09",
-          "open": 1198.0,
-          "high": 1203.6,
-          "low": 1175.5,
-          "close": 1178.3,
-          "volume": 71852
-        }
-      ],
-      "name": "Torrent Power Ltd",
-      "sector": "Power Utilities",
-      "cap_type": "Mid Cap",
-      "tracking_notes": "Nifty 250 Power Distribution",
-      "current_price": 1178.3,
-      "prev_close": 1194.6,
-      "day_change_pct": -1.36,
-      "52w_high": 1817.8,
-      "52w_low": 1147.5,
-      "pct_from_52w_high": -35.18,
-      "pct_from_52w_low": 2.68,
-      "sma_20": 1194.14,
-      "sma_50": 1206.05,
-      "sma_200": 1372.67,
-      "rsi_14": 45.6,
-      "macd_val": -11.18,
-      "macd_signal": -11.35,
-      "macd_hist": 0.17,
-      "vol_surge_ratio": 0.3,
-      "pe_ratio": 24.06,
-      "forward_pe": 19.64,
-      "peg_ratio": 1.98,
-      "pb_ratio": 2.82,
-      "roe": 12.1,
-      "profit_margins": 7.8,
-      "operating_margins": 13.9,
-      "debt_to_equity": 1.08,
-      "debt_status": "High Debt Warning",
-      "rev_growth_yoy": 24.4,
-      "earnings_growth_yoy": 13.4,
-      "q_sales_growth": 24.4,
-      "q_pat_growth": 13.4,
-      "free_cash_flow": -58414014464.0,
-      "target_mean_price": 1453.42,
-      "analyst_upside_pct": 23.3,
-      "recommendation_key": "None",
-      "dividend_yield": 171.0,
-      "promoter_holding": 62.3,
-      "institutional_holding": 29.4,
-      "public_holding": 8.3,
-      "pledged_pct": 0.0,
-      "is_20d_high_breakout": 0,
-      "is_20d_low_breakdown": 0,
-      "is_52w_high_breakout": 0,
-      "is_52w_low_breakdown": 0,
-      "buy_trigger_level": 1285.57,
-      "sell_trigger_level": 1146.7,
-      "dist_from_prev_close": 7.62,
-      "is_breakout_done_today": 0,
-      "upcoming_event_str": "None",
-      "strengths": [
-        "Strong YoY Sales Growth (+24.4%)"
-      ],
-      "weaknesses": [
-        "High Debt Burden (D/E 1.08)",
-        "Trading Below 200-Day EMA Trendline"
-      ],
-      "fundamental_score": 13.0,
-      "technical_score": 12.0,
-      "composite_score": 40,
-      "long_term_signal": "REDUCE",
-      "swing_signal": "NEUTRAL / WATCH",
-      "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1114.69,
-      "swing_target_1": 1266.64,
-      "swing_target_2": 1326.72,
-      "rationale": [
-        "YoY Revenue up 24.4%",
-        "YoY Profit up 13.4%",
-        "Warning: High debt level"
-      ],
-      "corporate_actions": [
-        "Attractive Dividend Yield: 171.00%"
-      ],
-      "events": null,
-      "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Distribution",
-      "wyckoff_event": "Range Cause Building (Absorption)",
-      "wyckoff_creek": 1285.57,
-      "wyckoff_ice": 1146.7,
-      "wyckoff_breakout": 1285.57,
-      "wyckoff_dist_to_breakout_pct": 9.1,
-      "wyckoff_stoploss": 1123.77,
-      "wyckoff_stoploss_pct": 4.63,
-      "wyckoff_target_1": 1424.44,
-      "wyckoff_target_2": 1563.31,
-      "wyckoff_signal": "CAUSE BUILDING WATCH",
-      "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b91146.7 (Ice) to \u20b91285.57 (Creek).",
-        "Consolidation inside 138.87 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -39293,33 +38704,33 @@ window.nifty250Data = {
           "open": 1791.0,
           "high": 1793.7,
           "low": 1751.7,
-          "close": 1765.7,
-          "volume": 143215
+          "close": 1763.1,
+          "volume": 150959
         }
       ],
       "name": "Prestige Estates Projects",
       "sector": "Real Estate",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 South India Presales",
-      "current_price": 1765.7,
+      "current_price": 1763.1,
       "prev_close": 1752.8,
-      "day_change_pct": 0.74,
+      "day_change_pct": 0.59,
       "52w_high": 1891.9,
       "52w_low": 1088.63,
-      "pct_from_52w_high": -6.67,
-      "pct_from_52w_low": 62.19,
-      "sma_20": 1724.45,
-      "sma_50": 1570.66,
-      "sma_200": 1492.32,
-      "rsi_14": 57.5,
-      "macd_val": 64.92,
-      "macd_signal": 69.31,
-      "macd_hist": -4.39,
-      "vol_surge_ratio": 0.13,
-      "pe_ratio": 81.52,
-      "forward_pe": 33.26,
+      "pct_from_52w_high": -6.81,
+      "pct_from_52w_low": 61.96,
+      "sma_20": 1724.33,
+      "sma_50": 1570.6,
+      "sma_200": 1492.31,
+      "rsi_14": 57.3,
+      "macd_val": 64.71,
+      "macd_signal": 69.27,
+      "macd_hist": -4.56,
+      "vol_surge_ratio": 0.14,
+      "pe_ratio": 81.4,
+      "forward_pe": 33.21,
       "peg_ratio": 1.73,
-      "pb_ratio": 4.57,
+      "pb_ratio": 4.56,
       "roe": 6.4,
       "profit_margins": 7.4,
       "operating_margins": 21.7,
@@ -39331,7 +38742,7 @@ window.nifty250Data = {
       "q_pat_growth": -47.9,
       "free_cash_flow": -48437501952.0,
       "target_mean_price": 1944.3,
-      "analyst_upside_pct": 10.1,
+      "analyst_upside_pct": 10.3,
       "recommendation_key": "Strong Buy",
       "dividend_yield": 11.0,
       "promoter_holding": 64.2,
@@ -39361,9 +38772,9 @@ window.nifty250Data = {
       "long_term_signal": "REDUCE",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1575.79,
-      "swing_target_1": 2029.47,
-      "swing_target_2": 2208.83,
+      "swing_stoploss": 1573.24,
+      "swing_target_1": 2026.79,
+      "swing_target_2": 2206.1,
       "rationale": [
         "Above 200-day EMA long-term uptrend"
       ],
@@ -39377,9 +38788,9 @@ window.nifty250Data = {
       "wyckoff_creek": 1895.68,
       "wyckoff_ice": 1567.86,
       "wyckoff_breakout": 1895.68,
-      "wyckoff_dist_to_breakout_pct": 7.36,
+      "wyckoff_dist_to_breakout_pct": 7.52,
       "wyckoff_stoploss": 1536.5,
-      "wyckoff_stoploss_pct": 12.98,
+      "wyckoff_stoploss_pct": 12.85,
       "wyckoff_target_1": 2223.5,
       "wyckoff_target_2": 2551.32,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -39870,29 +39281,29 @@ window.nifty250Data = {
           "open": 350.2,
           "high": 358.95,
           "low": 349.4,
-          "close": 358.0,
-          "volume": 510011
+          "close": 358.15,
+          "volume": 520711
         }
       ],
       "name": "Chambal Fertilisers",
       "sector": "Fertilizers",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Urea Manufacturing",
-      "current_price": 358.0,
+      "current_price": 358.15,
       "prev_close": 349.35,
-      "day_change_pct": 2.48,
+      "day_change_pct": 2.52,
       "52w_high": 484.88,
       "52w_low": 343.75,
-      "pct_from_52w_high": -26.17,
-      "pct_from_52w_low": 4.15,
-      "sma_20": 367.82,
+      "pct_from_52w_high": -26.14,
+      "pct_from_52w_low": 4.19,
+      "sma_20": 367.83,
       "sma_50": 374.88,
       "sma_200": 420.38,
-      "rsi_14": 41.9,
-      "macd_val": -6.64,
+      "rsi_14": 42.1,
+      "macd_val": -6.62,
       "macd_signal": -5.43,
-      "macd_hist": -1.21,
-      "vol_surge_ratio": 1.17,
+      "macd_hist": -1.2,
+      "vol_surge_ratio": 1.19,
       "pe_ratio": 7.59,
       "forward_pe": 7.96,
       "peg_ratio": 3.87,
@@ -39908,7 +39319,7 @@ window.nifty250Data = {
       "q_pat_growth": -2.6,
       "free_cash_flow": -21768663040.0,
       "target_mean_price": 474.33,
-      "analyst_upside_pct": 32.5,
+      "analyst_upside_pct": 32.4,
       "recommendation_key": "None",
       "dividend_yield": 311.0,
       "promoter_holding": 63.3,
@@ -39938,9 +39349,9 @@ window.nifty250Data = {
       "long_term_signal": "REDUCE",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 336.05,
-      "swing_target_1": 388.49,
-      "swing_target_2": 409.22,
+      "swing_stoploss": 336.21,
+      "swing_target_1": 388.62,
+      "swing_target_2": 409.33,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -39954,9 +39365,9 @@ window.nifty250Data = {
       "wyckoff_creek": 397.79,
       "wyckoff_ice": 343.06,
       "wyckoff_breakout": 397.79,
-      "wyckoff_dist_to_breakout_pct": 11.11,
+      "wyckoff_dist_to_breakout_pct": 11.07,
       "wyckoff_stoploss": 336.2,
-      "wyckoff_stoploss_pct": 6.09,
+      "wyckoff_stoploss_pct": 6.13,
       "wyckoff_target_1": 452.52,
       "wyckoff_target_2": 507.25,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -40447,31 +39858,31 @@ window.nifty250Data = {
           "open": 1893.4,
           "high": 1909.9,
           "low": 1826.2,
-          "close": 1840.1,
-          "volume": 1298191
+          "close": 1841.2,
+          "volume": 1306420
         }
       ],
       "name": "Godrej Properties",
       "sector": "Real Estate",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Residential Presales",
-      "current_price": 1840.1,
+      "current_price": 1841.2,
       "prev_close": 1873.1,
-      "day_change_pct": -1.76,
+      "day_change_pct": -1.7,
       "52w_high": 2180.0,
       "52w_low": 1427.1,
-      "pct_from_52w_high": -15.59,
-      "pct_from_52w_low": 28.94,
-      "sma_20": 1883.47,
-      "sma_50": 1725.26,
+      "pct_from_52w_high": -15.54,
+      "pct_from_52w_low": 29.02,
+      "sma_20": 1883.52,
+      "sma_50": 1725.28,
       "sma_200": 1801.56,
-      "rsi_14": 50.9,
-      "macd_val": 29.3,
-      "macd_signal": 47.06,
-      "macd_hist": -17.76,
-      "vol_surge_ratio": 1.55,
-      "pe_ratio": 41.07,
-      "forward_pe": 15.87,
+      "rsi_14": 51.0,
+      "macd_val": 29.39,
+      "macd_signal": 47.08,
+      "macd_hist": -17.69,
+      "vol_surge_ratio": 1.56,
+      "pe_ratio": 41.1,
+      "forward_pe": 15.88,
       "peg_ratio": 0.6,
       "pb_ratio": 2.86,
       "roe": 7.0,
@@ -40485,7 +39896,7 @@ window.nifty250Data = {
       "q_pat_growth": -61.9,
       "free_cash_flow": -33887713280.0,
       "target_mean_price": 2207.86,
-      "analyst_upside_pct": 20.0,
+      "analyst_upside_pct": 19.9,
       "recommendation_key": "None",
       "dividend_yield": 56.0,
       "promoter_holding": 57.6,
@@ -40516,9 +39927,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1694.96,
-      "swing_target_1": 2041.68,
-      "swing_target_2": 2178.75,
+      "swing_stoploss": 1696.28,
+      "swing_target_1": 2042.48,
+      "swing_target_2": 2179.36,
       "rationale": [
         "YoY Revenue up 161.4%",
         "Above 200-day EMA long-term uptrend",
@@ -40534,15 +39945,593 @@ window.nifty250Data = {
       "wyckoff_creek": 2049.09,
       "wyckoff_ice": 1763.47,
       "wyckoff_breakout": 2049.09,
-      "wyckoff_dist_to_breakout_pct": 11.36,
+      "wyckoff_dist_to_breakout_pct": 11.29,
       "wyckoff_stoploss": 1728.2,
-      "wyckoff_stoploss_pct": 6.08,
+      "wyckoff_stoploss_pct": 6.14,
       "wyckoff_target_1": 2334.71,
       "wyckoff_target_2": 2620.33,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
         "Phase B Cause Building inside Trading Range: \u20b91763.47 (Ice) to \u20b92049.09 (Creek).",
         "Consolidation inside 285.62 pts horizontal range.",
+        "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
+      ]
+    },
+    {
+      "symbol": "TORNTPOWER.NS",
+      "clean_symbol": "TORNTPOWER",
+      "candles": [
+        {
+          "time": "2026-09-10",
+          "open": 1305.7,
+          "high": 1309.3,
+          "low": 1287.8,
+          "close": 1296.3,
+          "volume": 110609
+        },
+        {
+          "time": "2026-09-11",
+          "open": 1281.7,
+          "high": 1300.4,
+          "low": 1278.3,
+          "close": 1297.6,
+          "volume": 194814
+        },
+        {
+          "time": "2026-09-15",
+          "open": 1325.0,
+          "high": 1326.9,
+          "low": 1291.5,
+          "close": 1300.9,
+          "volume": 436537
+        },
+        {
+          "time": "2026-09-16",
+          "open": 1294.2,
+          "high": 1309.3,
+          "low": 1267.4,
+          "close": 1295.3,
+          "volume": 389154
+        },
+        {
+          "time": "2026-09-17",
+          "open": 1300.0,
+          "high": 1310.6,
+          "low": 1271.0,
+          "close": 1276.4,
+          "volume": 154452
+        },
+        {
+          "time": "2026-09-18",
+          "open": 1277.0,
+          "high": 1285.7,
+          "low": 1232.0,
+          "close": 1258.8,
+          "volume": 462594
+        },
+        {
+          "time": "2026-09-21",
+          "open": 1250.0,
+          "high": 1269.8,
+          "low": 1250.0,
+          "close": 1262.0,
+          "volume": 121302
+        },
+        {
+          "time": "2026-09-22",
+          "open": 1261.0,
+          "high": 1268.4,
+          "low": 1242.0,
+          "close": 1246.3,
+          "volume": 126940
+        },
+        {
+          "time": "2026-09-23",
+          "open": 1247.1,
+          "high": 1268.0,
+          "low": 1247.1,
+          "close": 1259.4,
+          "volume": 156538
+        },
+        {
+          "time": "2026-09-24",
+          "open": 1238.0,
+          "high": 1254.0,
+          "low": 1235.1,
+          "close": 1244.2,
+          "volume": 67834
+        },
+        {
+          "time": "2026-09-25",
+          "open": 1244.0,
+          "high": 1264.9,
+          "low": 1233.8,
+          "close": 1254.6,
+          "volume": 120680
+        },
+        {
+          "time": "2026-09-28",
+          "open": 1255.9,
+          "high": 1256.0,
+          "low": 1234.6,
+          "close": 1237.2,
+          "volume": 87994
+        },
+        {
+          "time": "2026-09-29",
+          "open": 1237.3,
+          "high": 1243.9,
+          "low": 1211.5,
+          "close": 1220.2,
+          "volume": 224598
+        },
+        {
+          "time": "2026-09-30",
+          "open": 1230.0,
+          "high": 1256.4,
+          "low": 1230.0,
+          "close": 1245.9,
+          "volume": 187402
+        },
+        {
+          "time": "2026-10-01",
+          "open": 1237.8,
+          "high": 1249.0,
+          "low": 1212.0,
+          "close": 1242.9,
+          "volume": 156392
+        },
+        {
+          "time": "2026-10-05",
+          "open": 1245.4,
+          "high": 1249.1,
+          "low": 1226.0,
+          "close": 1234.2,
+          "volume": 191786
+        },
+        {
+          "time": "2026-10-06",
+          "open": 1234.6,
+          "high": 1240.1,
+          "low": 1220.5,
+          "close": 1234.9,
+          "volume": 206066
+        },
+        {
+          "time": "2026-10-07",
+          "open": 1238.9,
+          "high": 1247.8,
+          "low": 1223.2,
+          "close": 1236.5,
+          "volume": 175635
+        },
+        {
+          "time": "2026-10-08",
+          "open": 1231.4,
+          "high": 1232.7,
+          "low": 1195.0,
+          "close": 1214.6,
+          "volume": 386016
+        },
+        {
+          "time": "2026-10-09",
+          "open": 1220.0,
+          "high": 1220.1,
+          "low": 1178.5,
+          "close": 1188.6,
+          "volume": 380383
+        },
+        {
+          "time": "2026-10-12",
+          "open": 1196.1,
+          "high": 1203.8,
+          "low": 1165.0,
+          "close": 1174.4,
+          "volume": 388539
+        },
+        {
+          "time": "2026-10-13",
+          "open": 1174.4,
+          "high": 1193.2,
+          "low": 1169.9,
+          "close": 1189.3,
+          "volume": 459497
+        },
+        {
+          "time": "2026-10-14",
+          "open": 1190.1,
+          "high": 1249.3,
+          "low": 1190.1,
+          "close": 1240.3,
+          "volume": 652080
+        },
+        {
+          "time": "2026-10-15",
+          "open": 1240.3,
+          "high": 1260.0,
+          "low": 1225.9,
+          "close": 1238.6,
+          "volume": 186145
+        },
+        {
+          "time": "2026-10-16",
+          "open": 1239.0,
+          "high": 1240.0,
+          "low": 1220.0,
+          "close": 1226.3,
+          "volume": 142333
+        },
+        {
+          "time": "2026-10-19",
+          "open": 1225.0,
+          "high": 1227.0,
+          "low": 1202.0,
+          "close": 1210.0,
+          "volume": 118498
+        },
+        {
+          "time": "2026-10-21",
+          "open": 1206.0,
+          "high": 1209.5,
+          "low": 1173.1,
+          "close": 1181.9,
+          "volume": 198504
+        },
+        {
+          "time": "2026-10-22",
+          "open": 1175.0,
+          "high": 1215.8,
+          "low": 1166.0,
+          "close": 1204.0,
+          "volume": 220573
+        },
+        {
+          "time": "2026-10-23",
+          "open": 1195.0,
+          "high": 1195.0,
+          "low": 1150.0,
+          "close": 1169.0,
+          "volume": 244368
+        },
+        {
+          "time": "2026-10-26",
+          "open": 1168.0,
+          "high": 1189.0,
+          "low": 1147.5,
+          "close": 1157.6,
+          "volume": 173293
+        },
+        {
+          "time": "2026-10-27",
+          "open": 1160.3,
+          "high": 1184.8,
+          "low": 1158.1,
+          "close": 1179.7,
+          "volume": 136183
+        },
+        {
+          "time": "2026-10-28",
+          "open": 1173.0,
+          "high": 1178.4,
+          "low": 1157.8,
+          "close": 1160.0,
+          "volume": 74224
+        },
+        {
+          "time": "2026-10-29",
+          "open": 1157.0,
+          "high": 1194.0,
+          "low": 1151.9,
+          "close": 1177.4,
+          "volume": 236860
+        },
+        {
+          "time": "2026-10-30",
+          "open": 1184.4,
+          "high": 1187.9,
+          "low": 1151.0,
+          "close": 1172.9,
+          "volume": 221430
+        },
+        {
+          "time": "2026-11-02",
+          "open": 1184.4,
+          "high": 1241.7,
+          "low": 1172.0,
+          "close": 1218.7,
+          "volume": 373744
+        },
+        {
+          "time": "2026-11-03",
+          "open": 1230.7,
+          "high": 1237.9,
+          "low": 1195.8,
+          "close": 1203.3,
+          "volume": 147432
+        },
+        {
+          "time": "2026-11-04",
+          "open": 1205.0,
+          "high": 1240.0,
+          "low": 1195.0,
+          "close": 1234.4,
+          "volume": 235078
+        },
+        {
+          "time": "2026-11-05",
+          "open": 1255.0,
+          "high": 1271.0,
+          "low": 1243.4,
+          "close": 1265.4,
+          "volume": 323377
+        },
+        {
+          "time": "2026-11-06",
+          "open": 1259.9,
+          "high": 1274.2,
+          "low": 1243.8,
+          "close": 1271.1,
+          "volume": 176767
+        },
+        {
+          "time": "2026-11-09",
+          "open": 1274.2,
+          "high": 1283.0,
+          "low": 1229.0,
+          "close": 1236.0,
+          "volume": 268817
+        },
+        {
+          "time": "2026-11-11",
+          "open": 1237.6,
+          "high": 1268.7,
+          "low": 1232.4,
+          "close": 1236.4,
+          "volume": 204734
+        },
+        {
+          "time": "2026-11-12",
+          "open": 1243.0,
+          "high": 1243.7,
+          "low": 1225.8,
+          "close": 1230.1,
+          "volume": 152108
+        },
+        {
+          "time": "2026-11-13",
+          "open": 1230.1,
+          "high": 1237.0,
+          "low": 1218.0,
+          "close": 1221.0,
+          "volume": 86969
+        },
+        {
+          "time": "2026-11-16",
+          "open": 1220.5,
+          "high": 1239.9,
+          "low": 1219.4,
+          "close": 1224.7,
+          "volume": 129065
+        },
+        {
+          "time": "2026-11-17",
+          "open": 1229.0,
+          "high": 1233.5,
+          "low": 1206.0,
+          "close": 1216.0,
+          "volume": 291714
+        },
+        {
+          "time": "2026-11-18",
+          "open": 1213.5,
+          "high": 1222.1,
+          "low": 1205.0,
+          "close": 1211.8,
+          "volume": 712724
+        },
+        {
+          "time": "2026-11-19",
+          "open": 1212.0,
+          "high": 1236.9,
+          "low": 1206.1,
+          "close": 1234.1,
+          "volume": 129070
+        },
+        {
+          "time": "2026-11-20",
+          "open": 1230.1,
+          "high": 1239.9,
+          "low": 1220.6,
+          "close": 1225.4,
+          "volume": 212849
+        },
+        {
+          "time": "2026-11-23",
+          "open": 1226.5,
+          "high": 1235.4,
+          "low": 1193.0,
+          "close": 1198.4,
+          "volume": 217287
+        },
+        {
+          "time": "2026-11-25",
+          "open": 1208.0,
+          "high": 1231.9,
+          "low": 1156.1,
+          "close": 1162.8,
+          "volume": 783447
+        },
+        {
+          "time": "2026-11-26",
+          "open": 1174.7,
+          "high": 1192.2,
+          "low": 1149.5,
+          "close": 1151.4,
+          "volume": 243889
+        },
+        {
+          "time": "2026-11-27",
+          "open": 1156.8,
+          "high": 1160.1,
+          "low": 1149.0,
+          "close": 1152.2,
+          "volume": 195007
+        },
+        {
+          "time": "2026-11-30",
+          "open": 1159.5,
+          "high": 1178.1,
+          "low": 1154.2,
+          "close": 1172.1,
+          "volume": 365597
+        },
+        {
+          "time": "2026-12-01",
+          "open": 1180.0,
+          "high": 1188.6,
+          "low": 1169.0,
+          "close": 1181.7,
+          "volume": 233748
+        },
+        {
+          "time": "2026-12-02",
+          "open": 1181.7,
+          "high": 1189.4,
+          "low": 1169.2,
+          "close": 1181.2,
+          "volume": 104005
+        },
+        {
+          "time": "2026-12-03",
+          "open": 1185.0,
+          "high": 1186.0,
+          "low": 1167.1,
+          "close": 1172.9,
+          "volume": 176869
+        },
+        {
+          "time": "2026-12-04",
+          "open": 1169.0,
+          "high": 1174.1,
+          "low": 1164.3,
+          "close": 1166.4,
+          "volume": 69808
+        },
+        {
+          "time": "2026-12-07",
+          "open": 1166.4,
+          "high": 1174.3,
+          "low": 1160.8,
+          "close": 1171.3,
+          "volume": 103701
+        },
+        {
+          "time": "2026-12-08",
+          "open": 1183.0,
+          "high": 1204.9,
+          "low": 1169.0,
+          "close": 1194.6,
+          "volume": 269287
+        },
+        {
+          "time": "2026-12-09",
+          "open": 1198.0,
+          "high": 1203.6,
+          "low": 1173.1,
+          "close": 1174.1,
+          "volume": 77013
+        }
+      ],
+      "name": "Torrent Power Ltd",
+      "sector": "Power Utilities",
+      "cap_type": "Mid Cap",
+      "tracking_notes": "Nifty 250 Power Distribution",
+      "current_price": 1174.1,
+      "prev_close": 1194.6,
+      "day_change_pct": -1.72,
+      "52w_high": 1817.8,
+      "52w_low": 1147.5,
+      "pct_from_52w_high": -35.41,
+      "pct_from_52w_low": 2.32,
+      "sma_20": 1193.93,
+      "sma_50": 1205.97,
+      "sma_200": 1372.65,
+      "rsi_14": 44.6,
+      "macd_val": -11.51,
+      "macd_signal": -11.42,
+      "macd_hist": -0.1,
+      "vol_surge_ratio": 0.32,
+      "pe_ratio": 23.97,
+      "forward_pe": 19.57,
+      "peg_ratio": 1.98,
+      "pb_ratio": 2.81,
+      "roe": 12.1,
+      "profit_margins": 7.8,
+      "operating_margins": 13.9,
+      "debt_to_equity": 1.08,
+      "debt_status": "High Debt Warning",
+      "rev_growth_yoy": 24.4,
+      "earnings_growth_yoy": 13.4,
+      "q_sales_growth": 24.4,
+      "q_pat_growth": 13.4,
+      "free_cash_flow": -58414014464.0,
+      "target_mean_price": 1453.42,
+      "analyst_upside_pct": 23.8,
+      "recommendation_key": "None",
+      "dividend_yield": 171.0,
+      "promoter_holding": 62.3,
+      "institutional_holding": 29.4,
+      "public_holding": 8.3,
+      "pledged_pct": 0.0,
+      "is_20d_high_breakout": 0,
+      "is_20d_low_breakdown": 0,
+      "is_52w_high_breakout": 0,
+      "is_52w_low_breakdown": 0,
+      "buy_trigger_level": 1285.57,
+      "sell_trigger_level": 1146.7,
+      "dist_from_prev_close": 7.62,
+      "is_breakout_done_today": 0,
+      "upcoming_event_str": "None",
+      "strengths": [
+        "Strong YoY Sales Growth (+24.4%)"
+      ],
+      "weaknesses": [
+        "High Debt Burden (D/E 1.08)",
+        "Trading Below 200-Day EMA Trendline"
+      ],
+      "fundamental_score": 13.0,
+      "technical_score": 6.0,
+      "composite_score": 34,
+      "long_term_signal": "EXIT / AVOID",
+      "swing_signal": "NEUTRAL / WATCH",
+      "intraday_signal": "NEUTRAL",
+      "swing_stoploss": 1110.31,
+      "swing_target_1": 1262.7,
+      "swing_target_2": 1322.94,
+      "rationale": [
+        "YoY Revenue up 24.4%",
+        "YoY Profit up 13.4%",
+        "Warning: High debt level"
+      ],
+      "corporate_actions": [
+        "Attractive Dividend Yield: 171.00%"
+      ],
+      "events": null,
+      "wyckoff_phase": "Phase B",
+      "wyckoff_structure": "Distribution",
+      "wyckoff_event": "Range Cause Building (Absorption)",
+      "wyckoff_creek": 1285.57,
+      "wyckoff_ice": 1146.7,
+      "wyckoff_breakout": 1285.57,
+      "wyckoff_dist_to_breakout_pct": 9.49,
+      "wyckoff_stoploss": 1123.77,
+      "wyckoff_stoploss_pct": 4.29,
+      "wyckoff_target_1": 1424.44,
+      "wyckoff_target_2": 1563.31,
+      "wyckoff_signal": "CAUSE BUILDING WATCH",
+      "wyckoff_rationale": [
+        "Phase B Cause Building inside Trading Range: \u20b91146.7 (Ice) to \u20b91285.57 (Creek).",
+        "Consolidation inside 138.87 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -41027,31 +41016,31 @@ window.nifty250Data = {
           "open": 1654.0,
           "high": 1654.0,
           "low": 1585.3,
-          "close": 1591.0,
-          "volume": 1437397
+          "close": 1589.5,
+          "volume": 1466651
         }
       ],
       "name": "PI Industries Ltd",
       "sector": "Agro Chemicals",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Custom Synthesis (CSM)",
-      "current_price": 1591.0,
+      "current_price": 1589.5,
       "prev_close": 1654.0,
-      "day_change_pct": -3.81,
+      "day_change_pct": -3.9,
       "52w_high": 3397.01,
       "52w_low": 1568.4,
-      "pct_from_52w_high": -53.16,
-      "pct_from_52w_low": 1.44,
-      "sma_20": 1640.72,
-      "sma_50": 1933.8,
+      "pct_from_52w_high": -53.21,
+      "pct_from_52w_low": 1.35,
+      "sma_20": 1640.64,
+      "sma_50": 1933.77,
       "sma_200": 2559.61,
-      "rsi_14": 34.3,
-      "macd_val": -90.85,
-      "macd_signal": -110.7,
-      "macd_hist": 19.86,
-      "vol_surge_ratio": 1.05,
-      "pe_ratio": 27.49,
-      "forward_pe": 14.98,
+      "rsi_14": 34.2,
+      "macd_val": -90.97,
+      "macd_signal": -110.73,
+      "macd_hist": 19.76,
+      "vol_surge_ratio": 1.07,
+      "pe_ratio": 27.47,
+      "forward_pe": 14.97,
       "peg_ratio": 13.59,
       "pb_ratio": 2.11,
       "roe": 7.9,
@@ -41065,7 +41054,7 @@ window.nifty250Data = {
       "q_pat_growth": -70.2,
       "free_cash_flow": -2100499968.0,
       "target_mean_price": 2214.64,
-      "analyst_upside_pct": 39.2,
+      "analyst_upside_pct": 39.3,
       "recommendation_key": "None",
       "dividend_yield": 92.0,
       "promoter_holding": 46.2,
@@ -41089,7 +41078,7 @@ window.nifty250Data = {
         "Earnings De-growth YoY (-70.2%)",
         "Weak Return on Capital (7.9% ROE)",
         "Trading Below 200-Day EMA Trendline",
-        "RSI Weak Momentum (34.3)"
+        "RSI Weak Momentum (34.2)"
       ],
       "fundamental_score": 5.0,
       "technical_score": 13.0,
@@ -41097,9 +41086,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "STOPLOSS / SELL",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 1515.21,
-      "swing_target_1": 1696.26,
-      "swing_target_2": 1767.83,
+      "swing_stoploss": 1513.45,
+      "swing_target_1": 1695.12,
+      "swing_target_2": 1766.95,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -41111,17 +41100,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 1782.36,
-      "wyckoff_ice": 1559.18,
+      "wyckoff_ice": 1557.71,
       "wyckoff_breakout": 1782.36,
-      "wyckoff_dist_to_breakout_pct": 12.03,
-      "wyckoff_stoploss": 1528.0,
+      "wyckoff_dist_to_breakout_pct": 12.13,
+      "wyckoff_stoploss": 1526.56,
       "wyckoff_stoploss_pct": 3.96,
-      "wyckoff_target_1": 2005.54,
-      "wyckoff_target_2": 2228.72,
+      "wyckoff_target_1": 2007.01,
+      "wyckoff_target_2": 2231.66,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b91559.18 (Ice) to \u20b91782.36 (Creek).",
-        "Consolidation inside 223.18 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b91557.71 (Ice) to \u20b91782.36 (Creek).",
+        "Consolidation inside 224.65 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -41606,21 +41595,21 @@ window.nifty250Data = {
           "open": 79.6,
           "high": 81.2,
           "low": 79.3,
-          "close": 79.76,
-          "volume": 5699570
+          "close": 79.78,
+          "volume": 5800160
         }
       ],
       "name": "Indian Railway Finance Corp",
       "sector": "Rail Finance",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Railway Leasing",
-      "current_price": 79.76,
+      "current_price": 79.78,
       "prev_close": 79.95,
-      "day_change_pct": -0.24,
+      "day_change_pct": -0.21,
       "52w_high": 133.7,
       "52w_low": 72.95,
-      "pct_from_52w_high": -40.34,
-      "pct_from_52w_low": 9.34,
+      "pct_from_52w_high": -40.33,
+      "pct_from_52w_low": 9.36,
       "sma_20": 81.99,
       "sma_50": 78.83,
       "sma_200": 89.18,
@@ -41629,7 +41618,7 @@ window.nifty250Data = {
       "macd_signal": 0.58,
       "macd_hist": -0.46,
       "vol_surge_ratio": 0.41,
-      "pe_ratio": 14.14,
+      "pe_ratio": 14.15,
       "forward_pe": 10.93,
       "peg_ratio": 3.94,
       "pb_ratio": 1.72,
@@ -41673,9 +41662,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "RANGE CONSOLIDATION",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 75.6,
-      "swing_target_1": 85.54,
-      "swing_target_2": 89.47,
+      "swing_stoploss": 75.62,
+      "swing_target_1": 85.56,
+      "swing_target_2": 89.49,
       "rationale": [
         "YoY Revenue up 10.1%",
         "YoY Profit up 10.3%"
@@ -41688,17 +41677,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 90.11,
-      "wyckoff_ice": 78.16,
+      "wyckoff_ice": 78.18,
       "wyckoff_breakout": 90.11,
-      "wyckoff_dist_to_breakout_pct": 12.98,
-      "wyckoff_stoploss": 76.6,
+      "wyckoff_dist_to_breakout_pct": 12.95,
+      "wyckoff_stoploss": 76.62,
       "wyckoff_stoploss_pct": 3.96,
-      "wyckoff_target_1": 102.06,
-      "wyckoff_target_2": 114.01,
+      "wyckoff_target_1": 102.04,
+      "wyckoff_target_2": 113.97,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b978.16 (Ice) to \u20b990.11 (Creek).",
-        "Consolidation inside 11.95 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b978.18 (Ice) to \u20b990.11 (Creek).",
+        "Consolidation inside 11.93 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -42182,32 +42171,32 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 321.5,
           "high": 324.8,
-          "low": 319.75,
-          "close": 319.9,
-          "volume": 3884741
+          "low": 319.4,
+          "close": 319.8,
+          "volume": 4052668
         }
       ],
       "name": "Power Finance Corp",
       "sector": "Power Finance",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Power Capex Lender",
-      "current_price": 319.9,
+      "current_price": 319.8,
       "prev_close": 321.1,
-      "day_change_pct": -0.37,
+      "day_change_pct": -0.4,
       "52w_high": 470.95,
       "52w_low": 306.48,
-      "pct_from_52w_high": -32.07,
-      "pct_from_52w_low": 4.38,
-      "sma_20": 328.46,
-      "sma_50": 324.99,
+      "pct_from_52w_high": -32.09,
+      "pct_from_52w_low": 4.35,
+      "sma_20": 328.45,
+      "sma_50": 324.98,
       "sma_200": 380.01,
-      "rsi_14": 44.3,
+      "rsi_14": 44.2,
       "macd_val": -1.33,
       "macd_signal": -0.25,
-      "macd_hist": -1.08,
-      "vol_surge_ratio": 0.58,
-      "pe_ratio": 4.06,
-      "forward_pe": 4.1,
+      "macd_hist": -1.09,
+      "vol_surge_ratio": 0.6,
+      "pe_ratio": 4.05,
+      "forward_pe": 4.09,
       "peg_ratio": 0.27,
       "pb_ratio": 0.72,
       "roe": 18.7,
@@ -42251,9 +42240,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 304.6,
-      "swing_target_1": 341.15,
-      "swing_target_2": 355.6,
+      "swing_stoploss": 304.47,
+      "swing_target_1": 341.09,
+      "swing_target_2": 355.56,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -42265,17 +42254,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 344.05,
-      "wyckoff_ice": 313.5,
+      "wyckoff_ice": 313.4,
       "wyckoff_breakout": 344.05,
-      "wyckoff_dist_to_breakout_pct": 7.55,
-      "wyckoff_stoploss": 307.23,
+      "wyckoff_dist_to_breakout_pct": 7.58,
+      "wyckoff_stoploss": 307.13,
       "wyckoff_stoploss_pct": 3.96,
-      "wyckoff_target_1": 374.6,
-      "wyckoff_target_2": 405.15,
+      "wyckoff_target_1": 374.7,
+      "wyckoff_target_2": 405.35,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b9313.5 (Ice) to \u20b9344.05 (Creek).",
-        "Consolidation inside 30.55 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b9313.4 (Ice) to \u20b9344.05 (Creek).",
+        "Consolidation inside 30.65 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -42760,30 +42749,30 @@ window.nifty250Data = {
           "open": 68.9,
           "high": 69.12,
           "low": 68.4,
-          "close": 68.58,
-          "volume": 2057928
+          "close": 68.6,
+          "volume": 2090254
         }
       ],
       "name": "Zee Entertainment Enterprises",
       "sector": "Media & Entertainment",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 TV & OTT Media",
-      "current_price": 68.58,
+      "current_price": 68.6,
       "prev_close": 68.75,
-      "day_change_pct": -0.25,
+      "day_change_pct": -0.22,
       "52w_high": 115.59,
       "52w_low": 60.6,
-      "pct_from_52w_high": -40.67,
-      "pct_from_52w_low": 13.17,
-      "sma_20": 69.48,
+      "pct_from_52w_high": -40.65,
+      "pct_from_52w_low": 13.2,
+      "sma_20": 69.49,
       "sma_50": 69.82,
       "sma_200": 85.57,
-      "rsi_14": 47.9,
+      "rsi_14": 48.0,
       "macd_val": -0.63,
       "macd_signal": -0.82,
       "macd_hist": 0.18,
       "vol_surge_ratio": 0.13,
-      "pe_ratio": 36.67,
+      "pe_ratio": 37.49,
       "forward_pe": 9.97,
       "peg_ratio": 0.41,
       "pb_ratio": 0.53,
@@ -42828,9 +42817,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 63.83,
-      "swing_target_1": 75.17,
-      "swing_target_2": 79.65,
+      "swing_stoploss": 63.85,
+      "swing_target_1": 75.19,
+      "swing_target_2": 79.67,
       "rationale": [
         "YoY Revenue up 13.0%"
       ],
@@ -42839,14 +42828,14 @@ window.nifty250Data = {
       ],
       "events": null,
       "wyckoff_phase": "Phase B",
-      "wyckoff_structure": "Distribution",
+      "wyckoff_structure": "Accumulation",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 76.3,
       "wyckoff_ice": 64.71,
       "wyckoff_breakout": 76.3,
-      "wyckoff_dist_to_breakout_pct": 11.26,
+      "wyckoff_dist_to_breakout_pct": 11.22,
       "wyckoff_stoploss": 63.42,
-      "wyckoff_stoploss_pct": 7.52,
+      "wyckoff_stoploss_pct": 7.55,
       "wyckoff_target_1": 87.89,
       "wyckoff_target_2": 99.48,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -43337,33 +43326,33 @@ window.nifty250Data = {
           "open": 187.86,
           "high": 191.41,
           "low": 186.69,
-          "close": 188.28,
-          "volume": 3989895
+          "close": 188.06,
+          "volume": 4036489
         }
       ],
       "name": "Rail Vikas Nigam Ltd",
       "sector": "Rail Infra",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Railway Capex",
-      "current_price": 188.28,
+      "current_price": 188.06,
       "prev_close": 187.85,
-      "day_change_pct": 0.23,
+      "day_change_pct": 0.11,
       "52w_high": 398.2,
       "52w_low": 177.86,
-      "pct_from_52w_high": -52.72,
-      "pct_from_52w_low": 5.86,
-      "sma_20": 191.64,
+      "pct_from_52w_high": -52.77,
+      "pct_from_52w_low": 5.73,
+      "sma_20": 191.63,
       "sma_50": 192.14,
-      "sma_200": 237.01,
-      "rsi_14": 46.8,
-      "macd_val": -1.8,
+      "sma_200": 237.0,
+      "rsi_14": 46.5,
+      "macd_val": -1.82,
       "macd_signal": -1.65,
-      "macd_hist": -0.15,
+      "macd_hist": -0.17,
       "vol_surge_ratio": 0.46,
-      "pe_ratio": 42.69,
-      "forward_pe": 36.92,
+      "pe_ratio": 42.64,
+      "forward_pe": 36.87,
       "peg_ratio": 7.05,
-      "pb_ratio": 3.87,
+      "pb_ratio": 3.99,
       "roe": 9.3,
       "profit_margins": 4.5,
       "operating_margins": 4.5,
@@ -43375,7 +43364,7 @@ window.nifty250Data = {
       "q_pat_growth": 9.1,
       "free_cash_flow": -10353787904.0,
       "target_mean_price": 191.5,
-      "analyst_upside_pct": 1.7,
+      "analyst_upside_pct": 1.8,
       "recommendation_key": "None",
       "dividend_yield": 92.0,
       "promoter_holding": 72.8,
@@ -43404,9 +43393,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "NEUTRAL / WATCH",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 180.44,
-      "swing_target_1": 199.17,
-      "swing_target_2": 206.58,
+      "swing_stoploss": 180.21,
+      "swing_target_1": 198.96,
+      "swing_target_2": 206.37,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -43420,9 +43409,9 @@ window.nifty250Data = {
       "wyckoff_creek": 220.76,
       "wyckoff_ice": 183.63,
       "wyckoff_breakout": 220.76,
-      "wyckoff_dist_to_breakout_pct": 17.25,
+      "wyckoff_dist_to_breakout_pct": 17.39,
       "wyckoff_stoploss": 179.96,
-      "wyckoff_stoploss_pct": 4.42,
+      "wyckoff_stoploss_pct": 4.31,
       "wyckoff_target_1": 257.89,
       "wyckoff_target_2": 295.02,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
@@ -43912,34 +43901,34 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 2764.0,
           "high": 2766.8,
-          "low": 2725.5,
-          "close": 2727.0,
-          "volume": 300579
+          "low": 2717.0,
+          "close": 2720.2,
+          "volume": 323187
         }
       ],
       "name": "Kaynes Technology India",
       "sector": "Electronics & Defense",
       "cap_type": "Mid Cap",
       "tracking_notes": "Nifty 250 Semiconductor & Defense EMS",
-      "current_price": 2727.0,
+      "current_price": 2720.2,
       "prev_close": 2743.0,
-      "day_change_pct": -0.58,
+      "day_change_pct": -0.83,
       "52w_high": 4538.6,
       "52w_low": 2672.4,
-      "pct_from_52w_high": -39.92,
-      "pct_from_52w_low": 2.04,
-      "sma_20": 2889.74,
-      "sma_50": 3142.43,
-      "sma_200": 3494.25,
-      "rsi_14": 38.9,
-      "macd_val": -130.19,
-      "macd_signal": -135.57,
-      "macd_hist": 5.38,
-      "vol_surge_ratio": 0.16,
-      "pe_ratio": 71.16,
-      "forward_pe": 37.98,
+      "pct_from_52w_high": -40.07,
+      "pct_from_52w_low": 1.79,
+      "sma_20": 2889.4,
+      "sma_50": 3142.29,
+      "sma_200": 3494.22,
+      "rsi_14": 38.6,
+      "macd_val": -130.73,
+      "macd_signal": -135.68,
+      "macd_hist": 4.95,
+      "vol_surge_ratio": 0.17,
+      "pe_ratio": 70.2,
+      "forward_pe": 37.89,
       "peg_ratio": 3.7,
-      "pb_ratio": 3.71,
+      "pb_ratio": 3.7,
       "roe": 5.6,
       "profit_margins": 7.1,
       "operating_margins": 11.4,
@@ -43951,7 +43940,7 @@ window.nifty250Data = {
       "q_pat_growth": -63.6,
       "free_cash_flow": -26441375744.0,
       "target_mean_price": 3160.57,
-      "analyst_upside_pct": 15.9,
+      "analyst_upside_pct": 16.2,
       "recommendation_key": "Hold",
       "dividend_yield": 0.0,
       "promoter_holding": 54.9,
@@ -43981,9 +43970,9 @@ window.nifty250Data = {
       "long_term_signal": "EXIT / AVOID",
       "swing_signal": "STOPLOSS / SELL",
       "intraday_signal": "NEUTRAL",
-      "swing_stoploss": 2511.71,
-      "swing_target_1": 3026.02,
-      "swing_target_2": 3229.35,
+      "swing_stoploss": 2504.15,
+      "swing_target_1": 3020.27,
+      "swing_target_2": 3224.31,
       "rationale": [
         "Consolidation phase with neutral momentum"
       ],
@@ -43993,17 +43982,17 @@ window.nifty250Data = {
       "wyckoff_structure": "Distribution",
       "wyckoff_event": "Range Cause Building (Absorption)",
       "wyckoff_creek": 3506.0,
-      "wyckoff_ice": 2667.06,
+      "wyckoff_ice": 2665.8,
       "wyckoff_breakout": 3506.0,
-      "wyckoff_dist_to_breakout_pct": 28.57,
-      "wyckoff_stoploss": 2613.72,
-      "wyckoff_stoploss_pct": 4.15,
-      "wyckoff_target_1": 4344.94,
-      "wyckoff_target_2": 5183.88,
+      "wyckoff_dist_to_breakout_pct": 28.89,
+      "wyckoff_stoploss": 2612.48,
+      "wyckoff_stoploss_pct": 3.96,
+      "wyckoff_target_1": 4346.2,
+      "wyckoff_target_2": 5186.4,
       "wyckoff_signal": "CAUSE BUILDING WATCH",
       "wyckoff_rationale": [
-        "Phase B Cause Building inside Trading Range: \u20b92667.06 (Ice) to \u20b93506.0 (Creek).",
-        "Consolidation inside 838.94 pts horizontal range.",
+        "Phase B Cause Building inside Trading Range: \u20b92665.8 (Ice) to \u20b93506.0 (Creek).",
+        "Consolidation inside 840.2 pts horizontal range.",
         "Smart money absorbing supply; wait for Phase C Spring or Phase D breakout."
       ]
     },
@@ -44487,9 +44476,9 @@ window.nifty250Data = {
           "time": "2026-12-09",
           "open": 295.75,
           "high": 297.5,
-          "low": 291.35,
+          "low": 291.2,
           "close": 291.5,
-          "volume": 1460535
+          "volume": 1526602
         }
       ],
       "name": "REC Ltd",
@@ -44510,7 +44499,7 @@ window.nifty250Data = {
       "macd_val": -0.72,
       "macd_signal": -0.29,
       "macd_hist": -0.44,
-      "vol_surge_ratio": 0.42,
+      "vol_surge_ratio": 0.44,
       "pe_ratio": 5.1,
       "forward_pe": 4.56,
       "peg_ratio": 0.51,
