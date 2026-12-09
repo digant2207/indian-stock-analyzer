@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25800,
   "nifty_resistance": 26200,
   "executive_bullets": [
-    "US Markets closed up 0.48% with Brent Crude hovering around $82.30.",
-    "Universe breadth shows 107 advancing vs 89 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.48% with Brent Crude hovering around $82.40.",
+    "Universe breadth shows 105 advancing vs 89 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,800 | Resistance cap at 26,200."
   ],
   "top_setups": [
     {
-      "symbol": "SHANTIGEAR",
-      "name": "Shanthi Gears Ltd",
-      "current_price": 532.45,
-      "trigger": 539.03,
-      "target1": 601.56,
-      "sl": 482.69,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 17.64
+      "symbol": "KPITTECH",
+      "name": "KPIT Technologies",
+      "current_price": 567.95,
+      "trigger": 559.92,
+      "target1": 623.48,
+      "sl": 527.97,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9559.92 with Accumulation structure.",
+      "change_pct": 3.66
     },
     {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 524.95,
-      "trigger": 528.63,
-      "target1": 631.94,
-      "sl": 447.92,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b9528.63 with Accumulation structure.",
-      "change_pct": -0.2
+      "symbol": "SHANTIGEAR",
+      "name": "Shanthi Gears Ltd",
+      "current_price": 545.85,
+      "trigger": 539.03,
+      "target1": 623.81,
+      "sl": 489.72,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
+      "change_pct": 20.6
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1351.6,
+      "current_price": 1352.9,
       "trigger": 1370.74,
-      "target1": 1610.33,
-      "sl": 1165.32,
+      "target1": 1611.94,
+      "sl": 1166.39,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 1.45
+      "change_pct": 1.55
     }
   ],
-  "risk_warning": "Defensive alert on Zenith Exports Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Poonawalla Fincorp, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "09 Dec 2026, 04:31 AM",
+  "timestamp": "09 Dec 2026, 04:46 AM",
   "date_tag": "2026-12-09",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25991.8,
-      "change_pct": 0.22,
+      "price": 25985.5,
+      "change_pct": 0.19,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84880.73,
-      "change_pct": 0.56,
+      "price": 84764.49,
+      "change_pct": 0.42,
       "status": "up"
     },
     "S&P 500": {
@@ -71,19 +71,19 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.3,
-      "change_pct": 0.87,
+      "price": 82.4,
+      "change_pct": 0.99,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.5,
-      "change_pct": -0.24,
+      "price": 92.52,
+      "change_pct": -0.22,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 107,
+    "advances": 105,
     "declines": 89,
     "total": 196
   }
