@@ -1,61 +1,61 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "BULLISH BIAS",
+  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
   "nifty_support": 25700,
-  "nifty_resistance": 26100,
+  "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed up 0.48% with Brent Crude hovering around $82.49.",
-    "Universe breadth shows 85 advancing vs 111 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
+    "US Markets closed up 0.48% with Brent Crude hovering around $82.25.",
+    "Universe breadth shows 86 advancing vs 107 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
   "top_setups": [
     {
       "symbol": "NYKAA",
       "name": "Fsn E-Commerce Ventures Ltd",
-      "current_price": 381.7,
+      "current_price": 382.2,
       "trigger": 372.25,
-      "target1": 409.91,
-      "sl": 361.39,
+      "target1": 410.78,
+      "sl": 361.63,
       "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b9372.25 with Accumulation structure.",
-      "change_pct": 3.05
+      "change_pct": 3.19
     },
     {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi Ltd",
-      "current_price": 4164.3,
+      "current_price": 4174.0,
       "trigger": 4163.31,
-      "target1": 4586.98,
-      "sl": 3859.97,
+      "target1": 4603.34,
+      "sl": 3864.87,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b94,163.31 with Accumulation structure.",
-      "change_pct": 6.04
+      "change_pct": 6.29
     },
     {
-      "symbol": "GRSE",
-      "name": "Garden Reach Shipbuilders & Enginers Ltd",
-      "current_price": 2244.1,
-      "trigger": 2278.75,
-      "target1": 2536.82,
-      "sl": 2033.34,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b92,278.75 with Accumulation structure.",
-      "change_pct": 1.6
+      "symbol": "ENGINERSIN",
+      "name": "Engineers India Ltd",
+      "current_price": 318.5,
+      "trigger": 324.3,
+      "target1": 346.71,
+      "sl": 298.19,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9324.30 with Accumulation structure.",
+      "change_pct": 5.17
     }
   ],
   "risk_warning": "Defensive alert on Oricon Enterprises Ltd, Kross Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "09 Dec 2026, 09:01 AM",
+  "timestamp": "09 Dec 2026, 09:16 AM",
   "date_tag": "2026-12-09",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25905.05,
-      "change_pct": -0.12,
+      "price": 25923.9,
+      "change_pct": -0.04,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84346.94,
-      "change_pct": -0.07,
-      "status": "down"
+      "price": 84467.54,
+      "change_pct": 0.07,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.49,
-      "change_pct": 0.24,
-      "status": "up"
+      "price": 82.25,
+      "change_pct": -0.05,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.53,
-      "change_pct": -0.22,
+      "price": 92.59,
+      "change_pct": -0.15,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 85,
-    "declines": 111,
+    "advances": 86,
+    "declines": 107,
     "total": 196
   }
 }
