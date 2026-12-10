@@ -1,12 +1,12 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25700,
+  "nifty_support": 25650,
   "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.03.",
-    "Universe breadth shows 73 advancing vs 122 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.01.",
+    "Universe breadth shows 66 advancing vs 128 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
@@ -22,39 +22,39 @@
     {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Ltd",
-      "current_price": 588.6,
+      "current_price": 583.2,
       "trigger": 539.03,
-      "target1": 700.3,
-      "sl": 508.17,
+      "target1": 690.36,
+      "sl": 506.04,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 18.23
+      "change_pct": 17.14
     },
     {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Ltd",
-      "current_price": 174.49,
-      "trigger": 178.26,
-      "target1": 248.12,
-      "sl": 121.48,
-      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9178.26 with Accumulation structure.",
-      "change_pct": 5.84
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 534.75,
+      "trigger": 538.08,
+      "target1": 649.88,
+      "sl": 451.86,
+      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9538.08 with Accumulation structure.",
+      "change_pct": -0.12
     }
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 04:46 AM",
+  "timestamp": "10 Dec 2026, 05:01 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25910.25,
-      "change_pct": -0.2,
+      "price": 25871.9,
+      "change_pct": -0.35,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84437.92,
-      "change_pct": -0.09,
+      "price": 84465.3,
+      "change_pct": -0.06,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.03,
-      "change_pct": -0.32,
+      "price": 82.01,
+      "change_pct": -0.34,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.61,
-      "change_pct": 0.08,
+      "price": 92.64,
+      "change_pct": 0.11,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 73,
-    "declines": 122,
+    "advances": 66,
+    "declines": 128,
     "total": 196
   }
 }
