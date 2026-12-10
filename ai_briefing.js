@@ -2,11 +2,11 @@ window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25650,
-  "nifty_resistance": 26100,
+  "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.01.",
-    "Universe breadth shows 66 advancing vs 128 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.03.",
+    "Universe breadth shows 65 advancing vs 129 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
     {
@@ -22,12 +22,12 @@ window.AI_BRIEFING = {
     {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Ltd",
-      "current_price": 583.2,
+      "current_price": 586.05,
       "trigger": 539.03,
-      "target1": 690.36,
-      "sl": 506.04,
+      "target1": 695.6,
+      "sl": 507.17,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 17.14
+      "change_pct": 17.72
     },
     {
       "symbol": "UNIVPHOTO",
@@ -42,19 +42,19 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 05:01 AM",
+  "timestamp": "10 Dec 2026, 05:16 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25871.9,
-      "change_pct": -0.35,
+      "price": 25864.6,
+      "change_pct": -0.38,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84465.3,
-      "change_pct": -0.06,
+      "price": 84353.96,
+      "change_pct": -0.19,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.01,
-      "change_pct": -0.34,
-      "status": "down"
+      "price": 82.03,
+      "change_pct": 0.02,
+      "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.64,
-      "change_pct": 0.11,
+      "price": 92.68,
+      "change_pct": 0.15,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 66,
-    "declines": 128,
+    "advances": 65,
+    "declines": 129,
     "total": 196
   }
 };
