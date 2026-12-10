@@ -4,8 +4,8 @@ window.AI_BRIEFING = {
   "nifty_support": 25650,
   "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.11.",
-    "Universe breadth shows 69 advancing vs 125 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $81.95.",
+    "Universe breadth shows 64 advancing vs 131 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
   ],
   "top_setups": [
@@ -22,12 +22,12 @@ window.AI_BRIEFING = {
     {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Ltd",
-      "current_price": 588.0,
+      "current_price": 585.9,
       "trigger": 539.03,
-      "target1": 699.2,
-      "sl": 507.94,
+      "target1": 695.33,
+      "sl": 507.11,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 18.11
+      "change_pct": 17.69
     },
     {
       "symbol": "UNIVPHOTO",
@@ -42,19 +42,19 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 05:31 AM",
+  "timestamp": "10 Dec 2026, 05:46 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25869.3,
-      "change_pct": -0.36,
+      "price": 25875.25,
+      "change_pct": -0.34,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84285.68,
-      "change_pct": -0.27,
+      "price": 84368.51,
+      "change_pct": -0.17,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.11,
-      "change_pct": 0.12,
-      "status": "up"
+      "price": 81.95,
+      "change_pct": -0.07,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.64,
-      "change_pct": 0.1,
+      "price": 92.6,
+      "change_pct": 0.06,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 69,
-    "declines": 125,
+    "advances": 64,
+    "declines": 131,
     "total": 196
   }
 };
