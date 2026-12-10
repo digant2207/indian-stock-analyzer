@@ -2,11 +2,11 @@ window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25650,
-  "nifty_resistance": 26100,
+  "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $81.95.",
-    "Universe breadth shows 64 advancing vs 131 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.13.",
+    "Universe breadth shows 66 advancing vs 130 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
     {
@@ -22,12 +22,12 @@ window.AI_BRIEFING = {
     {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Ltd",
-      "current_price": 585.9,
+      "current_price": 583.75,
       "trigger": 539.03,
-      "target1": 695.33,
-      "sl": 507.11,
+      "target1": 691.37,
+      "sl": 506.26,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 17.69
+      "change_pct": 17.25
     },
     {
       "symbol": "UNIVPHOTO",
@@ -40,21 +40,21 @@ window.AI_BRIEFING = {
       "change_pct": -0.12
     }
   ],
-  "risk_warning": "Defensive alert on Zenith Exports Ltd, Steel Authority of India due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Steel Authority of India, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 05:46 AM",
+  "timestamp": "10 Dec 2026, 06:01 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25875.25,
-      "change_pct": -0.34,
+      "price": 25867.35,
+      "change_pct": -0.37,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84368.51,
-      "change_pct": -0.17,
+      "price": 84363.59,
+      "change_pct": -0.18,
       "status": "down"
     },
     "S&P 500": {
@@ -71,9 +71,9 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.95,
-      "change_pct": -0.07,
-      "status": "down"
+      "price": 82.13,
+      "change_pct": 0.15,
+      "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 64,
-    "declines": 131,
+    "advances": 66,
+    "declines": 130,
     "total": 196
   }
 };
