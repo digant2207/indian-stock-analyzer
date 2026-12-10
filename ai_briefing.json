@@ -4,8 +4,8 @@
   "nifty_support": 25700,
   "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $81.94.",
-    "Universe breadth shows 66 advancing vs 128 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.03.",
+    "Universe breadth shows 73 advancing vs 122 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
@@ -20,41 +20,41 @@
       "change_pct": 20.14
     },
     {
-      "symbol": "ELECON",
-      "name": "Elecon Engineering Company Ltd",
-      "current_price": 456.4,
-      "trigger": 464.38,
-      "target1": 483.31,
-      "sl": 437.02,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b9464.38 with Accumulation structure.",
-      "change_pct": 4.33
-    },
-    {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Ltd",
-      "current_price": 585.65,
+      "current_price": 588.6,
       "trigger": 539.03,
-      "target1": 694.87,
-      "sl": 507.01,
+      "target1": 700.3,
+      "sl": 508.17,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 17.64
+      "change_pct": 18.23
+    },
+    {
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Ltd",
+      "current_price": 174.49,
+      "trigger": 178.26,
+      "target1": 248.12,
+      "sl": 121.48,
+      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9178.26 with Accumulation structure.",
+      "change_pct": 5.84
     }
   ],
   "risk_warning": "Defensive alert on Zenith Exports Ltd, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 04:31 AM",
+  "timestamp": "10 Dec 2026, 04:46 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25892.5,
-      "change_pct": -0.27,
+      "price": 25910.25,
+      "change_pct": -0.2,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84491.13,
-      "change_pct": -0.03,
+      "price": 84437.92,
+      "change_pct": -0.09,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.94,
-      "change_pct": -0.43,
+      "price": 82.03,
+      "change_pct": -0.32,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.56,
-      "change_pct": 0.02,
+      "price": 92.61,
+      "change_pct": 0.08,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 66,
-    "declines": 128,
+    "advances": 73,
+    "declines": 122,
     "total": 196
   }
 }
