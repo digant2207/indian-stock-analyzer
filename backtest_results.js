@@ -1,7 +1,7 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 22.1,
+  "overall_win_rate": 22.0,
   "overall_avg_return_per_trade": -2.8,
   "symbol_details": [
     {
@@ -142,11 +142,11 @@ window.backtestData = {
     },
     {
       "symbol": "BBL.NS",
-      "total_trades": 12,
-      "win_rate": 16.7,
-      "avg_return": -4.63,
+      "total_trades": 13,
+      "win_rate": 15.4,
+      "avg_return": -4.68,
       "total_wins": 2,
-      "total_losses": 10
+      "total_losses": 11
     },
     {
       "symbol": "BEL.NS",
