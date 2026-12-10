@@ -1,12 +1,12 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25700,
-  "nifty_resistance": 26100,
+  "nifty_support": 25650,
+  "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.10.",
-    "Universe breadth shows 66 advancing vs 130 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.26.",
+    "Universe breadth shows 64 advancing vs 131 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
     {
@@ -22,39 +22,39 @@ window.AI_BRIEFING = {
     {
       "symbol": "DCW",
       "name": "DCW Ltd",
-      "current_price": 49.07,
+      "current_price": 49.36,
       "trigger": 48.9,
-      "target1": 52.25,
-      "sl": 46.78,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b948.90 with Accumulation structure.",
-      "change_pct": 2.49
+      "target1": 52.73,
+      "sl": 46.93,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b948.90 with Accumulation structure.",
+      "change_pct": 3.09
     },
     {
-      "symbol": "SHANTIGEAR",
-      "name": "Shanthi Gears Ltd",
-      "current_price": 583.85,
-      "trigger": 539.03,
-      "target1": 691.56,
-      "sl": 506.3,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 17.27
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics Ltd",
+      "current_price": 5512.0,
+      "trigger": 5584.65,
+      "target1": 6527.82,
+      "sl": 4780.61,
+      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b95,584.65 with Accumulation structure.",
+      "change_pct": 1.36
     }
   ],
-  "risk_warning": "Defensive alert on Steel Authority of India, Zenith Exports Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Steel Authority of India, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 06:45 AM",
+  "timestamp": "10 Dec 2026, 07:01 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25888.85,
-      "change_pct": -0.29,
+      "price": 25852.4,
+      "change_pct": -0.43,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84328.57,
-      "change_pct": -0.22,
+      "price": 84423.66,
+      "change_pct": -0.11,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.1,
-      "change_pct": 0.11,
+      "price": 82.26,
+      "change_pct": 0.3,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.65,
-      "change_pct": 0.12,
+      "price": 92.68,
+      "change_pct": 0.14,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 66,
-    "declines": 130,
+    "advances": 64,
+    "declines": 131,
     "total": 196
   }
 };
