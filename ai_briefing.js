@@ -4,58 +4,58 @@ window.AI_BRIEFING = {
   "nifty_support": 25700,
   "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $81.88.",
-    "Universe breadth shows 70 advancing vs 126 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $81.94.",
+    "Universe breadth shows 66 advancing vs 128 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
-      "symbol": "ELECON",
-      "name": "Elecon Engineering Company Ltd",
-      "current_price": 462.4,
-      "trigger": 464.38,
-      "target1": 492.23,
-      "sl": 440.92,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9464.38 with Accumulation structure.",
-      "change_pct": 5.7
-    },
-    {
       "symbol": "HPL",
       "name": "HPL Electric & Power Ltd",
-      "current_price": 276.19,
+      "current_price": 288.4,
       "trigger": 269.54,
-      "target1": 311.92,
-      "sl": 250.47,
-      "rationale": "High Technical Score (34.0/100), 0.0% to Buy Trigger \u20b9269.54 with Accumulation structure.",
-      "change_pct": 15.05
+      "target1": 335.23,
+      "sl": 254.68,
+      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b9269.54 with Accumulation structure.",
+      "change_pct": 20.14
+    },
+    {
+      "symbol": "ELECON",
+      "name": "Elecon Engineering Company Ltd",
+      "current_price": 456.4,
+      "trigger": 464.38,
+      "target1": 483.31,
+      "sl": 437.02,
+      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b9464.38 with Accumulation structure.",
+      "change_pct": 4.33
     },
     {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Ltd",
-      "current_price": 589.65,
+      "current_price": 585.65,
       "trigger": 539.03,
-      "target1": 702.24,
-      "sl": 508.58,
+      "target1": 694.87,
+      "sl": 507.01,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9539.03 with Accumulation structure.",
-      "change_pct": 18.44
+      "change_pct": 17.64
     }
   ],
-  "risk_warning": "Defensive alert on Steel Authority of India, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zenith Exports Ltd, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 04:16 AM",
+  "timestamp": "10 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25906.45,
-      "change_pct": -0.22,
+      "price": 25892.5,
+      "change_pct": -0.27,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84799.1,
-      "change_pct": 0.34,
-      "status": "up"
+      "price": 84491.13,
+      "change_pct": -0.03,
+      "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.88,
-      "change_pct": -0.5,
+      "price": 81.94,
+      "change_pct": -0.43,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.51,
-      "change_pct": -0.03,
-      "status": "down"
+      "price": 92.56,
+      "change_pct": 0.02,
+      "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 70,
-    "declines": 126,
+    "advances": 66,
+    "declines": 128,
     "total": 196
   }
 };
