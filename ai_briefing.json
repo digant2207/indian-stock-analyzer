@@ -4,8 +4,8 @@
   "nifty_support": 25650,
   "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.26.",
-    "Universe breadth shows 64 advancing vs 131 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.21.",
+    "Universe breadth shows 63 advancing vs 131 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
@@ -22,39 +22,39 @@
     {
       "symbol": "DCW",
       "name": "DCW Ltd",
-      "current_price": 49.36,
+      "current_price": 49.54,
       "trigger": 48.9,
-      "target1": 52.73,
-      "sl": 46.93,
+      "target1": 53.04,
+      "sl": 47.02,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b948.90 with Accumulation structure.",
-      "change_pct": 3.09
+      "change_pct": 3.47
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5512.0,
+      "current_price": 5492.5,
       "trigger": 5584.65,
-      "target1": 6527.82,
-      "sl": 4780.61,
+      "target1": 6503.4,
+      "sl": 4764.65,
       "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b95,584.65 with Accumulation structure.",
-      "change_pct": 1.36
+      "change_pct": 1.0
     }
   ],
   "risk_warning": "Defensive alert on Steel Authority of India, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 07:01 AM",
+  "timestamp": "10 Dec 2026, 07:16 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25852.4,
-      "change_pct": -0.43,
+      "price": 25844.35,
+      "change_pct": -0.46,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84423.66,
-      "change_pct": -0.11,
+      "price": 84298.12,
+      "change_pct": -0.25,
       "status": "down"
     },
     "S&P 500": {
@@ -71,19 +71,19 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.26,
-      "change_pct": 0.3,
+      "price": 82.21,
+      "change_pct": 0.24,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.68,
-      "change_pct": 0.14,
+      "price": 92.72,
+      "change_pct": 0.19,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 64,
+    "advances": 63,
     "declines": 131,
     "total": 196
   }
