@@ -1,11 +1,11 @@
 window.AI_BRIEFING = {
-  "stance": "DEFENSIVE CAUTION",
-  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "stance": "BULLISH BIAS",
+  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
   "nifty_support": 25750,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 0.26% with Brent Crude hovering around $82.06.",
-    "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $81.76.",
+    "Universe breadth shows 99 advancing vs 95 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
   ],
   "top_setups": [
@@ -20,16 +20,6 @@ window.AI_BRIEFING = {
       "change_pct": 2.97
     },
     {
-      "symbol": "GESHIP",
-      "name": "Great Eastern Shipping Company Ltd",
-      "current_price": 1725.9,
-      "trigger": 1753.5,
-      "target1": 1988.18,
-      "sl": 1537.06,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,753.50 with Accumulation structure.",
-      "change_pct": 4.21
-    },
-    {
       "symbol": "MPHASIS",
       "name": "Mphasis Ltd",
       "current_price": 2523.9,
@@ -38,12 +28,22 @@ window.AI_BRIEFING = {
       "sl": 2380.21,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b92,580.05 with Accumulation structure.",
       "change_pct": 2.66
+    },
+    {
+      "symbol": "TATAELXSI",
+      "name": "Tata Elxsi Ltd",
+      "current_price": 4180.0,
+      "trigger": 4163.31,
+      "target1": 4613.52,
+      "sl": 3867.87,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b94,163.31 with Accumulation structure.",
+      "change_pct": 6.44
     }
   ],
   "risk_warning": "Defensive alert on Oricon Enterprises Ltd, Kross Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "09 Dec 2026, 05:54 PM",
-  "date_tag": "2026-12-09",
+  "timestamp": "10 Dec 2026, 03:31 AM",
+  "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -53,38 +53,38 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84492.79,
-      "change_pct": 0.1,
+      "price": 84512.45,
+      "change_pct": 0.13,
       "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7237.93,
-      "change_pct": -0.26,
-      "status": "down"
+      "price": 7258.07,
+      "change_pct": 0.01,
+      "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23976.3,
-      "change_pct": -0.21,
-      "status": "down"
+      "price": 24063.38,
+      "change_pct": 0.16,
+      "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.06,
-      "change_pct": -0.28,
+      "price": 81.76,
+      "change_pct": -0.64,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.43,
-      "change_pct": -0.32,
-      "status": "down"
+      "price": 92.56,
+      "change_pct": 0.01,
+      "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 85,
-    "declines": 110,
+    "advances": 99,
+    "declines": 95,
     "total": 196
   }
 };
