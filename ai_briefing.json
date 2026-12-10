@@ -4,20 +4,20 @@
   "nifty_support": 25550,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $81.65.",
-    "Universe breadth shows 56 advancing vs 140 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $81.81.",
+    "Universe breadth shows 57 advancing vs 138 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 436.8,
+      "current_price": 437.2,
       "trigger": 440.68,
-      "target1": 467.72,
-      "sl": 414.54,
+      "target1": 468.3,
+      "sl": 414.81,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9440.68 with Accumulation structure.",
-      "change_pct": 1.62
+      "change_pct": 1.71
     },
     {
       "symbol": "HPL",
@@ -32,29 +32,29 @@
     {
       "symbol": "GRSE",
       "name": "Garden Reach Shipbuilders & Enginers Ltd",
-      "current_price": 2244.6,
+      "current_price": 2247.4,
       "trigger": 2293.58,
-      "target1": 2543.33,
-      "sl": 2029.51,
+      "target1": 2546.91,
+      "sl": 2031.75,
       "rationale": "High Technical Score (28.0/100), 0.0% to Buy Trigger \u20b92,293.58 with Accumulation structure.",
-      "change_pct": -0.2
+      "change_pct": -0.07
     }
   ],
   "risk_warning": "Defensive alert on Edelweiss Financial Services Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 09:16 AM",
+  "timestamp": "10 Dec 2026, 09:31 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25761.6,
-      "change_pct": -0.78,
+      "price": 25742.8,
+      "change_pct": -0.85,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84001.4,
-      "change_pct": -0.6,
+      "price": 83985.63,
+      "change_pct": -0.62,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.65,
-      "change_pct": -0.44,
+      "price": 81.81,
+      "change_pct": -0.24,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.78,
-      "change_pct": 0.25,
+      "price": 92.8,
+      "change_pct": 0.28,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 56,
-    "declines": 140,
+    "advances": 57,
+    "declines": 138,
     "total": 196
   }
 }
