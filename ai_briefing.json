@@ -1,61 +1,61 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25550,
+  "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.14.",
-    "Universe breadth shows 52 advancing vs 143 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.15.",
+    "Universe breadth shows 50 advancing vs 146 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 435.35,
+      "current_price": 435.0,
       "trigger": 440.68,
-      "target1": 465.63,
-      "sl": 413.55,
+      "target1": 465.13,
+      "sl": 413.3,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9440.68 with Accumulation structure.",
-      "change_pct": 1.28
+      "change_pct": 1.2
+    },
+    {
+      "symbol": "GRSE",
+      "name": "Garden Reach Shipbuilders & Enginers Ltd",
+      "current_price": 2244.0,
+      "trigger": 2293.58,
+      "target1": 2542.57,
+      "sl": 2029.03,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b92,293.58 with Accumulation structure.",
+      "change_pct": -0.22
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5477.5,
+      "current_price": 5478.0,
       "trigger": 5584.65,
-      "target1": 6484.83,
-      "sl": 4752.22,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b95,584.65 with Accumulation structure.",
-      "change_pct": 0.73
-    },
-    {
-      "symbol": "HPL",
-      "name": "HPL Electric & Power Ltd",
-      "current_price": 288.4,
-      "trigger": 269.54,
-      "target1": 335.01,
-      "sl": 254.84,
-      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b9269.54 with Accumulation structure.",
-      "change_pct": 20.0
+      "target1": 6485.45,
+      "sl": 4752.64,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b95,584.65 with Accumulation structure.",
+      "change_pct": 0.74
     }
   ],
-  "risk_warning": "Defensive alert on Steel Authority of India, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Vishal Mega Mart Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 09:46 AM",
+  "timestamp": "10 Dec 2026, 10:01 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25739.45,
-      "change_pct": -0.86,
+      "price": 25722.0,
+      "change_pct": -0.93,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83917.99,
-      "change_pct": -0.7,
-      "status": "down"
+      "price": 84512.45,
+      "change_pct": 0.0,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.14,
-      "change_pct": 0.16,
+      "price": 82.15,
+      "change_pct": 0.17,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.72,
-      "change_pct": 0.19,
+      "price": 92.76,
+      "change_pct": 0.24,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 52,
-    "declines": 143,
+    "advances": 50,
+    "declines": 146,
     "total": 196
   }
 }
