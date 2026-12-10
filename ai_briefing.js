@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.51.",
+    "US Markets closed up 0.01% with Brent Crude hovering around $82.34.",
     "Universe breadth shows 56 advancing vs 140 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Reliance Industries Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 10:31 AM",
+  "timestamp": "10 Dec 2026, 10:46 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83968.29,
-      "change_pct": -0.64,
+      "price": 83839.77,
+      "change_pct": -0.8,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.51,
-      "change_pct": 0.61,
+      "price": 82.34,
+      "change_pct": 0.4,
       "status": "up"
     },
     "USD/INR": {
