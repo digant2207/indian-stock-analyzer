@@ -1,14 +1,24 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25650,
-  "nifty_resistance": 26050,
+  "nifty_support": 25600,
+  "nifty_resistance": 26000,
   "executive_bullets": [
-    "US Markets closed up 0.01% with Brent Crude hovering around $82.02.",
-    "Universe breadth shows 57 advancing vs 137 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
+    "US Markets closed up 0.01% with Brent Crude hovering around $81.83.",
+    "Universe breadth shows 53 advancing vs 140 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
   ],
   "top_setups": [
+    {
+      "symbol": "APOLLOTYRE",
+      "name": "Apollo Tyres Ltd",
+      "current_price": 440.5,
+      "trigger": 440.68,
+      "target1": 472.61,
+      "sl": 417.38,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9440.68 with Accumulation structure.",
+      "change_pct": 5.74
+    },
     {
       "symbol": "HPL",
       "name": "HPL Electric & Power Ltd",
@@ -22,39 +32,29 @@ window.AI_BRIEFING = {
     {
       "symbol": "DCW",
       "name": "DCW Ltd",
-      "current_price": 49.39,
+      "current_price": 49.36,
       "trigger": 48.9,
-      "target1": 52.78,
-      "sl": 46.95,
+      "target1": 52.73,
+      "sl": 46.93,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b948.90 with Accumulation structure.",
-      "change_pct": 3.15
-    },
-    {
-      "symbol": "HAL",
-      "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5490.0,
-      "trigger": 5584.65,
-      "target1": 6500.29,
-      "sl": 4762.59,
-      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b95,584.65 with Accumulation structure.",
-      "change_pct": 0.96
+      "change_pct": 3.09
     }
   ],
   "risk_warning": "Defensive alert on Steel Authority of India, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "10 Dec 2026, 07:31 AM",
+  "timestamp": "10 Dec 2026, 07:46 AM",
   "date_tag": "2026-12-10",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25842.0,
-      "change_pct": -0.47,
+      "price": 25802.45,
+      "change_pct": -0.62,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84272.35,
-      "change_pct": -0.28,
+      "price": 84288.08,
+      "change_pct": -0.27,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.02,
-      "change_pct": 0.01,
-      "status": "up"
+      "price": 81.83,
+      "change_pct": -0.22,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.7,
-      "change_pct": 0.17,
+      "price": 92.66,
+      "change_pct": 0.13,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 57,
-    "declines": 137,
+    "advances": 53,
+    "declines": 140,
     "total": 196
   }
 };
