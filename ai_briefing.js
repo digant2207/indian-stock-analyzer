@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed down 2.91% with Brent Crude hovering around $79.16.",
-    "Universe breadth shows 45 advancing vs 151 declining stocks across 196 scanned equities.",
+    "US Markets closed down 2.91% with Brent Crude hovering around $79.28.",
+    "Universe breadth shows 47 advancing vs 149 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 452.0,
+      "current_price": 451.0,
       "trigger": 441.63,
-      "target1": 493.05,
-      "sl": 422.45,
+      "target1": 491.4,
+      "sl": 421.92,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b9441.63 with Accumulation structure.",
-      "change_pct": 3.74
+      "change_pct": 3.51
     },
     {
       "symbol": "HPL",
       "name": "HPL Electric & Power Ltd",
-      "current_price": 317.23,
+      "current_price": 316.21,
       "trigger": 269.54,
-      "target1": 391.3,
-      "sl": 263.9,
+      "target1": 389.3,
+      "sl": 263.58,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9269.54 with Accumulation structure.",
-      "change_pct": 31.99
+      "change_pct": 31.57
     },
     {
       "symbol": "DCW",
       "name": "DCW Ltd",
-      "current_price": 50.28,
+      "current_price": 50.36,
       "trigger": 50.32,
-      "target1": 54.7,
-      "sl": 47.1,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b950.32 with Accumulation structure.",
-      "change_pct": 3.01
+      "target1": 54.83,
+      "sl": 47.14,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b950.32 with Accumulation structure.",
+      "change_pct": 3.18
     }
   ],
-  "risk_warning": "Defensive alert on Central Depository Services (India) Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on PI Industries Ltd, Central Depository Services (India) Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 06:31 AM",
+  "timestamp": "11 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25689.25,
-      "change_pct": -0.12,
+      "price": 25694.6,
+      "change_pct": -0.1,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83775.31,
-      "change_pct": -0.08,
+      "price": 83762.07,
+      "change_pct": -0.09,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.16,
-      "change_pct": -3.36,
+      "price": 79.28,
+      "change_pct": -3.21,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.72,
-      "change_pct": 0.24,
+      "price": 92.74,
+      "change_pct": 0.26,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 45,
-    "declines": 151,
+    "advances": 47,
+    "declines": 149,
     "total": 196
   }
 };
