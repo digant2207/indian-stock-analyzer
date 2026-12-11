@@ -4,57 +4,57 @@
   "nifty_support": 25700,
   "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed down 2.91% with Brent Crude hovering around $77.91.",
-    "Universe breadth shows 81 advancing vs 114 declining stocks across 196 scanned equities.",
+    "US Markets closed down 2.91% with Brent Crude hovering around $77.95.",
+    "Universe breadth shows 84 advancing vs 111 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 454.1,
+      "current_price": 456.5,
       "trigger": 441.63,
-      "target1": 496.56,
-      "sl": 423.53,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b9441.63 with Accumulation structure.",
-      "change_pct": 4.22
+      "target1": 500.63,
+      "sl": 424.73,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9441.63 with Accumulation structure.",
+      "change_pct": 4.77
     },
     {
       "symbol": "HPL",
       "name": "HPL Electric & Power Ltd",
-      "current_price": 317.09,
+      "current_price": 316.85,
       "trigger": 289.84,
-      "target1": 401.32,
-      "sl": 256.44,
+      "target1": 400.89,
+      "sl": 256.34,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9289.84 with Accumulation structure.",
-      "change_pct": 9.95
+      "change_pct": 9.86
     },
     {
       "symbol": "DCW",
       "name": "DCW Ltd",
-      "current_price": 52.36,
+      "current_price": 53.14,
       "trigger": 50.32,
-      "target1": 58.34,
-      "sl": 48.06,
+      "target1": 59.77,
+      "sl": 48.37,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b950.32 with Accumulation structure.",
-      "change_pct": 7.27
+      "change_pct": 8.87
     }
   ],
   "risk_warning": "Defensive alert on PI Industries Ltd, Central Depository Services (India) Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 09:01 AM",
+  "timestamp": "11 Dec 2026, 09:16 AM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25904.85,
-      "change_pct": 0.72,
+      "price": 25913.2,
+      "change_pct": 0.75,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84687.32,
-      "change_pct": 1.01,
+      "price": 84549.09,
+      "change_pct": 0.85,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.91,
-      "change_pct": -4.88,
+      "price": 77.95,
+      "change_pct": -4.83,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.36,
-      "change_pct": -0.15,
+      "price": 92.42,
+      "change_pct": -0.08,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 81,
-    "declines": 114,
+    "advances": 84,
+    "declines": 111,
     "total": 196
   }
 }
