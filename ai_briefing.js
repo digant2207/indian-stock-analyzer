@@ -4,14 +4,14 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 0.50% with Brent Crude hovering around $77.08.",
+    "US Markets closed up 0.31% with Brent Crude hovering around $76.97.",
     "Universe breadth shows 56 advancing vs 140 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [],
   "risk_warning": "Defensive alert on Edelweiss Financial Services Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 08:00 PM",
+  "timestamp": "11 Dec 2026, 08:23 PM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
@@ -28,20 +28,20 @@ window.AI_BRIEFING = {
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7081.53,
-      "change_pct": 0.5,
+      "price": 7068.62,
+      "change_pct": 0.31,
       "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23599.04,
-      "change_pct": 1.13,
+      "price": 23555.71,
+      "change_pct": 0.95,
       "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.08,
-      "change_pct": -5.9,
+      "price": 76.97,
+      "change_pct": -6.03,
       "status": "down"
     },
     "USD/INR": {
