@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed down 2.91% with Brent Crude hovering around $79.53.",
-    "Universe breadth shows 44 advancing vs 152 declining stocks across 196 scanned equities.",
+    "US Markets closed down 2.91% with Brent Crude hovering around $79.35.",
+    "Universe breadth shows 42 advancing vs 154 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 448.8,
+      "current_price": 453.3,
       "trigger": 441.63,
-      "target1": 487.81,
-      "sl": 420.72,
+      "target1": 495.21,
+      "sl": 423.12,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b9441.63 with Accumulation structure.",
-      "change_pct": 3.01
+      "change_pct": 4.04
     },
     {
       "symbol": "HPL",
       "name": "HPL Electric & Power Ltd",
-      "current_price": 316.09,
+      "current_price": 314.01,
       "trigger": 269.54,
-      "target1": 389.07,
-      "sl": 263.55,
+      "target1": 385.0,
+      "sl": 262.9,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9269.54 with Accumulation structure.",
-      "change_pct": 31.52
+      "change_pct": 30.65
     },
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs Ltd",
-      "current_price": 2737.0,
-      "trigger": 2782.15,
-      "target1": 3182.66,
-      "sl": 2416.13,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b92,782.15 with Accumulation structure.",
-      "change_pct": -0.11
+      "symbol": "VIJAYA",
+      "name": "Vijaya Diagnostic Centre Ltd",
+      "current_price": 1640.9,
+      "trigger": 1666.53,
+      "target1": 1762.01,
+      "sl": 1553.7,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,666.53 with Accumulation structure.",
+      "change_pct": 2.65
     }
   ],
-  "risk_warning": "Defensive alert on Central Depository Services (India) Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Kaushalya Infrastructure Dev Corp Ltd, Central Depository Services (India) Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 05:46 AM",
+  "timestamp": "11 Dec 2026, 06:01 AM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25638.0,
-      "change_pct": -0.32,
+      "price": 25666.4,
+      "change_pct": -0.21,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83694.62,
-      "change_pct": -0.17,
+      "price": 83563.54,
+      "change_pct": -0.33,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.53,
-      "change_pct": -2.91,
+      "price": 79.35,
+      "change_pct": -3.13,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.63,
-      "change_pct": 0.14,
+      "price": 92.64,
+      "change_pct": 0.15,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 44,
-    "declines": 152,
+    "advances": 42,
+    "declines": 154,
     "total": 196
   }
 };
