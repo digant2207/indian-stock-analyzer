@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25700,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 2.91% with Brent Crude hovering around $78.08.",
+    "US Markets closed down 2.91% with Brent Crude hovering around $77.73.",
     "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on PI Industries Ltd, Central Depository Services (India) Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 10:31 AM",
+  "timestamp": "11 Dec 2026, 10:46 AM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.08,
-      "change_pct": -4.68,
+      "price": 77.73,
+      "change_pct": -5.1,
       "status": "down"
     },
     "USD/INR": {
