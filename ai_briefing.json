@@ -1,54 +1,54 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25500,
-  "nifty_resistance": 25950,
+  "nifty_support": 25350,
+  "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed down 2.91% with Brent Crude hovering around $80.10.",
-    "Universe breadth shows 64 advancing vs 131 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
+    "US Markets closed down 2.91% with Brent Crude hovering around $80.12.",
+    "Universe breadth shows 20 advancing vs 176 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
+      "symbol": "HPL",
+      "name": "HPL Electric & Power Ltd",
+      "current_price": 302.55,
+      "trigger": 269.54,
+      "target1": 362.59,
+      "sl": 259.32,
+      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b9269.54 with Accumulation structure.",
+      "change_pct": 25.88
+    },
+    {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 435.7,
-      "trigger": 440.68,
-      "target1": 466.13,
-      "sl": 413.79,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9440.68 with Accumulation structure.",
-      "change_pct": 1.36
+      "current_price": 435.55,
+      "trigger": 441.63,
+      "target1": 467.92,
+      "sl": 412.24,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9441.63 with Accumulation structure.",
+      "change_pct": -0.03
     },
     {
-      "symbol": "BEL",
-      "name": "Bharat Electronics Ltd",
-      "current_price": 419.3,
-      "trigger": 429.66,
-      "target1": 449.84,
-      "sl": 397.31,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9429.66 with Accumulation structure.",
-      "change_pct": 1.85
-    },
-    {
-      "symbol": "GRSE",
-      "name": "Garden Reach Shipbuilders & Enginers Ltd",
-      "current_price": 2245.4,
-      "trigger": 2293.58,
-      "target1": 2544.35,
-      "sl": 2030.15,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b92,293.58 with Accumulation structure.",
-      "change_pct": -0.16
+      "symbol": "COFORGE",
+      "name": "Coforge Ltd",
+      "current_price": 2243.7,
+      "trigger": 2286.56,
+      "target1": 2584.25,
+      "sl": 1998.5,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b92,286.56 with Accumulation structure.",
+      "change_pct": 0.39
     }
   ],
-  "risk_warning": "Defensive alert on Reliance Industries Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Tata Communications, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 03:31 AM",
+  "timestamp": "11 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25719.45,
-      "change_pct": -0.94,
+      "price": 25561.45,
+      "change_pct": -0.61,
       "status": "down"
     },
     "Sensex": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.1,
-      "change_pct": -2.33,
+      "price": 80.12,
+      "change_pct": -2.3,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.78,
-      "change_pct": 0.3,
+      "price": 92.73,
+      "change_pct": 0.25,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 64,
-    "declines": 131,
+    "advances": 20,
+    "declines": 176,
     "total": 196
   }
 }
