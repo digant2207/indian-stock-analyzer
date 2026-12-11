@@ -1,78 +1,47 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25700,
-  "nifty_resistance": 26150,
+  "nifty_support": 25500,
+  "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $77.13.",
-    "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
+    "US Markets closed up 0.50% with Brent Crude hovering around $77.08.",
+    "Universe breadth shows 56 advancing vs 140 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
-  "top_setups": [
-    {
-      "symbol": "APOLLOTYRE",
-      "name": "Apollo Tyres Ltd",
-      "current_price": 456.8,
-      "trigger": 441.63,
-      "target1": 501.14,
-      "sl": 424.88,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9441.63 with Accumulation structure.",
-      "change_pct": 4.84
-    },
-    {
-      "symbol": "HPL",
-      "name": "HPL Electric & Power Ltd",
-      "current_price": 329.17,
-      "trigger": 289.84,
-      "target1": 423.35,
-      "sl": 261.36,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9289.84 with Accumulation structure.",
-      "change_pct": 14.14
-    },
-    {
-      "symbol": "DCW",
-      "name": "DCW Ltd",
-      "current_price": 53.74,
-      "trigger": 50.32,
-      "target1": 60.88,
-      "sl": 48.6,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b950.32 with Accumulation structure.",
-      "change_pct": 10.1
-    }
-  ],
-  "risk_warning": "Defensive alert on PI Industries Ltd, Central Depository Services (India) Ltd due to breakdown below support or elevated debt ratios.",
+  "top_setups": [],
+  "risk_warning": "Defensive alert on Edelweiss Financial Services Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "11 Dec 2026, 06:29 PM",
+  "timestamp": "11 Dec 2026, 08:00 PM",
   "date_tag": "2026-12-11",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25921.8,
-      "change_pct": 0.79,
-      "status": "up"
+      "price": 25719.45,
+      "change_pct": -0.94,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84623.56,
-      "change_pct": 0.93,
-      "status": "up"
+      "price": 83839.77,
+      "change_pct": -0.8,
+      "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7104.01,
-      "change_pct": 0.82,
+      "price": 7081.53,
+      "change_pct": 0.5,
       "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23652.02,
-      "change_pct": 1.36,
+      "price": 23599.04,
+      "change_pct": 1.13,
       "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.13,
-      "change_pct": -5.84,
+      "price": 77.08,
+      "change_pct": -5.9,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +52,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 85,
-    "declines": 110,
+    "advances": 56,
+    "declines": 140,
     "total": 196
   }
 };
