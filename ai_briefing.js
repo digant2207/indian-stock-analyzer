@@ -42,8 +42,8 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on PI Industries Ltd, Central Depository Services (India) Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "12 Dec 2026, 05:08 PM",
-  "date_tag": "2026-12-12",
+  "timestamp": "13 Dec 2026, 04:22 PM",
+  "date_tag": "2026-12-13",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
