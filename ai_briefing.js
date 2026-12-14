@@ -2,32 +2,32 @@ window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25700,
-  "nifty_resistance": 26100,
+  "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed up 0.28% with Brent Crude hovering around $78.23.",
-    "Universe breadth shows 73 advancing vs 121 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
+    "US Markets closed up 0.28% with Brent Crude hovering around $78.21.",
+    "Universe breadth shows 87 advancing vs 108 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 461.2,
+      "current_price": 462.5,
       "trigger": 459.62,
-      "target1": 516.98,
-      "sl": 421.04,
+      "target1": 519.06,
+      "sl": 421.78,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9459.62 with Accumulation structure.",
-      "change_pct": 0.96
+      "change_pct": 1.25
     },
     {
       "symbol": "CAMS",
       "name": "Computer Age Management Services Ltd",
-      "current_price": 762.0,
+      "current_price": 762.4,
       "trigger": 773.54,
-      "target1": 803.28,
-      "sl": 732.28,
+      "target1": 803.96,
+      "sl": 732.47,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9773.54 with Accumulation structure.",
-      "change_pct": 4.64
+      "change_pct": 4.7
     },
     {
       "symbol": "ANGELONE",
@@ -40,21 +40,21 @@ window.AI_BRIEFING = {
       "change_pct": 4.72
     }
   ],
-  "risk_warning": "Defensive alert on GNG Electronics Ltd, Chemcon Speciality Chemicals Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on GNG Electronics Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 10:01 AM",
+  "timestamp": "14 Dec 2026, 10:16 AM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25885.85,
-      "change_pct": -0.14,
-      "status": "down"
+      "price": 25931.5,
+      "change_pct": 0.04,
+      "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84307.71,
-      "change_pct": -0.35,
+      "price": 84403.59,
+      "change_pct": -0.24,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.23,
-      "change_pct": 1.33,
+      "price": 78.21,
+      "change_pct": 1.31,
       "status": "up"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 73,
-    "declines": 121,
+    "advances": 87,
+    "declines": 108,
     "total": 196
   }
 };
