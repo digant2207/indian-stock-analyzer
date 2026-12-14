@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25650,
   "nifty_resistance": 26050,
   "executive_bullets": [
-    "US Markets closed up 0.28% with Brent Crude hovering around $77.71.",
-    "Universe breadth shows 79 advancing vs 116 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.28% with Brent Crude hovering around $77.83.",
+    "Universe breadth shows 86 advancing vs 110 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
   ],
   "top_setups": [
     {
       "symbol": "CAMS",
       "name": "Computer Age Management Services Ltd",
-      "current_price": 760.5,
+      "current_price": 763.0,
       "trigger": 773.54,
-      "target1": 800.74,
-      "sl": 731.53,
+      "target1": 804.99,
+      "sl": 732.77,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9773.54 with Accumulation structure.",
-      "change_pct": 4.44
+      "change_pct": 4.78
     },
     {
       "symbol": "ANGELONE",
       "name": "Angel One Ltd",
-      "current_price": 405.5,
+      "current_price": 404.8,
       "trigger": 401.8,
-      "target1": 456.52,
-      "sl": 368.77,
+      "target1": 455.51,
+      "sl": 368.29,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9401.80 with Accumulation structure.",
-      "change_pct": 4.59
+      "change_pct": 4.41
     },
     {
       "symbol": "TATACOMM",
       "name": "Tata Communications",
-      "current_price": 1841.6,
+      "current_price": 1843.4,
       "trigger": 1863.72,
-      "target1": 1970.49,
-      "sl": 1748.8,
+      "target1": 1973.66,
+      "sl": 1749.61,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,863.72 with Accumulation structure.",
-      "change_pct": 6.18
+      "change_pct": 6.28
     }
   ],
   "risk_warning": "Defensive alert on GNG Electronics Ltd, Hero Motocorp Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 07:31 AM",
+  "timestamp": "14 Dec 2026, 07:46 AM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25853.7,
-      "change_pct": -0.26,
+      "price": 25863.4,
+      "change_pct": -0.23,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84398.83,
-      "change_pct": -0.24,
+      "price": 84297.11,
+      "change_pct": -0.36,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.71,
-      "change_pct": 0.66,
+      "price": 77.83,
+      "change_pct": 0.82,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.05,
-      "change_pct": -0.75,
+      "price": 92.06,
+      "change_pct": -0.74,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 79,
-    "declines": 116,
+    "advances": 86,
+    "declines": 110,
     "total": 196
   }
 };
