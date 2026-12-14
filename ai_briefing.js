@@ -1,59 +1,59 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25650,
-  "nifty_resistance": 26050,
+  "nifty_support": 25700,
+  "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.28% with Brent Crude hovering around $77.78.",
-    "Universe breadth shows 74 advancing vs 121 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,050."
+    "US Markets closed up 0.28% with Brent Crude hovering around $78.23.",
+    "Universe breadth shows 73 advancing vs 121 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
       "symbol": "APOLLOTYRE",
       "name": "Apollo Tyres Ltd",
-      "current_price": 462.25,
+      "current_price": 461.2,
       "trigger": 459.62,
-      "target1": 518.66,
-      "sl": 421.64,
+      "target1": 516.98,
+      "sl": 421.04,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9459.62 with Accumulation structure.",
-      "change_pct": 1.19
+      "change_pct": 0.96
     },
     {
       "symbol": "CAMS",
       "name": "Computer Age Management Services Ltd",
-      "current_price": 760.85,
+      "current_price": 762.0,
       "trigger": 773.54,
-      "target1": 801.33,
-      "sl": 731.7,
+      "target1": 803.28,
+      "sl": 732.28,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9773.54 with Accumulation structure.",
-      "change_pct": 4.48
+      "change_pct": 4.64
     },
     {
       "symbol": "ANGELONE",
       "name": "Angel One Ltd",
-      "current_price": 404.4,
+      "current_price": 406.0,
       "trigger": 401.8,
-      "target1": 454.94,
-      "sl": 368.01,
+      "target1": 457.24,
+      "sl": 369.11,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9401.80 with Accumulation structure.",
-      "change_pct": 4.31
+      "change_pct": 4.72
     }
   ],
-  "risk_warning": "Defensive alert on GNG Electronics Ltd, Hero Motocorp Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on GNG Electronics Ltd, Chemcon Speciality Chemicals Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 09:46 AM",
+  "timestamp": "14 Dec 2026, 10:01 AM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25851.95,
-      "change_pct": -0.27,
+      "price": 25885.85,
+      "change_pct": -0.14,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84308.5,
+      "price": 84307.71,
       "change_pct": -0.35,
       "status": "down"
     },
@@ -71,19 +71,19 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.78,
-      "change_pct": 0.75,
+      "price": 78.23,
+      "change_pct": 1.33,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.14,
-      "change_pct": -0.66,
+      "price": 92.17,
+      "change_pct": -0.62,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 74,
+    "advances": 73,
     "declines": 121,
     "total": 196
   }
