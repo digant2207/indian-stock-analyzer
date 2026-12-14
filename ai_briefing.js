@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25700,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed up 0.28% with Brent Crude hovering around $78.26.",
+    "US Markets closed down 0.61% with Brent Crude hovering around $78.09.",
     "Universe breadth shows 87 advancing vs 108 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on GNG Electronics Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 11:16 AM",
+  "timestamp": "14 Dec 2026, 05:49 PM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
@@ -53,32 +53,32 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84602.55,
-      "change_pct": -0.0,
-      "status": "up"
+      "price": 84350.42,
+      "change_pct": -0.3,
+      "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7066.17,
-      "change_pct": 0.28,
-      "status": "up"
+      "price": 7022.77,
+      "change_pct": -0.61,
+      "status": "down"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23587.96,
-      "change_pct": 1.09,
-      "status": "up"
+      "price": 23465.2,
+      "change_pct": -0.52,
+      "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.26,
-      "change_pct": 1.37,
+      "price": 78.09,
+      "change_pct": 1.15,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.17,
-      "change_pct": -0.62,
+      "price": 92.15,
+      "change_pct": -0.64,
       "status": "down"
     }
   },
