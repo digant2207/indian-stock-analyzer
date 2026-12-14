@@ -4,14 +4,14 @@ window.AI_BRIEFING = {
   "nifty_support": 25700,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 0.71% with Brent Crude hovering around $77.75.",
+    "US Markets closed down 0.77% with Brent Crude hovering around $77.55.",
     "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
   "top_setups": [],
   "risk_warning": "Defensive alert on Bajaj Housing Finance Ltd, REC Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 08:19 PM",
+  "timestamp": "14 Dec 2026, 08:48 PM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
@@ -28,20 +28,20 @@ window.AI_BRIEFING = {
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7016.07,
-      "change_pct": -0.71,
+      "price": 7011.98,
+      "change_pct": -0.77,
       "status": "down"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23437.84,
-      "change_pct": -0.64,
+      "price": 23423.7,
+      "change_pct": -0.7,
       "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.75,
-      "change_pct": 0.71,
+      "price": 77.55,
+      "change_pct": 0.45,
       "status": "up"
     },
     "USD/INR": {
