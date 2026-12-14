@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 22.0,
-  "overall_avg_return_per_trade": -2.8,
+  "overall_win_rate": 21.8,
+  "overall_avg_return_per_trade": -2.86,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -134,10 +134,10 @@ window.backtestData = {
     },
     {
       "symbol": "BANDHANBNK.NS",
-      "total_trades": 17,
-      "win_rate": 29.4,
-      "avg_return": -1.31,
-      "total_wins": 5,
+      "total_trades": 16,
+      "win_rate": 25.0,
+      "avg_return": -2.77,
+      "total_wins": 4,
       "total_losses": 12
     },
     {
