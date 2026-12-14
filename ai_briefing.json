@@ -1,60 +1,60 @@
 {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25700,
+  "nifty_support": 25650,
   "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.28% with Brent Crude hovering around $77.93.",
-    "Universe breadth shows 92 advancing vs 101 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
+    "US Markets closed up 0.28% with Brent Crude hovering around $77.85.",
+    "Universe breadth shows 91 advancing vs 103 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
       "symbol": "CAMS",
       "name": "Computer Age Management Services Ltd",
-      "current_price": 762.5,
+      "current_price": 761.05,
       "trigger": 773.54,
-      "target1": 804.13,
-      "sl": 732.52,
+      "target1": 801.67,
+      "sl": 731.8,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9773.54 with Accumulation structure.",
-      "change_pct": 4.71
+      "change_pct": 4.51
+    },
+    {
+      "symbol": "TATACOMM",
+      "name": "Tata Communications",
+      "current_price": 1827.7,
+      "trigger": 1863.72,
+      "target1": 1946.26,
+      "sl": 1742.34,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,863.72 with Accumulation structure.",
+      "change_pct": 5.38
     },
     {
       "symbol": "DELHIVERY",
       "name": "Delhivery",
-      "current_price": 468.45,
+      "current_price": 467.9,
       "trigger": 477.45,
-      "target1": 480.25,
-      "sl": 459.95,
+      "target1": 479.45,
+      "sl": 459.58,
       "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b9477.45 with Accumulation structure.",
-      "change_pct": 0.31
-    },
-    {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 555.0,
-      "trigger": 547.67,
-      "target1": 662.25,
-      "sl": 477.78,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9547.67 with Accumulation structure.",
-      "change_pct": 1.84
+      "change_pct": 0.19
     }
   ],
-  "risk_warning": "Defensive alert on Indian Railway Finance Corp Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Indian Railway Finance Corp Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 05:46 AM",
+  "timestamp": "14 Dec 2026, 06:01 AM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25895.1,
-      "change_pct": -0.1,
+      "price": 25876.25,
+      "change_pct": -0.18,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84385.41,
-      "change_pct": -0.26,
+      "price": 84403.98,
+      "change_pct": -0.24,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.93,
-      "change_pct": 0.95,
+      "price": 77.85,
+      "change_pct": 0.84,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.27,
-      "change_pct": -0.51,
+      "price": 92.18,
+      "change_pct": -0.61,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 92,
-    "declines": 101,
+    "advances": 91,
+    "declines": 103,
     "total": 196
   }
 }
