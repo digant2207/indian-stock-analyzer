@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25700,
-  "nifty_resistance": 26150,
+  "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed up 0.28% with Brent Crude hovering around $77.91.",
-    "Universe breadth shows 102 advancing vs 93 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
+    "US Markets closed up 0.28% with Brent Crude hovering around $77.90.",
+    "Universe breadth shows 94 advancing vs 101 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
-      "symbol": "SHAILY",
-      "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3557.9,
-      "trigger": 3611.41,
-      "target1": 4137.6,
-      "sl": 3140.52,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,611.41 with Accumulation structure.",
-      "change_pct": 0.91
-    },
-    {
       "symbol": "SHARDAMOTR",
       "name": "Sharda Motor Industries Ltd",
-      "current_price": 1165.2,
+      "current_price": 1162.9,
       "trigger": 1178.25,
-      "target1": 1402.62,
-      "sl": 994.26,
+      "target1": 1399.69,
+      "sl": 992.41,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,178.25 with Accumulation structure.",
-      "change_pct": 1.23
+      "change_pct": 1.03
     },
     {
       "symbol": "BEL",
       "name": "Bharat Electronics Ltd",
-      "current_price": 423.2,
+      "current_price": 422.6,
       "trigger": 429.66,
-      "target1": 447.64,
-      "sl": 405.61,
+      "target1": 446.86,
+      "sl": 405.14,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9429.66 with Accumulation structure.",
-      "change_pct": 0.52
+      "change_pct": 0.38
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd",
+      "current_price": 1615.3,
+      "trigger": 1651.3,
+      "target1": 1775.69,
+      "sl": 1499.82,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,651.30 with Accumulation structure.",
+      "change_pct": 0.55
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Hero Motocorp Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 04:16 AM",
+  "timestamp": "14 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-14",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25920.15,
-      "change_pct": -0.01,
+      "price": 25897.1,
+      "change_pct": -0.1,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84562.99,
-      "change_pct": -0.05,
+      "price": 84516.96,
+      "change_pct": -0.1,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.91,
-      "change_pct": 0.92,
+      "price": 77.9,
+      "change_pct": 0.91,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.42,
-      "change_pct": -0.35,
+      "price": 92.36,
+      "change_pct": -0.42,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 102,
-    "declines": 93,
+    "advances": 94,
+    "declines": 101,
     "total": 196
   }
 };
