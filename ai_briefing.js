@@ -1,54 +1,54 @@
 window.AI_BRIEFING = {
-  "stance": "DEFENSIVE CAUTION",
-  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25700,
-  "nifty_resistance": 26150,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25800,
+  "nifty_resistance": 26250,
   "executive_bullets": [
-    "US Markets closed down 1.15% with Brent Crude hovering around $77.39.",
-    "Universe breadth shows 83 advancing vs 113 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
+    "US Markets closed down 1.15% with Brent Crude hovering around $77.33.",
+    "Universe breadth shows 138 advancing vs 57 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,800 | Resistance cap at 26,250."
   ],
   "top_setups": [
     {
-      "symbol": "APOLLOTYRE",
-      "name": "Apollo Tyres Ltd",
-      "current_price": 462.5,
-      "trigger": 459.62,
-      "target1": 519.06,
-      "sl": 421.78,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9459.62 with Accumulation structure.",
-      "change_pct": 1.25
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Ltd",
+      "current_price": 1177.0,
+      "trigger": 1178.25,
+      "target1": 1417.96,
+      "sl": 1003.51,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,178.25 with Accumulation structure.",
+      "change_pct": 2.26
     },
     {
-      "symbol": "CAMS",
-      "name": "Computer Age Management Services Ltd",
-      "current_price": 762.4,
-      "trigger": 773.54,
-      "target1": 803.96,
-      "sl": 732.47,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9773.54 with Accumulation structure.",
-      "change_pct": 4.7
+      "symbol": "VIJAYA",
+      "name": "Vijaya Diagnostic Centre Ltd",
+      "current_price": 1638.7,
+      "trigger": 1666.53,
+      "target1": 1756.8,
+      "sl": 1553.67,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,666.53 with Accumulation structure.",
+      "change_pct": 0.39
     },
     {
-      "symbol": "ANGELONE",
-      "name": "Angel One Ltd",
-      "current_price": 406.0,
-      "trigger": 401.8,
-      "target1": 457.24,
-      "sl": 369.11,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9401.80 with Accumulation structure.",
-      "change_pct": 4.72
+      "symbol": "BEL",
+      "name": "Bharat Electronics Ltd",
+      "current_price": 422.35,
+      "trigger": 430.46,
+      "target1": 444.91,
+      "sl": 406.11,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9430.46 with Accumulation structure.",
+      "change_pct": -0.48
     }
   ],
-  "risk_warning": "Defensive alert on GNG Electronics Ltd, SJVN Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Edelweiss Financial Services Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "15 Dec 2026, 03:31 AM",
+  "timestamp": "15 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-15",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25931.5,
-      "change_pct": 0.04,
+      "price": 26019.75,
+      "change_pct": 0.34,
       "status": "up"
     },
     "Sensex": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.39,
-      "change_pct": 0.25,
+      "price": 77.33,
+      "change_pct": 0.17,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 91.97,
-      "change_pct": -0.44,
+      "price": 92.03,
+      "change_pct": -0.39,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 83,
-    "declines": 113,
+    "advances": 138,
+    "declines": 57,
     "total": 196
   }
 };
