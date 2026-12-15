@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25750,
-  "nifty_resistance": 26200,
+  "nifty_support": 25700,
+  "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 1.15% with Brent Crude hovering around $77.56.",
-    "Universe breadth shows 72 advancing vs 123 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,200."
+    "US Markets closed down 1.15% with Brent Crude hovering around $77.38.",
+    "Universe breadth shows 66 advancing vs 130 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
   "top_setups": [
     {
       "symbol": "MPHASIS",
       "name": "Mphasis Ltd",
-      "current_price": 2520.3,
+      "current_price": 2518.1,
       "trigger": 2580.05,
-      "target1": 2696.96,
-      "sl": 2393.11,
+      "target1": 2693.89,
+      "sl": 2391.53,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b92,580.05 with Accumulation structure.",
-      "change_pct": 4.14
+      "change_pct": 4.05
     },
     {
       "symbol": "SONACOMS",
       "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1004.8,
+      "current_price": 1000.35,
       "trigger": 1015.38,
-      "target1": 1143.85,
-      "sl": 904.68,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b91,015.38 with Accumulation structure.",
-      "change_pct": 2.53
+      "target1": 1137.86,
+      "sl": 901.34,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,015.38 with Accumulation structure.",
+      "change_pct": 2.08
     },
     {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 587.0,
-      "trigger": 547.67,
-      "target1": 710.62,
-      "sl": 497.99,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9547.67 with Accumulation structure.",
-      "change_pct": 7.72
+      "symbol": "LT",
+      "name": "Larsen and Toubro Ltd",
+      "current_price": 4233.0,
+      "trigger": 4240.46,
+      "target1": 4365.99,
+      "sl": 4137.25,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b94,240.46 with Accumulation structure.",
+      "change_pct": 1.38
     }
   ],
   "risk_warning": "Defensive alert on GNG Electronics Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "15 Dec 2026, 08:31 AM",
+  "timestamp": "15 Dec 2026, 08:46 AM",
   "date_tag": "2026-12-15",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25970.25,
-      "change_pct": 0.15,
-      "status": "up"
+      "price": 25926.3,
+      "change_pct": -0.02,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84640.25,
-      "change_pct": 0.04,
+      "price": 84644.76,
+      "change_pct": 0.05,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.56,
-      "change_pct": 0.05,
-      "status": "up"
+      "price": 77.38,
+      "change_pct": -0.18,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.0,
-      "change_pct": -0.41,
+      "price": 92.07,
+      "change_pct": -0.33,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 72,
-    "declines": 123,
+    "advances": 66,
+    "declines": 130,
     "total": 196
   }
 };
