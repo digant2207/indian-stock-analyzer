@@ -4,21 +4,11 @@
   "nifty_support": 25750,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 1.15% with Brent Crude hovering around $77.67.",
-    "Universe breadth shows 79 advancing vs 116 declining stocks across 196 scanned equities.",
+    "US Markets closed down 1.15% with Brent Crude hovering around $77.74.",
+    "Universe breadth shows 78 advancing vs 118 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
   ],
   "top_setups": [
-    {
-      "symbol": "MPHASIS",
-      "name": "Mphasis Ltd",
-      "current_price": 2518.5,
-      "trigger": 2580.05,
-      "target1": 2694.44,
-      "sl": 2391.82,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b92,580.05 with Accumulation structure.",
-      "change_pct": 4.07
-    },
     {
       "symbol": "UNIVPHOTO",
       "name": "Universus Photo Imagings Ltd",
@@ -32,29 +22,39 @@
     {
       "symbol": "BEL",
       "name": "Bharat Electronics Ltd",
-      "current_price": 423.25,
+      "current_price": 422.9,
       "trigger": 430.46,
-      "target1": 446.04,
-      "sl": 406.84,
+      "target1": 445.6,
+      "sl": 406.56,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9430.46 with Accumulation structure.",
-      "change_pct": -0.27
+      "change_pct": -0.35
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd",
+      "current_price": 1620.0,
+      "trigger": 1651.3,
+      "target1": 1758.92,
+      "sl": 1519.98,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,651.30 with Accumulation structure.",
+      "change_pct": 1.0
     }
   ],
   "risk_warning": "Defensive alert on Vishal Mega Mart Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "15 Dec 2026, 07:16 AM",
+  "timestamp": "15 Dec 2026, 07:31 AM",
   "date_tag": "2026-12-15",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25941.95,
-      "change_pct": 0.04,
+      "price": 25938.45,
+      "change_pct": 0.03,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84522.57,
-      "change_pct": -0.09,
+      "price": 84562.18,
+      "change_pct": -0.05,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.67,
-      "change_pct": 0.19,
+      "price": 77.74,
+      "change_pct": 0.28,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.15,
-      "change_pct": -0.25,
+      "price": 92.1,
+      "change_pct": -0.3,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 79,
-    "declines": 116,
+    "advances": 78,
+    "declines": 118,
     "total": 196
   }
 }
