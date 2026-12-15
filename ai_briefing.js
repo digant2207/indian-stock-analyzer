@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25750,
-  "nifty_resistance": 26150,
+  "nifty_resistance": 26200,
   "executive_bullets": [
-    "US Markets closed down 1.15% with Brent Crude hovering around $77.86.",
-    "Universe breadth shows 77 advancing vs 119 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
+    "US Markets closed down 1.15% with Brent Crude hovering around $77.56.",
+    "Universe breadth shows 72 advancing vs 123 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,200."
   ],
   "top_setups": [
     {
       "symbol": "MPHASIS",
       "name": "Mphasis Ltd",
-      "current_price": 2518.1,
+      "current_price": 2520.3,
       "trigger": 2580.05,
-      "target1": 2693.89,
-      "sl": 2391.53,
+      "target1": 2696.96,
+      "sl": 2393.11,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b92,580.05 with Accumulation structure.",
-      "change_pct": 4.05
-    },
-    {
-      "symbol": "MOTHERSON",
-      "name": "Samvardhana Motherson International Ltd",
-      "current_price": 171.0,
-      "trigger": 174.85,
-      "target1": 182.12,
-      "sl": 163.0,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9174.85 with Accumulation structure.",
-      "change_pct": 1.94
+      "change_pct": 4.14
     },
     {
       "symbol": "SONACOMS",
       "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1007.65,
+      "current_price": 1004.8,
       "trigger": 1015.38,
-      "target1": 1147.75,
-      "sl": 906.78,
+      "target1": 1143.85,
+      "sl": 904.68,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b91,015.38 with Accumulation structure.",
-      "change_pct": 2.82
+      "change_pct": 2.53
+    },
+    {
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 587.0,
+      "trigger": 547.67,
+      "target1": 710.62,
+      "sl": 497.99,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9547.67 with Accumulation structure.",
+      "change_pct": 7.72
     }
   ],
-  "risk_warning": "Defensive alert on Vishal Mega Mart Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on GNG Electronics Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "15 Dec 2026, 08:16 AM",
+  "timestamp": "15 Dec 2026, 08:31 AM",
   "date_tag": "2026-12-15",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25965.9,
-      "change_pct": 0.13,
+      "price": 25970.25,
+      "change_pct": 0.15,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84673.74,
-      "change_pct": 0.08,
+      "price": 84640.25,
+      "change_pct": 0.04,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.86,
-      "change_pct": 0.44,
+      "price": 77.56,
+      "change_pct": 0.05,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.06,
-      "change_pct": -0.35,
+      "price": 92.0,
+      "change_pct": -0.41,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 77,
-    "declines": 119,
+    "advances": 72,
+    "declines": 123,
     "total": 196
   }
 };
