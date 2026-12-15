@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25750,
-  "nifty_resistance": 26150,
+  "nifty_support": 25800,
+  "nifty_resistance": 26200,
   "executive_bullets": [
-    "US Markets closed down 1.15% with Brent Crude hovering around $77.74.",
-    "Universe breadth shows 78 advancing vs 118 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,750 | Resistance cap at 26,150."
+    "US Markets closed down 1.15% with Brent Crude hovering around $77.80.",
+    "Universe breadth shows 82 advancing vs 114 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,800 | Resistance cap at 26,200."
   ],
   "top_setups": [
     {
+      "symbol": "MPHASIS",
+      "name": "Mphasis Ltd",
+      "current_price": 2519.2,
+      "trigger": 2580.05,
+      "target1": 2695.42,
+      "sl": 2392.32,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b92,580.05 with Accumulation structure.",
+      "change_pct": 4.1
+    },
+    {
       "symbol": "UNIVPHOTO",
       "name": "Universus Photo Imagings Ltd",
-      "current_price": 589.0,
+      "current_price": 581.0,
       "trigger": 547.67,
-      "target1": 713.83,
-      "sl": 499.12,
+      "target1": 701.12,
+      "sl": 494.51,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9547.67 with Accumulation structure.",
-      "change_pct": 8.08
+      "change_pct": 6.62
     },
     {
       "symbol": "BEL",
       "name": "Bharat Electronics Ltd",
-      "current_price": 422.9,
+      "current_price": 423.4,
       "trigger": 430.46,
-      "target1": 445.6,
-      "sl": 406.56,
+      "target1": 446.23,
+      "sl": 406.96,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9430.46 with Accumulation structure.",
-      "change_pct": -0.35
-    },
-    {
-      "symbol": "DEEPAKNTR",
-      "name": "Deepak Nitrite Ltd",
-      "current_price": 1620.0,
-      "trigger": 1651.3,
-      "target1": 1758.92,
-      "sl": 1519.98,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,651.30 with Accumulation structure.",
-      "change_pct": 1.0
+      "change_pct": -0.24
     }
   ],
   "risk_warning": "Defensive alert on Vishal Mega Mart Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "15 Dec 2026, 07:31 AM",
+  "timestamp": "15 Dec 2026, 07:46 AM",
   "date_tag": "2026-12-15",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25938.45,
-      "change_pct": 0.03,
+      "price": 25989.8,
+      "change_pct": 0.22,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84562.18,
-      "change_pct": -0.05,
+      "price": 84552.95,
+      "change_pct": -0.06,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.74,
-      "change_pct": 0.28,
+      "price": 77.8,
+      "change_pct": 0.36,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.1,
-      "change_pct": -0.3,
+      "price": 92.09,
+      "change_pct": -0.31,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 78,
-    "declines": 118,
+    "advances": 82,
+    "declines": 114,
     "total": 196
   }
 };
