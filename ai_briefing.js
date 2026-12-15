@@ -4,56 +4,87 @@ window.AI_BRIEFING = {
   "nifty_support": 25700,
   "nifty_resistance": 26150,
   "executive_bullets": [
-    "US Markets closed down 0.77% with Brent Crude hovering around $77.55.",
-    "Universe breadth shows 85 advancing vs 110 declining stocks across 196 scanned equities.",
+    "US Markets closed down 1.15% with Brent Crude hovering around $77.39.",
+    "Universe breadth shows 83 advancing vs 113 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
   ],
-  "top_setups": [],
-  "risk_warning": "Defensive alert on Bajaj Housing Finance Ltd, REC Ltd due to breakdown below support or elevated debt ratios.",
+  "top_setups": [
+    {
+      "symbol": "APOLLOTYRE",
+      "name": "Apollo Tyres Ltd",
+      "current_price": 462.5,
+      "trigger": 459.62,
+      "target1": 519.06,
+      "sl": 421.78,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9459.62 with Accumulation structure.",
+      "change_pct": 1.25
+    },
+    {
+      "symbol": "CAMS",
+      "name": "Computer Age Management Services Ltd",
+      "current_price": 762.4,
+      "trigger": 773.54,
+      "target1": 803.96,
+      "sl": 732.47,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9773.54 with Accumulation structure.",
+      "change_pct": 4.7
+    },
+    {
+      "symbol": "ANGELONE",
+      "name": "Angel One Ltd",
+      "current_price": 406.0,
+      "trigger": 401.8,
+      "target1": 457.24,
+      "sl": 369.11,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9401.80 with Accumulation structure.",
+      "change_pct": 4.72
+    }
+  ],
+  "risk_warning": "Defensive alert on GNG Electronics Ltd, SJVN Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "14 Dec 2026, 08:48 PM",
-  "date_tag": "2026-12-14",
+  "timestamp": "15 Dec 2026, 03:31 AM",
+  "date_tag": "2026-12-15",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25921.8,
-      "change_pct": 0.79,
+      "price": 25931.5,
+      "change_pct": 0.04,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84605.19,
-      "change_pct": 0.91,
+      "price": 84602.55,
+      "change_pct": -0.0,
       "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7011.98,
-      "change_pct": -0.77,
+      "price": 6984.58,
+      "change_pct": -1.15,
       "status": "down"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23423.7,
-      "change_pct": -0.7,
+      "price": 23308.75,
+      "change_pct": -1.18,
       "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.55,
-      "change_pct": 0.45,
+      "price": 77.39,
+      "change_pct": 0.25,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.18,
-      "change_pct": -0.61,
+      "price": 91.97,
+      "change_pct": -0.44,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 85,
-    "declines": 110,
+    "advances": 83,
+    "declines": 113,
     "total": 196
   }
 };
