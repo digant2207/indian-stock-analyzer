@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $76.35.",
-    "Universe breadth shows 40 advancing vs 155 declining stocks across 196 scanned equities.",
+    "US Markets closed down 100.00% with Brent Crude hovering around $76.41.",
+    "Universe breadth shows 45 advancing vs 151 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
     {
       "symbol": "LT",
       "name": "Larsen and Toubro Ltd",
-      "current_price": 4280.0,
+      "current_price": 4290.0,
       "trigger": 4282.3,
-      "target1": 4476.67,
-      "sl": 4138.39,
+      "target1": 4492.97,
+      "sl": 4143.86,
       "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b94,282.30 with Accumulation structure.",
-      "change_pct": 0.45
+      "change_pct": 0.68
     },
     {
       "symbol": "INTLCONV",
       "name": "International Conveyors Ltd",
-      "current_price": 77.1,
+      "current_price": 76.9,
       "trigger": 77.55,
-      "target1": 84.02,
-      "sl": 72.12,
+      "target1": 83.72,
+      "sl": 71.99,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b977.55 with Accumulation structure.",
-      "change_pct": 6.13
+      "change_pct": 5.85
     },
     {
       "symbol": "LUPIN",
       "name": "Lupin Ltd",
-      "current_price": 2150.0,
+      "current_price": 2151.0,
       "trigger": 2169.23,
-      "target1": 2271.97,
-      "sl": 2062.18,
+      "target1": 2273.33,
+      "sl": 2062.92,
       "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b92,169.23 with Accumulation structure.",
-      "change_pct": 2.38
+      "change_pct": 2.42
     }
   ],
   "risk_warning": "Defensive alert on Syngene International Ltd, Asian Granito India Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "16 Dec 2026, 10:01 AM",
+  "timestamp": "16 Dec 2026, 10:16 AM",
   "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25652.2,
-      "change_pct": -1.08,
+      "price": 25666.7,
+      "change_pct": -1.02,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 84459.91,
-      "change_pct": -0.17,
+      "price": 83528.36,
+      "change_pct": -1.27,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 76.35,
-      "change_pct": 0.35,
+      "price": 76.41,
+      "change_pct": 0.43,
       "status": "up"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 40,
-    "declines": 155,
+    "advances": 45,
+    "declines": 151,
     "total": 196
   }
 };
