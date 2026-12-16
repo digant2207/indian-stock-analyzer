@@ -1,55 +1,55 @@
 window.AI_BRIEFING = {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25700,
-  "nifty_resistance": 26150,
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "nifty_support": 25650,
+  "nifty_resistance": 26100,
   "executive_bullets": [
-    "US Markets closed down 1.30% with Brent Crude hovering around $76.62.",
-    "Universe breadth shows 87 advancing vs 105 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,700 | Resistance cap at 26,150."
+    "US Markets closed down 1.30% with Brent Crude hovering around $76.70.",
+    "Universe breadth shows 62 advancing vs 131 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,650 | Resistance cap at 26,100."
   ],
   "top_setups": [
     {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 999.0,
-      "trigger": 1015.38,
-      "target1": 1136.07,
-      "sl": 900.31,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,015.38 with Accumulation structure.",
-      "change_pct": 1.94
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 570.95,
+      "trigger": 547.67,
+      "target1": 685.61,
+      "sl": 488.39,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9547.67 with Accumulation structure.",
+      "change_pct": 4.77
     },
     {
-      "symbol": "LT",
-      "name": "Larsen and Toubro Ltd",
-      "current_price": 4261.0,
-      "trigger": 4240.46,
-      "target1": 4413.52,
-      "sl": 4151.19,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,240.46 with Accumulation structure.",
-      "change_pct": 2.05
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Ltd",
+      "current_price": 1169.2,
+      "trigger": 1186.77,
+      "target1": 1345.78,
+      "sl": 1042.06,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
+      "change_pct": -0.49
     },
     {
-      "symbol": "GLENMARK",
-      "name": "Glenmark Pharmaceuticals",
-      "current_price": 3083.1,
-      "trigger": 3088.66,
-      "target1": 3445.54,
-      "sl": 2822.14,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,088.66 with Accumulation structure.",
-      "change_pct": 4.37
+      "symbol": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "current_price": 3585.0,
+      "trigger": 3611.41,
+      "target1": 3855.97,
+      "sl": 3389.9,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,611.41 with Accumulation structure.",
+      "change_pct": 1.9
     }
   ],
-  "risk_warning": "Defensive alert on GNG Electronics Ltd, Vishal Mega Mart Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Tata Communications, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "16 Dec 2026, 03:31 AM",
+  "timestamp": "16 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25931.5,
-      "change_pct": 0.04,
-      "status": "up"
+      "price": 25878.15,
+      "change_pct": -0.21,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 76.62,
-      "change_pct": -1.16,
+      "price": 76.7,
+      "change_pct": -1.06,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 91.93,
-      "change_pct": -0.27,
+      "price": 92.04,
+      "change_pct": -0.15,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 87,
-    "declines": 105,
+    "advances": 62,
+    "declines": 131,
     "total": 196
   }
 };
