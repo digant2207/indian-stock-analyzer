@@ -25,10 +25,10 @@ BOROSCI.NS,Borosil Scientific Ltd,Spark Watchlist,Equity,Spark Sheet: ₹125.21
 CAMS.NS,Computer Age Management Services Ltd,Spark Watchlist,Equity,Spark Sheet: ₹734.05
 CANBK.NS,Canara Bank,Spark Watchlist,Equity,Spark Sheet: ₹130.60
 CDSL.NS,Central Depository Services (India) Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,311.03"
-CERA.NS,Cera Sanitaryware Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹5,428.33"
+CERA.NS,Cera Sanitaryware Ltd,Spark Watchlist,Equity,Spark Sheet
 CHEMCON.NS,Chemcon Speciality Chemicals Ltd,Spark Watchlist,Equity,Spark Sheet: ₹183.96
 COCHINSHIP.NS,Cochin Shipyard Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,395.10"
-DCAL.NS,Dishman Carbogen Amcis Ltd,Spark Watchlist,Equity,Spark Sheet: ₹167.02
+DCAL.NS,Dishman Carbogen Amcis Ltd,Spark Watchlist,Equity,Spark Sheet
 DCW.NS,DCW Ltd,Spark Watchlist,Equity,Spark Sheet: ₹46.23
 DDEVPLSTIK.NS,Ddev Plastiks Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹254.91
 DELHIVERY.NS,Delhivery,Spark Watchlist,Equity,Spark Sheet: ₹448.53
@@ -43,14 +43,14 @@ ELEVATE.NS,Elevate Campuses Ltd,Spark Watchlist,Equity,Spark Sheet: ₹308.16
 ENGINERSIN.NS,Engineers India Ltd,Spark Watchlist,Equity,Spark Sheet: ₹251.81
 EXIDEIND.NS,Exide Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹383.68
 FCL.NS,Fineotex Chemical Ltd,Spark Watchlist,Equity,Spark Sheet: ₹39.82
-GAEL.NS,Gujarat Ambuja Exports Ltd,Spark Watchlist,Equity,Spark Sheet: ₹154.46
+GAEL.NS,Gujarat Ambuja Exports Ltd,Spark Watchlist,Equity,Spark Sheet
 GENUSPOWER.NS,Genus Power Infrastructures Ltd,Spark Watchlist,Equity,Spark Sheet: ₹293.51
 GESHIP.NS,Great Eastern Shipping Company Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,458.48"
 GMDCLTD.NS,Gujarat Mineral Development Corpn Ltd,Spark Watchlist,Equity,Spark Sheet: ₹563.50
-GPPL.NS,Gujarat Pipavav Port Ltd,Spark Watchlist,Equity,Spark Sheet: ₹159.80
+GPPL.NS,Gujarat Pipavav Port Ltd,Spark Watchlist,Equity,Spark Sheet
 GROWW.NS,Billionbrains Garage Ventures Ltd,Spark Watchlist,Equity,Spark Sheet: ₹195.36
-GRSE.NS,Garden Reach Shipbuilders & Enginers Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,456.39"
-GSFC.NS,Gujarat State Fertilizers & Chemicls Ltd,Spark Watchlist,Equity,Spark Sheet: ₹156.63
+GRSE.NS,Garden Reach Shipbuilders & Enginers Ltd,Spark Watchlist,Equity,Spark Sheet
+GSFC.NS,Gujarat State Fertilizers & Chemicls Ltd,Spark Watchlist,Equity,Spark Sheet
 GVT%26D.NS,GE Vernova T&D India Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹4,308.01"
 HAL.NS,Hindustan Aeronautics Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹4,570.44"
 HAPPSTMNDS.NS,Happiest Minds Technologies Ltd,Spark Watchlist,Equity,Spark Sheet: ₹354.04
@@ -61,16 +61,16 @@ HINDCOPPER.NS,Hindustan Copper Ltd,Spark Watchlist,Equity,Spark Sheet: ₹498.92
 HINDZINC.NS,Hindustan Zinc Ltd,Spark Watchlist,Equity,Spark Sheet: ₹566.22
 HMAAGRO.NS,HMA Agro Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹25.00
 HPL.NS,HPL Electric & Power Ltd,Spark Watchlist,Equity,Spark Sheet: ₹312.51
-HSCL.NS,Himadri Speciality Chemical Ltd,Spark Watchlist,Equity,Spark Sheet: ₹607.68
-IFCI.NS,IFCI Ltd,Spark Watchlist,Equity,Spark Sheet: ₹67.52
+HSCL.NS,Himadri Speciality Chemical Ltd,Spark Watchlist,Equity,Spark Sheet
+IFCI.NS,IFCI Ltd,Spark Watchlist,Equity,Spark Sheet
 IGARASHI.NS,Igarashi Motors India Ltd,Spark Watchlist,Equity,Spark Sheet: ₹390.15
-IKIO.NS,IKIO Technologies Ltd,Spark Watchlist,Equity,Spark Sheet: ₹174.10
+IKIO.NS,IKIO Technologies Ltd,Spark Watchlist,Equity,Spark Sheet
 INDRAMEDCO.NS,Indraprastha Medical Corporation Ltd,Spark Watchlist,Equity,Spark Sheet: ₹372.11
 INDUSINDBK.NS,Indusind Bank Ltd,Spark Watchlist,Equity,Spark Sheet: ₹926.01
 INOXINDIA.NS,INOX India Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,787.64"
 INTLCONV.NS,International Conveyors Ltd,Spark Watchlist,Equity,Spark Sheet: ₹77.12
 IRCTC.NS,Indian Railway Ctrng nd Trsm Corp Ltd,Spark Watchlist,Equity,Spark Sheet: ₹500.93
-IRFC.NS,Indian Railway Finance Corp Ltd,Spark Watchlist,Equity,Spark Sheet: ₹89.81
+IRFC.NS,Indian Railway Finance Corp Ltd,Spark Watchlist,Equity,Spark Sheet
 ITCHOTELS.NS,ITC Hotels Ltd,Spark Watchlist,Equity,Spark Sheet: ₹165.91
 JAMNAAUTO.NS,Jamna Auto Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹128.75
 JAYBARMARU.NS,Jay Bharat Maruti Ltd,Spark Watchlist,Equity,Spark Sheet: ₹123.34
@@ -81,7 +81,7 @@ JPOLYINVST.NS,Jindal Poly Investment & Finance Co Ltd,Spark Watchlist,Equity,"Sp
 JYOTICNC.NS,Jyoti CNC Automation Ltd,Spark Watchlist,Equity,Spark Sheet: ₹867.14
 KALAMANDIR.NS,Sai Silks (Kalamandir) Limited,Spark Watchlist,Equity,Spark Sheet: ₹93.96
 KAUSHALYA.NS,Kaushalya Infrastructure Dev Corp Ltd,Spark Watchlist,Equity,Spark Sheet: ₹862.23
-KICL.NS,Kalyani Investment Company Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹4,920.47"
+KICL.NS,Kalyani Investment Company Ltd,Spark Watchlist,Equity,Spark Sheet
 KINGFA.NS,Kingfa Science and Technolgy (India) Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹5,443.67"
 KOKUYOCMLN.NS,Kokuyo Camlin Ltd,Spark Watchlist,Equity,Spark Sheet: ₹80.41
 KROSS.NS,Kross Ltd,Spark Watchlist,Equity,Spark Sheet: ₹217.91
@@ -94,12 +94,12 @@ LUMAXIND.NS,Lumax Industries Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹5,467.0
 MAZDOCK.NS,Mazagon Dock Shipbuilders Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹2,299.94"
 MGL.NS,Mahanagar Gas Ltd,Spark Watchlist,Equity,"Spark Sheet: ₹1,090.02"
 MOTHERSON.NS,Samvardhana Motherson International Ltd,Spark Watchlist,Equity,Spark Sheet: ₹146.41
-MTNL.NS,Mahanagar Telephone Nigam Ltd,Spark Watchlist,Equity,Spark Sheet: ₹27.12
+MTNL.NS,Mahanagar Telephone Nigam Ltd,Spark Watchlist,Equity,Spark Sheet
 NATCOPHARM.NS,Natco Pharma Ltd,Spark Watchlist,Equity,Spark Sheet: ₹916.79
 NATIONALUM.NS,National Aluminium Co Ltd,Spark Watchlist,Equity,Spark Sheet: ₹364.07
 NCLIND.NS,Ncl Industries Ltd,Spark Watchlist,Equity,Spark Sheet: ₹175.53
 NDRAUTO.NS,NDR Auto Components Ltd,Spark Watchlist,Equity,Spark Sheet: ₹755.98
-NHPC.NS,NHPC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹77.03
+NHPC.NS,NHPC Ltd,Spark Watchlist,Equity,Spark Sheet
 NMDC.NS,NMDC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹80.87
 NSLNISP.NS,NMDC Steel Ltd,Spark Watchlist,Equity,Spark Sheet: ₹41.61
 NTPC.NS,NTPC Ltd,Spark Watchlist,Equity,Spark Sheet: ₹350.94
