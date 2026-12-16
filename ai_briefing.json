@@ -4,57 +4,57 @@
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $76.52.",
-    "Universe breadth shows 49 advancing vs 145 declining stocks across 196 scanned equities.",
+    "US Markets closed down 100.00% with Brent Crude hovering around $76.49.",
+    "Universe breadth shows 50 advancing vs 146 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "LT",
       "name": "Larsen and Toubro Ltd",
-      "current_price": 4307.2,
+      "current_price": 4301.8,
       "trigger": 4282.3,
-      "target1": 4521.58,
-      "sl": 4152.85,
+      "target1": 4512.52,
+      "sl": 4150.08,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,282.30 with Accumulation structure.",
-      "change_pct": 1.08
-    },
-    {
-      "symbol": "INTLCONV",
-      "name": "International Conveyors Ltd",
-      "current_price": 76.24,
-      "trigger": 77.55,
-      "target1": 82.91,
-      "sl": 71.44,
-      "rationale": "High Technical Score (24.0/100), 0.0% to Buy Trigger \u20b977.55 with Accumulation structure.",
-      "change_pct": 2.92
+      "change_pct": 0.96
     },
     {
       "symbol": "GLENMARK",
       "name": "Glenmark Pharmaceuticals",
-      "current_price": 3127.5,
+      "current_price": 3133.9,
       "trigger": 3109.21,
-      "target1": 3464.9,
-      "sl": 2884.57,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b93,109.21 with Accumulation structure.",
-      "change_pct": 1.44
+      "target1": 3474.34,
+      "sl": 2888.79,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,109.21 with Accumulation structure.",
+      "change_pct": 1.65
+    },
+    {
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 562.0,
+      "trigger": 573.8,
+      "target1": 671.72,
+      "sl": 483.0,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b9573.80 with Accumulation structure.",
+      "change_pct": -1.57
     }
   ],
   "risk_warning": "Defensive alert on Syngene International Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "16 Dec 2026, 08:01 AM",
+  "timestamp": "16 Dec 2026, 08:16 AM",
   "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25706.85,
-      "change_pct": -0.87,
+      "price": 25711.9,
+      "change_pct": -0.85,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83799.62,
-      "change_pct": -0.95,
+      "price": 83734.4,
+      "change_pct": -1.03,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 76.52,
-      "change_pct": 0.58,
+      "price": 76.49,
+      "change_pct": 0.54,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 91.99,
-      "change_pct": -0.21,
+      "price": 92.07,
+      "change_pct": -0.12,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 49,
-    "declines": 145,
+    "advances": 50,
+    "declines": 146,
     "total": 196
   }
 }
