@@ -2,11 +2,11 @@
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25600,
-  "nifty_resistance": 26050,
+  "nifty_resistance": 26000,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $76.42.",
-    "Universe breadth shows 62 advancing vs 133 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,050."
+    "US Markets closed down 100.00% with Brent Crude hovering around $76.53.",
+    "Universe breadth shows 54 advancing vs 139 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
   ],
   "top_setups": [
     {
@@ -22,39 +22,39 @@
     {
       "symbol": "UNIVPHOTO",
       "name": "Universus Photo Imagings Ltd",
-      "current_price": 560.0,
+      "current_price": 588.0,
       "trigger": 573.8,
-      "target1": 668.95,
-      "sl": 481.55,
-      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9573.80 with Accumulation structure.",
-      "change_pct": -1.92
+      "target1": 710.01,
+      "sl": 500.15,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9573.80 with Accumulation structure.",
+      "change_pct": 2.99
     },
     {
       "symbol": "BEL",
       "name": "Bharat Electronics Ltd",
-      "current_price": 426.65,
+      "current_price": 425.65,
       "trigger": 430.46,
-      "target1": 448.25,
-      "sl": 411.1,
+      "target1": 446.91,
+      "sl": 410.34,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9430.46 with Accumulation structure.",
-      "change_pct": -0.06
+      "change_pct": -0.29
     }
   ],
   "risk_warning": "Defensive alert on Tata Communications, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "16 Dec 2026, 05:16 AM",
+  "timestamp": "16 Dec 2026, 05:31 AM",
   "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25819.95,
-      "change_pct": -0.43,
+      "price": 25783.65,
+      "change_pct": -0.57,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83909.22,
-      "change_pct": -0.82,
+      "price": 84068.95,
+      "change_pct": -0.63,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 76.42,
-      "change_pct": 0.45,
+      "price": 76.53,
+      "change_pct": 0.59,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 91.96,
-      "change_pct": -0.24,
+      "price": 91.94,
+      "change_pct": -0.26,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 62,
-    "declines": 133,
+    "advances": 54,
+    "declines": 139,
     "total": 196
   }
 }
