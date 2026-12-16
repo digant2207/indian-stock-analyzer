@@ -11,8 +11,8 @@
   "top_setups": [],
   "risk_warning": "Defensive alert on Edelweiss Financial Services Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "15 Dec 2026, 11:59 PM",
-  "date_tag": "2026-12-15",
+  "timestamp": "16 Dec 2026, 12:20 AM",
+  "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -46,8 +46,8 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 91.98,
-      "change_pct": -0.43,
+      "price": 92.18,
+      "change_pct": -0.21,
       "status": "down"
     }
   },
