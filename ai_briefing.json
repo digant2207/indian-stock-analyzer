@@ -4,7 +4,7 @@
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed down 1.30% with Brent Crude hovering around $78.01.",
+    "US Markets closed up 0.34% with Brent Crude hovering around $78.14.",
     "Universe breadth shows 45 advancing vs 151 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Syngene International Ltd, Asian Granito India Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "16 Dec 2026, 01:38 PM",
+  "timestamp": "16 Dec 2026, 02:47 PM",
   "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
@@ -59,20 +59,20 @@
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 6893.46,
-      "change_pct": -1.3,
-      "status": "down"
+      "price": 6916.59,
+      "change_pct": 0.34,
+      "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23106.43,
-      "change_pct": -0.87,
-      "status": "down"
+      "price": 23297.23,
+      "change_pct": 0.83,
+      "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.01,
-      "change_pct": 2.54,
+      "price": 78.14,
+      "change_pct": 2.71,
       "status": "up"
     },
     "USD/INR": {
