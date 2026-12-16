@@ -176,7 +176,7 @@ window.backtestData = {
       "symbol": "BOROLTD.NS",
       "total_trades": 9,
       "win_rate": 33.3,
-      "avg_return": -1.75,
+      "avg_return": -1.71,
       "total_wins": 3,
       "total_losses": 6
     },
