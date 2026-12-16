@@ -4,20 +4,20 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25900,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $76.46.",
-    "Universe breadth shows 50 advancing vs 146 declining stocks across 196 scanned equities.",
+    "US Markets closed down 100.00% with Brent Crude hovering around $76.45.",
+    "Universe breadth shows 43 advancing vs 153 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,900."
   ],
   "top_setups": [
     {
       "symbol": "LT",
       "name": "Larsen and Toubro Ltd",
-      "current_price": 4344.8,
+      "current_price": 4347.1,
       "trigger": 4282.3,
-      "target1": 4586.24,
-      "sl": 4170.97,
+      "target1": 4590.27,
+      "sl": 4172.02,
       "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b94,282.30 with Accumulation structure.",
-      "change_pct": 1.97
+      "change_pct": 2.02
     },
     {
       "symbol": "BEL",
@@ -30,31 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": -0.13
     },
     {
-      "symbol": "SHAILY",
-      "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3535.9,
-      "trigger": 3611.41,
-      "target1": 3786.39,
-      "sl": 3355.55,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b93,611.41 with Accumulation structure.",
-      "change_pct": 0.51
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd",
+      "current_price": 1616.3,
+      "trigger": 1651.3,
+      "target1": 1754.31,
+      "sl": 1516.94,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,651.30 with Accumulation structure.",
+      "change_pct": 0.77
     }
   ],
-  "risk_warning": "Defensive alert on Tata Communications, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Syngene International Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "16 Dec 2026, 06:46 AM",
+  "timestamp": "16 Dec 2026, 07:01 AM",
   "date_tag": "2026-12-16",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25705.2,
-      "change_pct": -0.87,
+      "price": 25689.3,
+      "change_pct": -0.93,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83911.21,
-      "change_pct": -0.82,
+      "price": 83738.41,
+      "change_pct": -1.02,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 76.46,
-      "change_pct": 0.5,
+      "price": 76.45,
+      "change_pct": 0.49,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.01,
-      "change_pct": -0.18,
+      "price": 91.94,
+      "change_pct": -0.26,
       "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 50,
-    "declines": 146,
+    "advances": 43,
+    "declines": 153,
     "total": 196
   }
 };
