@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed up 1.17% with Brent Crude hovering around $79.29.",
+    "US Markets closed up 1.17% with Brent Crude hovering around $79.19.",
     "Universe breadth shows 95 advancing vs 99 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Olectra Greentech Ltd, Lumax Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "17 Dec 2026, 10:31 AM",
+  "timestamp": "17 Dec 2026, 10:44 AM",
   "date_tag": "2026-12-17",
   "global_cues": {
     "Nifty 50": {
@@ -53,9 +53,9 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83586.55,
-      "change_pct": 0.06,
-      "status": "up"
+      "price": 83527.41,
+      "change_pct": -0.01,
+      "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.29,
-      "change_pct": 1.21,
+      "price": 79.19,
+      "change_pct": 1.09,
       "status": "up"
     },
     "USD/INR": {
