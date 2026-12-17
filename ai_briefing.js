@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25300,
+  "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 1.17% with Brent Crude hovering around $79.95.",
-    "Universe breadth shows 53 advancing vs 143 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,750."
+    "US Markets closed up 1.17% with Brent Crude hovering around $78.34.",
+    "Universe breadth shows 55 advancing vs 141 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2534.2,
+      "current_price": 2550.3,
       "trigger": 2414.82,
-      "target1": 2830.69,
-      "sl": 2320.73,
+      "target1": 2858.01,
+      "sl": 2328.75,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,414.82 with Accumulation structure.",
-      "change_pct": 6.29
+      "change_pct": 6.96
     },
     {
       "symbol": "DEEPAKNTR",
       "name": "Deepak Nitrite Ltd",
-      "current_price": 1629.1,
+      "current_price": 1632.4,
       "trigger": 1651.3,
-      "target1": 1751.31,
-      "sl": 1541.11,
+      "target1": 1755.48,
+      "sl": 1543.78,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,651.30 with Accumulation structure.",
-      "change_pct": -0.27
+      "change_pct": -0.07
     },
     {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare",
-      "current_price": 627.55,
-      "trigger": 639.28,
-      "target1": 680.13,
-      "sl": 589.69,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
-      "change_pct": 0.91
+      "symbol": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "current_price": 3523.6,
+      "trigger": 3611.41,
+      "target1": 3772.63,
+      "sl": 3344.3,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b93,611.41 with Accumulation structure.",
+      "change_pct": -0.42
     }
   ],
-  "risk_warning": "Defensive alert on REC Ltd, Indian Railway Finance Corp Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on REC Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "17 Dec 2026, 04:46 AM",
+  "timestamp": "17 Dec 2026, 05:01 AM",
   "date_tag": "2026-12-17",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25523.95,
-      "change_pct": -0.56,
+      "price": 25545.5,
+      "change_pct": -0.47,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82996.42,
-      "change_pct": -0.65,
+      "price": 83173.46,
+      "change_pct": -0.44,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.95,
-      "change_pct": 5.09,
+      "price": 78.34,
+      "change_pct": 2.97,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.31,
-      "change_pct": 0.33,
+      "price": 92.27,
+      "change_pct": 0.28,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 53,
-    "declines": 143,
+    "advances": 55,
+    "declines": 141,
     "total": 196
   }
 };
