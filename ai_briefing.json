@@ -4,57 +4,57 @@
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed up 1.17% with Brent Crude hovering around $79.18.",
-    "Universe breadth shows 105 advancing vs 90 declining stocks across 196 scanned equities.",
+    "US Markets closed up 1.17% with Brent Crude hovering around $79.51.",
+    "Universe breadth shows 98 advancing vs 97 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2645.1,
+      "current_price": 2648.0,
       "trigger": 2414.82,
-      "target1": 3025.13,
-      "sl": 2371.48,
+      "target1": 3030.37,
+      "sl": 2372.69,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,414.82 with Accumulation structure.",
-      "change_pct": 10.94
+      "change_pct": 11.06
     },
     {
       "symbol": "LUPIN",
       "name": "Lupin Ltd",
-      "current_price": 2196.0,
+      "current_price": 2194.6,
       "trigger": 2169.23,
-      "target1": 2307.49,
-      "sl": 2115.73,
+      "target1": 2305.12,
+      "sl": 2115.02,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,169.23 with Accumulation structure.",
-      "change_pct": 2.09
+      "change_pct": 2.03
     },
     {
       "symbol": "GLENMARK",
       "name": "Glenmark Pharmaceuticals",
-      "current_price": 3299.0,
+      "current_price": 3303.0,
       "trigger": 3148.58,
-      "target1": 3732.6,
-      "sl": 2986.81,
+      "target1": 3739.35,
+      "sl": 2988.83,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,148.58 with Accumulation structure.",
-      "change_pct": 5.56
+      "change_pct": 5.69
     }
   ],
-  "risk_warning": "Defensive alert on Lumax Industries Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Olectra Greentech Ltd, Lumax Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "17 Dec 2026, 09:01 AM",
+  "timestamp": "17 Dec 2026, 09:16 AM",
   "date_tag": "2026-12-17",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25645.1,
-      "change_pct": -0.08,
+      "price": 25650.2,
+      "change_pct": -0.06,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83584.86,
-      "change_pct": 0.06,
+      "price": 83597.07,
+      "change_pct": 0.07,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.18,
-      "change_pct": 1.07,
+      "price": 79.51,
+      "change_pct": 1.49,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.26,
-      "change_pct": 0.27,
+      "price": 92.29,
+      "change_pct": 0.3,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 105,
-    "declines": 90,
+    "advances": 98,
+    "declines": 97,
     "total": 196
   }
 }
