@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Olectra Greentech Ltd, Lumax Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "17 Dec 2026, 10:46 AM",
+  "timestamp": "17 Dec 2026, 10:57 AM",
   "date_tag": "2026-12-17",
   "global_cues": {
     "Nifty 50": {
@@ -53,9 +53,9 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83586.55,
-      "change_pct": 0.06,
-      "status": "up"
+      "price": 83527.41,
+      "change_pct": -0.01,
+      "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
