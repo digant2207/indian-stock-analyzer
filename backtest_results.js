@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 21.5,
-  "overall_avg_return_per_trade": 0.0,
+  "overall_win_rate": 22.0,
+  "overall_avg_return_per_trade": -2.91,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -175,10 +175,10 @@ window.backtestData = {
     {
       "symbol": "BOROLTD.NS",
       "total_trades": 9,
-      "win_rate": 22.2,
-      "avg_return": 0.0,
-      "total_wins": 2,
-      "total_losses": 7
+      "win_rate": 33.3,
+      "avg_return": -1.74,
+      "total_wins": 3,
+      "total_losses": 6
     },
     {
       "symbol": "BOROSCI.NS",
