@@ -1,60 +1,60 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25300,
-  "nifty_resistance": 25700,
+  "nifty_support": 25250,
+  "nifty_resistance": 25650,
   "executive_bullets": [
-    "US Markets closed up 1.17% with Brent Crude hovering around $79.91.",
-    "Universe breadth shows 59 advancing vs 137 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,700."
+    "US Markets closed up 1.17% with Brent Crude hovering around $79.90.",
+    "Universe breadth shows 48 advancing vs 148 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
   ],
   "top_setups": [
     {
       "symbol": "DEEPAKNTR",
       "name": "Deepak Nitrite Ltd",
-      "current_price": 1632.0,
+      "current_price": 1628.4,
       "trigger": 1651.3,
-      "target1": 1754.97,
-      "sl": 1543.46,
+      "target1": 1750.44,
+      "sl": 1540.53,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,651.30 with Accumulation structure.",
-      "change_pct": -0.09
+      "change_pct": -0.31
     },
     {
-      "symbol": "BEL",
-      "name": "Bharat Electronics Ltd",
-      "current_price": 421.65,
-      "trigger": 430.46,
-      "target1": 440.99,
-      "sl": 407.72,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9430.46 with Accumulation structure.",
-      "change_pct": -0.37
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare",
+      "current_price": 625.0,
+      "trigger": 639.28,
+      "target1": 677.01,
+      "sl": 587.55,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
+      "change_pct": 0.5
     },
     {
       "symbol": "HDFCBANK",
       "name": "HDFC Bank Ltd",
-      "current_price": 866.4,
+      "current_price": 867.55,
       "trigger": 888.07,
-      "target1": 891.45,
-      "sl": 848.36,
+      "target1": 892.57,
+      "sl": 849.54,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9888.07 with Accumulation structure.",
-      "change_pct": -1.43
+      "change_pct": -1.3
     }
   ],
   "risk_warning": "Defensive alert on REC Ltd, Power Finance Corp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "17 Dec 2026, 04:16 AM",
+  "timestamp": "17 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-17",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25501.9,
-      "change_pct": -0.64,
+      "price": 25470.3,
+      "change_pct": -0.77,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83119.41,
-      "change_pct": -0.5,
+      "price": 83053.11,
+      "change_pct": -0.58,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.91,
-      "change_pct": 5.03,
+      "price": 79.9,
+      "change_pct": 5.02,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.38,
-      "change_pct": 0.4,
+      "price": 92.39,
+      "change_pct": 0.41,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 59,
-    "declines": 137,
+    "advances": 48,
+    "declines": 148,
     "total": 196
   }
 }
