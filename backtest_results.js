@@ -120,7 +120,7 @@ window.backtestData = {
       "symbol": "BAJFINANCE.NS",
       "total_trades": 6,
       "win_rate": 33.3,
-      "avg_return": -2.95,
+      "avg_return": -2.96,
       "total_wins": 2,
       "total_losses": 4
     },
@@ -152,7 +152,7 @@ window.backtestData = {
       "symbol": "BEL.NS",
       "total_trades": 5,
       "win_rate": 20.0,
-      "avg_return": -3.44,
+      "avg_return": -3.41,
       "total_wins": 1,
       "total_losses": 4
     },
