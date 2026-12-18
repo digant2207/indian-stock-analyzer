@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 3.19% with Brent Crude hovering around $80.54.",
-    "Universe breadth shows 87 advancing vs 108 declining stocks across 196 scanned equities.",
+    "US Markets closed up 3.19% with Brent Crude hovering around $80.69.",
+    "Universe breadth shows 88 advancing vs 107 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "BSE",
       "name": "BSE Ltd",
-      "current_price": 4240.0,
+      "current_price": 4245.3,
       "trigger": 4183.35,
-      "target1": 4490.58,
-      "sl": 4059.58,
+      "target1": 4499.45,
+      "sl": 4062.31,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,183.35 with Accumulation structure.",
-      "change_pct": 7.26
+      "change_pct": 7.39
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1388.9,
+      "current_price": 1390.5,
       "trigger": 1370.74,
-      "target1": 1452.58,
-      "sl": 1343.05,
+      "target1": 1455.47,
+      "sl": 1343.72,
       "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 3.45
+      "change_pct": 3.57
     },
     {
-      "symbol": "JPOLYINVST",
-      "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1046.9,
-      "trigger": 989.98,
-      "target1": 1185.52,
-      "sl": 947.09,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9989.98 with Accumulation structure.",
-      "change_pct": 14.33
+      "symbol": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "current_price": 3790.1,
+      "trigger": 3702.19,
+      "target1": 4170.63,
+      "sl": 3516.12,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b93,702.19 with Accumulation structure.",
+      "change_pct": 9.67
     }
   ],
-  "risk_warning": "Defensive alert on Waaree Energies Ltd, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Waaree Energies Ltd, Lumax Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "18 Dec 2026, 06:31 AM",
+  "timestamp": "18 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-18",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25722.8,
-      "change_pct": 0.24,
+      "price": 25729.05,
+      "change_pct": 0.27,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83907.15,
-      "change_pct": 0.38,
+      "price": 83720.98,
+      "change_pct": 0.16,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.54,
-      "change_pct": -1.19,
+      "price": 80.69,
+      "change_pct": -1.01,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.38,
-      "change_pct": 0.31,
+      "price": 92.35,
+      "change_pct": 0.27,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 87,
-    "declines": 108,
+    "advances": 88,
+    "declines": 107,
     "total": 196
   }
 };
