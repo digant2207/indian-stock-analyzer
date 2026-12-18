@@ -5,56 +5,56 @@
   "nifty_resistance": 26000,
   "executive_bullets": [
     "US Markets closed up 3.19% with Brent Crude hovering around $80.03.",
-    "Universe breadth shows 105 advancing vs 89 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 102 advancing vs 93 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,600 | Resistance cap at 26,000."
   ],
   "top_setups": [
     {
       "symbol": "SHAILY",
       "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3791.2,
+      "current_price": 3822.0,
       "trigger": 3702.19,
-      "target1": 4171.83,
-      "sl": 3517.14,
+      "target1": 4226.96,
+      "sl": 3530.43,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,702.19 with Accumulation structure.",
-      "change_pct": 6.68
+      "change_pct": 7.55
     },
     {
       "symbol": "BSE",
       "name": "BSE Ltd",
-      "current_price": 4310.3,
+      "current_price": 4320.6,
       "trigger": 4183.35,
-      "target1": 4611.88,
-      "sl": 4093.16,
+      "target1": 4630.2,
+      "sl": 4097.69,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,183.35 with Accumulation structure.",
-      "change_pct": 9.04
+      "change_pct": 9.3
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1383.5,
+      "current_price": 1379.0,
       "trigger": 1370.74,
-      "target1": 1442.89,
-      "sl": 1340.74,
+      "target1": 1434.94,
+      "sl": 1338.73,
       "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 3.05
+      "change_pct": 2.71
     }
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Ddev Plastiks Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "18 Dec 2026, 09:46 AM",
+  "timestamp": "18 Dec 2026, 09:59 AM",
   "date_tag": "2026-12-18",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25804.55,
-      "change_pct": 0.56,
+      "price": 25811.2,
+      "change_pct": 0.59,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83839.61,
-      "change_pct": 0.3,
+      "price": 83908.93,
+      "change_pct": 0.39,
       "status": "up"
     },
     "S&P 500": {
@@ -77,14 +77,14 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.34,
-      "change_pct": 0.27,
+      "price": 92.32,
+      "change_pct": 0.25,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 105,
-    "declines": 89,
+    "advances": 102,
+    "declines": 93,
     "total": 196
   }
 }
