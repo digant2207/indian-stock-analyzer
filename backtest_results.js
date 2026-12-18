@@ -2,7 +2,7 @@ window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
   "overall_win_rate": 23.3,
-  "overall_avg_return_per_trade": -2.72,
+  "overall_avg_return_per_trade": -2.71,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -120,7 +120,7 @@ window.backtestData = {
       "symbol": "BAJFINANCE.NS",
       "total_trades": 6,
       "win_rate": 33.3,
-      "avg_return": -3.03,
+      "avg_return": -2.97,
       "total_wins": 2,
       "total_losses": 4
     },
@@ -152,7 +152,7 @@ window.backtestData = {
       "symbol": "BEL.NS",
       "total_trades": 5,
       "win_rate": 20.0,
-      "avg_return": -3.54,
+      "avg_return": -3.47,
       "total_wins": 1,
       "total_losses": 4
     },
