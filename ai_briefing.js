@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25550,
+  "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 3.19% with Brent Crude hovering around $80.58.",
-    "Universe breadth shows 95 advancing vs 101 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
+    "US Markets closed up 3.19% with Brent Crude hovering around $80.54.",
+    "Universe breadth shows 87 advancing vs 108 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "BSE",
       "name": "BSE Ltd",
-      "current_price": 4259.9,
+      "current_price": 4240.0,
       "trigger": 4183.35,
-      "target1": 4524.15,
-      "sl": 4069.64,
+      "target1": 4490.58,
+      "sl": 4059.58,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,183.35 with Accumulation structure.",
-      "change_pct": 7.76
+      "change_pct": 7.26
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1391.8,
+      "current_price": 1388.9,
       "trigger": 1370.74,
-      "target1": 1457.83,
-      "sl": 1344.26,
+      "target1": 1452.58,
+      "sl": 1343.05,
       "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 3.66
+      "change_pct": 3.45
     },
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1048.95,
+      "current_price": 1046.9,
       "trigger": 989.98,
-      "target1": 1189.4,
-      "sl": 947.83,
+      "target1": 1185.52,
+      "sl": 947.09,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9989.98 with Accumulation structure.",
-      "change_pct": 14.56
+      "change_pct": 14.33
     }
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "18 Dec 2026, 06:16 AM",
+  "timestamp": "18 Dec 2026, 06:31 AM",
   "date_tag": "2026-12-18",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25768.1,
-      "change_pct": 0.42,
+      "price": 25722.8,
+      "change_pct": 0.24,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83826.01,
-      "change_pct": 0.29,
+      "price": 83907.15,
+      "change_pct": 0.38,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.58,
-      "change_pct": -1.14,
+      "price": 80.54,
+      "change_pct": -1.19,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.37,
-      "change_pct": 0.3,
+      "price": 92.38,
+      "change_pct": 0.31,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 95,
-    "declines": 101,
+    "advances": 87,
+    "declines": 108,
     "total": 196
   }
 };
