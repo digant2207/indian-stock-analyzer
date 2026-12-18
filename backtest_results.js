@@ -120,7 +120,7 @@ window.backtestData = {
       "symbol": "BAJFINANCE.NS",
       "total_trades": 6,
       "win_rate": 33.3,
-      "avg_return": -2.98,
+      "avg_return": -2.97,
       "total_wins": 2,
       "total_losses": 4
     },
