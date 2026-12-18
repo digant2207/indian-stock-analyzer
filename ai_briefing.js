@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25550,
+  "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 3.19% with Brent Crude hovering around $80.55.",
-    "Universe breadth shows 92 advancing vs 103 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,550 | Resistance cap at 25,950."
+    "US Markets closed up 3.19% with Brent Crude hovering around $80.61.",
+    "Universe breadth shows 91 advancing vs 105 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [
     {
       "symbol": "SHAILY",
       "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3828.0,
+      "current_price": 3809.4,
       "trigger": 3702.19,
-      "target1": 4239.32,
-      "sl": 3531.85,
+      "target1": 4205.48,
+      "sl": 3524.22,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,702.19 with Accumulation structure.",
-      "change_pct": 10.77
+      "change_pct": 10.23
     },
     {
       "symbol": "BSE",
       "name": "BSE Ltd",
-      "current_price": 4263.2,
+      "current_price": 4290.0,
       "trigger": 4183.35,
-      "target1": 4529.78,
-      "sl": 4071.26,
+      "target1": 4576.13,
+      "sl": 4083.98,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,183.35 with Accumulation structure.",
-      "change_pct": 7.85
+      "change_pct": 8.53
     },
     {
       "symbol": "ACE",
       "name": "Action Construction Equipment Ltd",
-      "current_price": 1378.6,
+      "current_price": 1378.9,
       "trigger": 1370.74,
-      "target1": 1434.23,
-      "sl": 1338.54,
+      "target1": 1434.76,
+      "sl": 1338.68,
       "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,370.74 with Accumulation structure.",
-      "change_pct": 2.68
+      "change_pct": 2.7
     }
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Lumax Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "18 Dec 2026, 07:46 AM",
+  "timestamp": "18 Dec 2026, 08:01 AM",
   "date_tag": "2026-12-18",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25734.4,
-      "change_pct": 0.29,
+      "price": 25724.4,
+      "change_pct": 0.25,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83721.18,
-      "change_pct": 0.16,
+      "price": 83734.66,
+      "change_pct": 0.18,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.55,
-      "change_pct": -1.18,
+      "price": 80.61,
+      "change_pct": -1.1,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 92,
-    "declines": 103,
+    "advances": 91,
+    "declines": 105,
     "total": 196
   }
 };
