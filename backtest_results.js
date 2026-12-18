@@ -152,7 +152,7 @@ window.backtestData = {
       "symbol": "BEL.NS",
       "total_trades": 5,
       "win_rate": 20.0,
-      "avg_return": -3.58,
+      "avg_return": -3.54,
       "total_wins": 1,
       "total_losses": 4
     },
