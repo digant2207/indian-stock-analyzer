@@ -120,7 +120,7 @@
       "symbol": "BAJFINANCE.NS",
       "total_trades": 6,
       "win_rate": 33.3,
-      "avg_return": -2.92,
+      "avg_return": -2.9,
       "total_wins": 2,
       "total_losses": 4
     },
@@ -152,7 +152,7 @@
       "symbol": "BEL.NS",
       "total_trades": 5,
       "win_rate": 20.0,
-      "avg_return": -3.52,
+      "avg_return": -3.48,
       "total_wins": 1,
       "total_losses": 4
     },
