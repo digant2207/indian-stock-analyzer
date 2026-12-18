@@ -1,11 +1,11 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25450,
   "nifty_resistance": 25850,
   "executive_bullets": [
-    "US Markets closed up 1.17% with Brent Crude hovering around $79.41.",
-    "Universe breadth shows 95 advancing vs 99 declining stocks across 196 scanned equities.",
+    "US Markets closed up 3.19% with Brent Crude hovering around $80.70.",
+    "Universe breadth shows 82 advancing vs 112 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,450 | Resistance cap at 25,850."
   ],
   "top_setups": [
@@ -30,20 +30,20 @@
       "change_pct": 2.38
     },
     {
-      "symbol": "JPOLYINVST",
-      "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 977.7,
-      "trigger": 989.98,
-      "target1": 1059.32,
-      "sl": 918.93,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9989.98 with Accumulation structure.",
-      "change_pct": 6.78
+      "symbol": "GLENMARK",
+      "name": "Glenmark Pharmaceuticals",
+      "current_price": 3291.0,
+      "trigger": 3148.58,
+      "target1": 3719.16,
+      "sl": 2982.73,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,148.58 with Accumulation structure.",
+      "change_pct": 5.31
     }
   ],
-  "risk_warning": "Defensive alert on Olectra Greentech Ltd, Lumax Industries Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Olectra Greentech Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "17 Dec 2026, 11:16 AM",
-  "date_tag": "2026-12-17",
+  "timestamp": "18 Dec 2026, 03:31 AM",
+  "date_tag": "2026-12-18",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -53,38 +53,38 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83527.41,
-      "change_pct": -0.01,
-      "status": "down"
+      "price": 83586.55,
+      "change_pct": 0.06,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 6974.08,
-      "change_pct": 1.17,
+      "price": 7196.6,
+      "change_pct": 3.19,
       "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 23448.5,
-      "change_pct": 1.48,
+      "price": 24420.18,
+      "change_pct": 4.14,
       "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 79.41,
-      "change_pct": 1.37,
+      "price": 80.7,
+      "change_pct": 3.01,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.09,
-      "change_pct": 0.09,
+      "price": 92.2,
+      "change_pct": 0.11,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 95,
-    "declines": 99,
+    "advances": 82,
+    "declines": 112,
     "total": 196
   }
 }
