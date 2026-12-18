@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 3.19% with Brent Crude hovering around $80.16.",
+    "US Markets closed up 3.19% with Brent Crude hovering around $79.93.",
     "Universe breadth shows 103 advancing vs 93 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Ddev Plastiks Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "18 Dec 2026, 11:01 AM",
+  "timestamp": "18 Dec 2026, 11:16 AM",
   "date_tag": "2026-12-18",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.16,
-      "change_pct": -1.66,
+      "price": 79.93,
+      "change_pct": -1.94,
       "status": "down"
     },
     "USD/INR": {
