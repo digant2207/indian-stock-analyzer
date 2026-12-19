@@ -4,8 +4,8 @@ window.AI_BRIEFING = {
   "nifty_support": 25500,
   "nifty_resistance": 25950,
   "executive_bullets": [
-    "US Markets closed up 1.30% with Brent Crude hovering around $81.07.",
-    "Universe breadth shows 103 advancing vs 93 declining stocks across 196 scanned equities.",
+    "US Markets closed up 1.46% with Brent Crude hovering around $81.25.",
+    "Universe breadth shows 100 advancing vs 96 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
   ],
   "top_setups": [
@@ -40,10 +40,10 @@ window.AI_BRIEFING = {
       "change_pct": 9.21
     }
   ],
-  "risk_warning": "Defensive alert on Waaree Energies Ltd, Ddev Plastiks Industries Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Waaree Energies Ltd, Genus Power Infrastructures Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "18 Dec 2026, 04:25 PM",
-  "date_tag": "2026-12-18",
+  "timestamp": "19 Dec 2026, 08:17 AM",
+  "date_tag": "2026-12-19",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -53,38 +53,38 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83912.12,
-      "change_pct": 0.39,
+      "price": 83654.4,
+      "change_pct": 0.08,
       "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7290.21,
-      "change_pct": 1.3,
+      "price": 7301.33,
+      "change_pct": 1.46,
       "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 24718.31,
-      "change_pct": 1.22,
+      "price": 24888.18,
+      "change_pct": 1.92,
       "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.07,
-      "change_pct": -0.54,
+      "price": 81.25,
+      "change_pct": -0.32,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.29,
-      "change_pct": 0.22,
+      "price": 92.31,
+      "change_pct": 0.02,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 103,
-    "declines": 93,
+    "advances": 100,
+    "declines": 96,
     "total": 196
   }
 };
