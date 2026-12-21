@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25400,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $80.63.",
-    "Universe breadth shows 50 advancing vs 146 declining stocks across 196 scanned equities.",
+    "US Markets closed up 1.46% with Brent Crude hovering around $80.48.",
+    "Universe breadth shows 49 advancing vs 147 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 654.2,
+      "current_price": 654.0,
       "trigger": 639.28,
-      "target1": 694.77,
-      "sl": 624.99,
+      "target1": 694.42,
+      "sl": 624.9,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
-      "change_pct": 3.63
+      "change_pct": 3.6
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5784.0,
+      "current_price": 5771.5,
       "trigger": 5707.39,
-      "target1": 6105.45,
-      "sl": 5552.56,
+      "target1": 6081.85,
+      "sl": 5548.05,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,707.39 with Accumulation structure.",
-      "change_pct": 4.0
+      "change_pct": 3.78
     },
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2780.7,
+      "current_price": 2710.0,
       "trigger": 2730.45,
-      "target1": 3406.32,
-      "sl": 2330.25,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,730.45 with Accumulation structure.",
-      "change_pct": 3.94
+      "target1": 3296.1,
+      "sl": 2288.01,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b92,730.45 with Accumulation structure.",
+      "change_pct": 1.29
     }
   ],
-  "risk_warning": "Defensive alert on Waaree Energies Ltd, Power Finance Corp due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Waaree Energies Ltd, DEN Networks Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 07:46 AM",
+  "timestamp": "21 Dec 2026, 08:01 AM",
   "date_tag": "2026-12-21",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25583.35,
-      "change_pct": -0.56,
+      "price": 25586.65,
+      "change_pct": -0.55,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83152.95,
-      "change_pct": -0.6,
+      "price": 83273.67,
+      "change_pct": -0.46,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.63,
-      "change_pct": -0.76,
+      "price": 80.48,
+      "change_pct": -0.95,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.35,
-      "change_pct": 0.06,
+      "price": 92.37,
+      "change_pct": 0.08,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 50,
-    "declines": 146,
+    "advances": 49,
+    "declines": 147,
     "total": 196
   }
 };
