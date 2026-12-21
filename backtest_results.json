@@ -1,7 +1,7 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 24.3,
+  "overall_win_rate": 24.0,
   "overall_avg_return_per_trade": -2.63,
   "symbol_details": [
     {
@@ -56,7 +56,7 @@
       "symbol": "ANTHEM.NS",
       "total_trades": 17,
       "win_rate": 29.4,
-      "avg_return": -0.36,
+      "avg_return": -0.37,
       "total_wins": 5,
       "total_losses": 12
     },
@@ -120,17 +120,17 @@
       "symbol": "BAJFINANCE.NS",
       "total_trades": 7,
       "win_rate": 42.9,
-      "avg_return": -2.24,
+      "avg_return": -2.27,
       "total_wins": 3,
       "total_losses": 4
     },
     {
       "symbol": "BALUFORGE.NS",
       "total_trades": 13,
-      "win_rate": 23.1,
-      "avg_return": -4.9,
-      "total_wins": 3,
-      "total_losses": 10
+      "win_rate": 15.4,
+      "avg_return": -4.96,
+      "total_wins": 2,
+      "total_losses": 11
     },
     {
       "symbol": "BANDHANBNK.NS",
@@ -192,7 +192,7 @@
       "symbol": "CAMS.NS",
       "total_trades": 9,
       "win_rate": 33.3,
-      "avg_return": -1.88,
+      "avg_return": -1.9,
       "total_wins": 3,
       "total_losses": 6
     },
