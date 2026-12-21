@@ -1,60 +1,60 @@
 {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25400,
+  "nifty_support": 25350,
   "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $80.79.",
-    "Universe breadth shows 49 advancing vs 147 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
+    "US Markets closed up 1.46% with Brent Crude hovering around $80.80.",
+    "Universe breadth shows 47 advancing vs 149 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 661.85,
+      "current_price": 658.6,
       "trigger": 639.28,
-      "target1": 708.43,
-      "sl": 628.31,
+      "target1": 702.58,
+      "sl": 626.94,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
-      "change_pct": 4.84
+      "change_pct": 4.32
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5781.0,
+      "current_price": 5779.5,
       "trigger": 5707.39,
-      "target1": 6099.78,
-      "sl": 5551.48,
+      "target1": 6096.94,
+      "sl": 5550.94,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,707.39 with Accumulation structure.",
-      "change_pct": 3.95
+      "change_pct": 3.92
     },
     {
-      "symbol": "BOROSCI",
-      "name": "Borosil Scientific Ltd",
-      "current_price": 117.6,
-      "trigger": 117.33,
-      "target1": 130.33,
-      "sl": 108.43,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9117.33 with Accumulation structure.",
-      "change_pct": 5.08
+      "symbol": "INOXINDIA",
+      "name": "INOX India Ltd",
+      "current_price": 2766.3,
+      "trigger": 2730.45,
+      "target1": 3383.46,
+      "sl": 2321.94,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,730.45 with Accumulation structure.",
+      "change_pct": 3.4
     }
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 06:46 AM",
+  "timestamp": "21 Dec 2026, 07:01 AM",
   "date_tag": "2026-12-21",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25579.8,
-      "change_pct": -0.58,
+      "price": 25570.6,
+      "change_pct": -0.61,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83216.05,
-      "change_pct": -0.52,
+      "price": 83226.58,
+      "change_pct": -0.51,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.79,
-      "change_pct": -0.57,
+      "price": 80.8,
+      "change_pct": -0.55,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.35,
-      "change_pct": 0.05,
+      "price": 92.32,
+      "change_pct": 0.03,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 49,
-    "declines": 147,
+    "advances": 47,
+    "declines": 149,
     "total": 196
   }
 }
