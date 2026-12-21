@@ -56,7 +56,7 @@ window.backtestData = {
       "symbol": "ANTHEM.NS",
       "total_trades": 17,
       "win_rate": 29.4,
-      "avg_return": -0.37,
+      "avg_return": -0.36,
       "total_wins": 5,
       "total_losses": 12
     },
@@ -120,7 +120,7 @@ window.backtestData = {
       "symbol": "BAJFINANCE.NS",
       "total_trades": 7,
       "win_rate": 42.9,
-      "avg_return": -2.25,
+      "avg_return": -2.24,
       "total_wins": 3,
       "total_losses": 4
     },
@@ -128,7 +128,7 @@ window.backtestData = {
       "symbol": "BALUFORGE.NS",
       "total_trades": 13,
       "win_rate": 23.1,
-      "avg_return": -4.91,
+      "avg_return": -4.9,
       "total_wins": 3,
       "total_losses": 10
     },
@@ -192,7 +192,7 @@ window.backtestData = {
       "symbol": "CAMS.NS",
       "total_trades": 9,
       "win_rate": 33.3,
-      "avg_return": -1.9,
+      "avg_return": -1.88,
       "total_wins": 3,
       "total_losses": 6
     },
