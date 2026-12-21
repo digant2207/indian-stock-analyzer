@@ -4,20 +4,20 @@ window.AI_BRIEFING = {
   "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $80.52.",
-    "Universe breadth shows 50 advancing vs 144 declining stocks across 196 scanned equities.",
+    "US Markets closed up 1.46% with Brent Crude hovering around $80.56.",
+    "Universe breadth shows 50 advancing vs 146 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 654.55,
+      "current_price": 649.4,
       "trigger": 639.28,
-      "target1": 695.39,
-      "sl": 625.15,
+      "target1": 686.46,
+      "sl": 622.72,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
-      "change_pct": 3.68
+      "change_pct": 2.87
     },
     {
       "symbol": "HAL",
@@ -32,29 +32,29 @@ window.AI_BRIEFING = {
     {
       "symbol": "INOXINDIA",
       "name": "INOX India Ltd",
-      "current_price": 2688.0,
+      "current_price": 2678.2,
       "trigger": 2730.45,
-      "target1": 3262.91,
-      "sl": 2274.07,
+      "target1": 3248.31,
+      "sl": 2267.72,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b92,730.45 with Accumulation structure.",
-      "change_pct": 0.47
+      "change_pct": 0.1
     }
   ],
-  "risk_warning": "Defensive alert on Waaree Energies Ltd, DEN Networks Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Waaree Energies Ltd, Power Finance Corp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 08:16 AM",
+  "timestamp": "21 Dec 2026, 08:31 AM",
   "date_tag": "2026-12-21",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25570.3,
-      "change_pct": -0.62,
+      "price": 25564.85,
+      "change_pct": -0.64,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83283.7,
-      "change_pct": -0.44,
+      "price": 83226.97,
+      "change_pct": -0.51,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.52,
-      "change_pct": -0.9,
+      "price": 80.56,
+      "change_pct": -0.85,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.38,
-      "change_pct": 0.09,
+      "price": 92.4,
+      "change_pct": 0.11,
       "status": "up"
     }
   },
   "market_breadth": {
     "advances": 50,
-    "declines": 144,
+    "declines": 146,
     "total": 196
   }
 };
