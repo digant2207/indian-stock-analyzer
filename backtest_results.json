@@ -1,8 +1,8 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 23.3,
-  "overall_avg_return_per_trade": -2.71,
+  "overall_win_rate": 24.0,
+  "overall_avg_return_per_trade": -2.64,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -54,10 +54,10 @@
     },
     {
       "symbol": "ANTHEM.NS",
-      "total_trades": 16,
-      "win_rate": 25.0,
-      "avg_return": -1.16,
-      "total_wins": 4,
+      "total_trades": 17,
+      "win_rate": 29.4,
+      "avg_return": -0.32,
+      "total_wins": 5,
       "total_losses": 12
     },
     {
@@ -118,19 +118,19 @@
     },
     {
       "symbol": "BAJFINANCE.NS",
-      "total_trades": 6,
-      "win_rate": 33.3,
-      "avg_return": -2.85,
-      "total_wins": 2,
+      "total_trades": 7,
+      "win_rate": 42.9,
+      "avg_return": -2.33,
+      "total_wins": 3,
       "total_losses": 4
     },
     {
       "symbol": "BALUFORGE.NS",
-      "total_trades": 12,
-      "win_rate": 16.7,
-      "avg_return": -5.35,
+      "total_trades": 13,
+      "win_rate": 15.4,
+      "avg_return": -5.07,
       "total_wins": 2,
-      "total_losses": 10
+      "total_losses": 11
     },
     {
       "symbol": "BANDHANBNK.NS",
@@ -166,11 +166,11 @@
     },
     {
       "symbol": "BLUEJET.NS",
-      "total_trades": 9,
-      "win_rate": 44.4,
-      "avg_return": -0.01,
+      "total_trades": 10,
+      "win_rate": 40.0,
+      "avg_return": -0.58,
       "total_wins": 4,
-      "total_losses": 5
+      "total_losses": 6
     },
     {
       "symbol": "BOROLTD.NS",
@@ -190,10 +190,10 @@
     },
     {
       "symbol": "CAMS.NS",
-      "total_trades": 8,
-      "win_rate": 25.0,
-      "avg_return": -2.71,
-      "total_wins": 2,
+      "total_trades": 9,
+      "win_rate": 33.3,
+      "avg_return": -2.01,
+      "total_wins": 3,
       "total_losses": 6
     },
     {

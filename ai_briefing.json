@@ -1,55 +1,55 @@
 {
-  "stance": "BULLISH BIAS",
-  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25500,
-  "nifty_resistance": 25950,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25400,
+  "nifty_resistance": 25800,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $80.96.",
-    "Universe breadth shows 103 advancing vs 93 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,500 | Resistance cap at 25,950."
+    "US Markets closed up 1.46% with Brent Crude hovering around $81.06.",
+    "Universe breadth shows 53 advancing vs 139 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,400 | Resistance cap at 25,800."
   ],
   "top_setups": [
     {
-      "symbol": "INDUSINDBK",
-      "name": "Indusind Bank Ltd",
-      "current_price": 1015.45,
-      "trigger": 1013.67,
-      "target1": 1116.76,
-      "sl": 942.51,
-      "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b91,013.67 with Accumulation structure.",
-      "change_pct": 3.02
-    },
-    {
       "symbol": "SHAILY",
       "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3799.5,
-      "trigger": 3702.19,
-      "target1": 4186.61,
-      "sl": 3520.78,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b93,702.19 with Accumulation structure.",
-      "change_pct": 6.91
+      "current_price": 3842.4,
+      "trigger": 3867.02,
+      "target1": 4346.56,
+      "sl": 3479.4,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b93,867.02 with Accumulation structure.",
+      "change_pct": 1.13
     },
     {
-      "symbol": "BSE",
-      "name": "BSE Ltd",
-      "current_price": 4317.1,
-      "trigger": 4183.35,
-      "target1": 4623.96,
-      "sl": 4096.16,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b94,183.35 with Accumulation structure.",
-      "change_pct": 9.21
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Ltd",
+      "current_price": 1650.6,
+      "trigger": 1663.32,
+      "target1": 1738.85,
+      "sl": 1587.06,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,663.32 with Accumulation structure.",
+      "change_pct": 0.24
+    },
+    {
+      "symbol": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "current_price": 243.88,
+      "trigger": 247.49,
+      "target1": 262.44,
+      "sl": 230.52,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9247.49 with Accumulation structure.",
+      "change_pct": -0.91
     }
   ],
-  "risk_warning": "Defensive alert on Waaree Energies Ltd, Ddev Plastiks Industries Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, REC Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 03:31 AM",
+  "timestamp": "21 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-21",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25728.55,
-      "change_pct": 0.27,
-      "status": "up"
+      "price": 25617.5,
+      "change_pct": -0.43,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.96,
-      "change_pct": -0.36,
+      "price": 81.06,
+      "change_pct": -0.23,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.32,
-      "change_pct": 0.02,
-      "status": "up"
+      "price": 92.28,
+      "change_pct": -0.02,
+      "status": "down"
     }
   },
   "market_breadth": {
-    "advances": 103,
-    "declines": 93,
+    "advances": 53,
+    "declines": 139,
     "total": 196
   }
 }
