@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $80.42.",
-    "Universe breadth shows 51 advancing vs 145 declining stocks across 196 scanned equities.",
+    "US Markets closed up 1.46% with Brent Crude hovering around $80.28.",
+    "Universe breadth shows 55 advancing vs 141 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "METROPOLIS",
       "name": "Metropolis Healthcare",
-      "current_price": 657.75,
+      "current_price": 658.0,
       "trigger": 639.28,
-      "target1": 701.06,
-      "sl": 626.57,
+      "target1": 701.51,
+      "sl": 626.68,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
-      "change_pct": 4.19
+      "change_pct": 4.23
     },
     {
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd",
-      "current_price": 5765.5,
+      "current_price": 5757.5,
       "trigger": 5707.39,
-      "target1": 6070.55,
-      "sl": 5545.86,
+      "target1": 6055.51,
+      "sl": 5542.93,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,707.39 with Accumulation structure.",
-      "change_pct": 3.67
+      "change_pct": 3.52
     },
     {
-      "symbol": "INOXINDIA",
-      "name": "INOX India Ltd",
-      "current_price": 2678.3,
-      "trigger": 2730.45,
-      "target1": 3248.45,
-      "sl": 2267.79,
-      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b92,730.45 with Accumulation structure.",
-      "change_pct": 0.11
+      "symbol": "ENGINERSIN",
+      "name": "Engineers India Ltd",
+      "current_price": 315.1,
+      "trigger": 322.89,
+      "target1": 336.88,
+      "sl": 299.42,
+      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b9322.89 with Accumulation structure.",
+      "change_pct": 3.86
     }
   ],
-  "risk_warning": "Defensive alert on Waaree Energies Ltd, DEN Networks Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Waaree Energies Ltd, Suzlon Energy Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 09:01 AM",
+  "timestamp": "21 Dec 2026, 09:16 AM",
   "date_tag": "2026-12-21",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25556.3,
-      "change_pct": -0.67,
+      "price": 25547.05,
+      "change_pct": -0.71,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83241.91,
-      "change_pct": -0.49,
+      "price": 83181.43,
+      "change_pct": -0.57,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.42,
-      "change_pct": -1.02,
+      "price": 80.28,
+      "change_pct": -1.19,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.36,
-      "change_pct": 0.06,
+      "price": 92.41,
+      "change_pct": 0.13,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 51,
-    "declines": 145,
+    "advances": 55,
+    "declines": 141,
     "total": 196
   }
 };
