@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $80.54.",
+    "US Markets closed up 1.46% with Brent Crude hovering around $80.75.",
     "Universe breadth shows 53 advancing vs 143 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Suzlon Energy Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 10:31 AM",
+  "timestamp": "21 Dec 2026, 10:46 AM",
   "date_tag": "2026-12-21",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83165.62,
-      "change_pct": -0.58,
+      "price": 83277.82,
+      "change_pct": -0.45,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.54,
-      "change_pct": -0.87,
+      "price": 80.75,
+      "change_pct": -0.62,
       "status": "down"
     },
     "USD/INR": {
