@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25200,
   "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $81.33.",
+    "US Markets closed up 0.66% with Brent Crude hovering around $81.39.",
     "Universe breadth shows 29 advancing vs 167 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
@@ -12,49 +12,49 @@ window.AI_BRIEFING = {
     {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Ltd",
-      "current_price": 2812.8,
+      "current_price": 2819.3,
       "trigger": 2851.69,
-      "target1": 3086.23,
-      "sl": 2615.93,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b92,851.69 with Accumulation structure.",
-      "change_pct": 4.54
+      "target1": 3095.05,
+      "sl": 2620.76,
+      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b92,851.69 with Accumulation structure.",
+      "change_pct": 4.78
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 328.35,
+      "current_price": 327.5,
       "trigger": 332.56,
-      "target1": 363.09,
-      "sl": 303.33,
+      "target1": 361.76,
+      "sl": 302.84,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9332.56 with Accumulation structure.",
-      "change_pct": 0.83
+      "change_pct": 0.57
     },
     {
       "symbol": "SJVN",
       "name": "SJVN Ltd",
-      "current_price": 60.65,
+      "current_price": 62.6,
       "trigger": 58.62,
-      "target1": 67.88,
-      "sl": 55.44,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b958.62 with Accumulation structure.",
-      "change_pct": 14.03
+      "target1": 71.6,
+      "sl": 56.12,
+      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b958.62 with Accumulation structure.",
+      "change_pct": 17.69
     }
   ],
-  "risk_warning": "Defensive alert on Tata Communications, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on PNB Gilts Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "22 Dec 2026, 06:01 AM",
+  "timestamp": "22 Dec 2026, 06:16 AM",
   "date_tag": "2026-12-22",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25405.3,
-      "change_pct": -0.62,
+      "price": 25388.45,
+      "change_pct": -0.68,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82684.88,
-      "change_pct": -0.71,
+      "price": 82670.82,
+      "change_pct": -0.73,
       "status": "down"
     },
     "S&P 500": {
@@ -71,14 +71,14 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.33,
-      "change_pct": -0.74,
+      "price": 81.39,
+      "change_pct": -0.67,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.47,
-      "change_pct": 0.19,
+      "price": 92.55,
+      "change_pct": 0.27,
       "status": "up"
     }
   },
