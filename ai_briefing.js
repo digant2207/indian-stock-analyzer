@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25150,
-  "nifty_resistance": 25550,
+  "nifty_support": 25200,
+  "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $82.52.",
-    "Universe breadth shows 30 advancing vs 165 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
+    "US Markets closed up 0.66% with Brent Crude hovering around $82.28.",
+    "Universe breadth shows 31 advancing vs 163 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
   "top_setups": [
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs Ltd",
-      "current_price": 2841.2,
-      "trigger": 2851.69,
-      "target1": 3125.63,
-      "sl": 2636.41,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b92,851.69 with Accumulation structure.",
-      "change_pct": 5.6
-    },
-    {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 329.2,
+      "current_price": 331.8,
       "trigger": 332.56,
-      "target1": 364.44,
-      "sl": 303.83,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9332.56 with Accumulation structure.",
-      "change_pct": 1.09
+      "target1": 368.64,
+      "sl": 305.27,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9332.56 with Accumulation structure.",
+      "change_pct": 1.89
     },
     {
-      "symbol": "SJVN",
-      "name": "SJVN Ltd",
-      "current_price": 63.42,
-      "trigger": 58.62,
-      "target1": 73.18,
-      "sl": 56.39,
-      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b958.62 with Accumulation structure.",
-      "change_pct": 19.23
+      "symbol": "LAURUSLABS",
+      "name": "Laurus Labs Ltd",
+      "current_price": 2841.1,
+      "trigger": 2851.69,
+      "target1": 3125.49,
+      "sl": 2636.34,
+      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b92,851.69 with Accumulation structure.",
+      "change_pct": 5.59
+    },
+    {
+      "symbol": "LUMAXIND",
+      "name": "Lumax Industries Ltd",
+      "current_price": 5515.0,
+      "trigger": 5651.28,
+      "target1": 5823.44,
+      "sl": 5292.93,
+      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b95,651.28 with Accumulation structure.",
+      "change_pct": 4.56
     }
   ],
-  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, Anant Raj Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, Balu Forge Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "22 Dec 2026, 08:46 AM",
+  "timestamp": "22 Dec 2026, 09:01 AM",
   "date_tag": "2026-12-22",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25366.05,
-      "change_pct": -0.77,
+      "price": 25405.7,
+      "change_pct": -0.61,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82560.52,
-      "change_pct": -0.86,
+      "price": 82551.98,
+      "change_pct": -0.87,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.52,
-      "change_pct": 0.71,
+      "price": 82.28,
+      "change_pct": 0.41,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.66,
-      "change_pct": 0.38,
+      "price": 92.72,
+      "change_pct": 0.45,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 30,
-    "declines": 165,
+    "advances": 31,
+    "declines": 163,
     "total": 196
   }
 };
