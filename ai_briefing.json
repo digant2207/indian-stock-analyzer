@@ -1,60 +1,60 @@
 {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25200,
-  "nifty_resistance": 25600,
+  "nifty_support": 25150,
+  "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $81.39.",
-    "Universe breadth shows 29 advancing vs 167 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
+    "US Markets closed up 0.66% with Brent Crude hovering around $81.34.",
+    "Universe breadth shows 26 advancing vs 170 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Ltd",
-      "current_price": 2819.3,
+      "current_price": 2822.0,
       "trigger": 2851.69,
-      "target1": 3095.05,
-      "sl": 2620.76,
+      "target1": 3098.74,
+      "sl": 2622.74,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b92,851.69 with Accumulation structure.",
-      "change_pct": 4.78
+      "change_pct": 4.88
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 327.5,
+      "current_price": 328.5,
       "trigger": 332.56,
-      "target1": 361.76,
-      "sl": 302.84,
+      "target1": 363.33,
+      "sl": 303.42,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9332.56 with Accumulation structure.",
-      "change_pct": 0.57
+      "change_pct": 0.88
     },
     {
       "symbol": "SJVN",
       "name": "SJVN Ltd",
-      "current_price": 62.6,
+      "current_price": 60.86,
       "trigger": 58.62,
-      "target1": 71.6,
-      "sl": 56.12,
-      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b958.62 with Accumulation structure.",
-      "change_pct": 17.69
+      "target1": 68.28,
+      "sl": 55.52,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b958.62 with Accumulation structure.",
+      "change_pct": 14.42
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "22 Dec 2026, 06:16 AM",
+  "timestamp": "22 Dec 2026, 06:31 AM",
   "date_tag": "2026-12-22",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25388.45,
-      "change_pct": -0.68,
+      "price": 25368.35,
+      "change_pct": -0.76,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82670.82,
-      "change_pct": -0.73,
+      "price": 82612.58,
+      "change_pct": -0.8,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.39,
-      "change_pct": -0.67,
+      "price": 81.34,
+      "change_pct": -0.73,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 29,
-    "declines": 167,
+    "advances": 26,
+    "declines": 170,
     "total": 196
   }
 }
