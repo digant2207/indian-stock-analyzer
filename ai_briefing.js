@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25250,
   "nifty_resistance": 25650,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $82.72.",
+    "US Markets closed up 0.66% with Brent Crude hovering around $82.75.",
     "Universe breadth shows 47 advancing vs 148 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, Asian Granito India Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "22 Dec 2026, 10:31 AM",
+  "timestamp": "22 Dec 2026, 10:41 AM",
   "date_tag": "2026-12-22",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.72,
-      "change_pct": 0.95,
+      "price": 82.75,
+      "change_pct": 0.99,
       "status": "up"
     },
     "USD/INR": {
