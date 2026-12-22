@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
-  "stance": "BULLISH BIAS",
-  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25100,
-  "nifty_resistance": 25500,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25050,
+  "nifty_resistance": 25450,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $81.52.",
-    "Universe breadth shows 26 advancing vs 170 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
+    "US Markets closed up 0.66% with Brent Crude hovering around $81.68.",
+    "Universe breadth shows 22 advancing vs 174 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,450."
   ],
   "top_setups": [
     {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Ltd",
-      "current_price": 2809.7,
+      "current_price": 2810.7,
       "trigger": 2851.69,
-      "target1": 3082.07,
-      "sl": 2613.59,
+      "target1": 3083.41,
+      "sl": 2614.35,
       "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b92,851.69 with Accumulation structure.",
-      "change_pct": 4.43
+      "change_pct": 4.46
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 327.5,
+      "current_price": 326.65,
       "trigger": 332.56,
-      "target1": 361.76,
-      "sl": 302.84,
+      "target1": 360.43,
+      "sl": 302.33,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9332.56 with Accumulation structure.",
-      "change_pct": 0.57
+      "change_pct": 0.31
     },
     {
       "symbol": "SJVN",
       "name": "SJVN Ltd",
-      "current_price": 61.45,
+      "current_price": 62.09,
       "trigger": 58.62,
-      "target1": 69.4,
-      "sl": 55.73,
+      "target1": 70.62,
+      "sl": 55.94,
       "rationale": "High Technical Score (34.0/100), 0.0% to Buy Trigger \u20b958.62 with Accumulation structure.",
-      "change_pct": 15.53
+      "change_pct": 16.73
     }
   ],
   "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "22 Dec 2026, 07:01 AM",
+  "timestamp": "22 Dec 2026, 07:16 AM",
   "date_tag": "2026-12-22",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25309.75,
-      "change_pct": -0.99,
+      "price": 25254.7,
+      "change_pct": -1.2,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82431.61,
-      "change_pct": -1.02,
+      "price": 82360.79,
+      "change_pct": -1.1,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.52,
-      "change_pct": -0.51,
+      "price": 81.68,
+      "change_pct": -0.32,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.65,
-      "change_pct": 0.38,
+      "price": 92.61,
+      "change_pct": 0.33,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 26,
-    "declines": 170,
+    "advances": 22,
+    "declines": 174,
     "total": 196
   }
 };
