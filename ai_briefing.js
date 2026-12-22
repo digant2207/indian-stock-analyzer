@@ -4,21 +4,11 @@ window.AI_BRIEFING = {
   "nifty_support": 25350,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed up 1.46% with Brent Crude hovering around $81.03.",
-    "Universe breadth shows 53 advancing vs 143 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.66% with Brent Crude hovering around $81.44.",
+    "Universe breadth shows 75 advancing vs 121 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,350 | Resistance cap at 25,750."
   ],
   "top_setups": [
-    {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare",
-      "current_price": 662.8,
-      "trigger": 639.28,
-      "target1": 710.16,
-      "sl": 628.7,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9639.28 with Accumulation structure.",
-      "change_pct": 4.99
-    },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
@@ -38,12 +28,22 @@ window.AI_BRIEFING = {
       "sl": 5544.77,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,707.39 with Accumulation structure.",
       "change_pct": 3.61
+    },
+    {
+      "symbol": "FCL",
+      "name": "Fineotex Chemical Ltd",
+      "current_price": 49.15,
+      "trigger": 49.26,
+      "target1": 53.4,
+      "sl": 46.09,
+      "rationale": "High Technical Score (27.0/100), 0.0% to Buy Trigger \u20b949.26 with Accumulation structure.",
+      "change_pct": 3.15
     }
   ],
   "risk_warning": "Defensive alert on Waaree Energies Ltd, Suzlon Energy Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "21 Dec 2026, 11:46 AM",
-  "date_tag": "2026-12-21",
+  "timestamp": "22 Dec 2026, 03:31 AM",
+  "date_tag": "2026-12-22",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -53,38 +53,38 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83165.62,
-      "change_pct": -0.58,
+      "price": 83277.82,
+      "change_pct": -0.45,
       "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7301.33,
-      "change_pct": 1.46,
+      "price": 7349.16,
+      "change_pct": 0.66,
       "status": "up"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 24888.18,
-      "change_pct": 1.92,
+      "price": 25017.28,
+      "change_pct": 0.52,
       "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.03,
-      "change_pct": -0.27,
-      "status": "down"
+      "price": 81.44,
+      "change_pct": 0.23,
+      "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.36,
-      "change_pct": 0.07,
+      "price": 92.42,
+      "change_pct": 0.13,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 53,
-    "declines": 143,
+    "advances": 75,
+    "declines": 121,
     "total": 196
   }
 };
