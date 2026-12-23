@@ -1,61 +1,61 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25250,
-  "nifty_resistance": 25650,
+  "stance": "BULLISH BIAS",
+  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
+  "nifty_support": 25300,
+  "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $81.82.",
-    "Universe breadth shows 100 advancing vs 94 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
+    "US Markets closed down 100.00% with Brent Crude hovering around $81.63.",
+    "Universe breadth shows 115 advancing vs 78 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,750."
   ],
   "top_setups": [
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 5620.0,
+      "current_price": 5676.5,
       "trigger": 5651.28,
-      "target1": 5998.12,
-      "sl": 5347.75,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b95,651.28 with Accumulation structure.",
-      "change_pct": 1.58
+      "target1": 6090.27,
+      "sl": 5378.58,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b95,651.28 with Accumulation structure.",
+      "change_pct": 2.6
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 752.5,
+      "current_price": 748.9,
       "trigger": 764.53,
-      "target1": 808.95,
-      "sl": 711.86,
+      "target1": 803.62,
+      "sl": 709.5,
       "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
-      "change_pct": 2.11
+      "change_pct": 1.62
     },
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2582.8,
+      "current_price": 2584.0,
       "trigger": 2637.16,
-      "target1": 2769.32,
-      "sl": 2448.51,
+      "target1": 2771.33,
+      "sl": 2449.12,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,637.16 with Accumulation structure.",
-      "change_pct": 4.53
+      "change_pct": 4.58
     }
   ],
-  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, Genus Power Infrastructures Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 10:01 AM",
+  "timestamp": "23 Dec 2026, 10:16 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25459.6,
-      "change_pct": -0.4,
+      "price": 25526.0,
+      "change_pct": -0.14,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82831.56,
-      "change_pct": -0.54,
-      "status": "down"
+      "price": 83332.36,
+      "change_pct": 0.07,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.82,
-      "change_pct": -2.99,
+      "price": 81.63,
+      "change_pct": -3.21,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.83,
-      "change_pct": 0.5,
+      "price": 92.85,
+      "change_pct": 0.51,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 100,
-    "declines": 94,
+    "advances": 115,
+    "declines": 78,
     "total": 196
   }
 }
