@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
-  "stance": "BULLISH BIAS",
-  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25300,
-  "nifty_resistance": 25700,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25250,
+  "nifty_resistance": 25650,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $82.45.",
-    "Universe breadth shows 117 advancing vs 79 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,700."
+    "US Markets closed down 100.00% with Brent Crude hovering around $82.28.",
+    "Universe breadth shows 107 advancing vs 88 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
   ],
   "top_setups": [
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 5636.0,
+      "current_price": 5622.5,
       "trigger": 5651.28,
-      "target1": 6023.77,
-      "sl": 5356.8,
+      "target1": 6002.11,
+      "sl": 5349.18,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b95,651.28 with Accumulation structure.",
-      "change_pct": 1.87
+      "change_pct": 1.63
     },
     {
       "symbol": "IGARASHI",
       "name": "Igarashi Motors India Ltd",
-      "current_price": 371.0,
+      "current_price": 363.0,
       "trigger": 355.71,
-      "target1": 412.79,
-      "sl": 340.91,
+      "target1": 397.66,
+      "sl": 338.04,
       "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9355.71 with Accumulation structure.",
-      "change_pct": 15.27
+      "change_pct": 12.79
     },
     {
       "symbol": "OLECTRA",
       "name": "Olectra Greentech Ltd",
-      "current_price": 1052.05,
+      "current_price": 1051.0,
       "trigger": 1048.09,
-      "target1": 1200.97,
-      "sl": 944.83,
+      "target1": 1199.45,
+      "sl": 944.12,
       "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b91,048.09 with Accumulation structure.",
-      "change_pct": 17.32
+      "change_pct": 17.21
     }
   ],
   "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 09:01 AM",
+  "timestamp": "23 Dec 2026, 09:16 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25496.75,
-      "change_pct": -0.26,
+      "price": 25469.1,
+      "change_pct": -0.37,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82885.27,
-      "change_pct": -0.47,
+      "price": 83029.37,
+      "change_pct": -0.3,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.45,
-      "change_pct": -2.24,
+      "price": 82.28,
+      "change_pct": -2.44,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
       "price": 92.86,
-      "change_pct": 0.53,
+      "change_pct": 0.52,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 117,
-    "declines": 79,
+    "advances": 107,
+    "declines": 88,
     "total": 196
   }
 };
