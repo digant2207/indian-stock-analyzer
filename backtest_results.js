@@ -200,7 +200,7 @@ window.backtestData = {
       "symbol": "CANBK.NS",
       "total_trades": 3,
       "win_rate": 0.0,
-      "avg_return": -5.36,
+      "avg_return": -5.33,
       "total_wins": 0,
       "total_losses": 3
     }
