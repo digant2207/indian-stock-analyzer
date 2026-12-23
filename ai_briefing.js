@@ -1,33 +1,23 @@
 window.AI_BRIEFING = {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25250,
-  "nifty_resistance": 25650,
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "nifty_support": 25200,
+  "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $83.87.",
-    "Universe breadth shows 99 advancing vs 95 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
+    "US Markets closed up 0.66% with Brent Crude hovering around $83.92.",
+    "Universe breadth shows 82 advancing vs 114 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
   "top_setups": [
     {
       "symbol": "SJVN",
       "name": "SJVN Ltd",
-      "current_price": 67.11,
+      "current_price": 66.3,
       "trigger": 64.14,
-      "target1": 82.99,
-      "sl": 55.68,
+      "target1": 81.58,
+      "sl": 55.3,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b964.14 with Accumulation structure.",
-      "change_pct": 5.16
-    },
-    {
-      "symbol": "NATCOPHARM",
-      "name": "Natco Pharma Ltd",
-      "current_price": 892.35,
-      "trigger": 902.75,
-      "target1": 989.28,
-      "sl": 822.56,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9902.75 with Accumulation structure.",
-      "change_pct": 4.52
+      "change_pct": 3.89
     },
     {
       "symbol": "UNIVPHOTO",
@@ -38,23 +28,33 @@ window.AI_BRIEFING = {
       "sl": 530.48,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9641.58 with Accumulation structure.",
       "change_pct": 3.3
+    },
+    {
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare",
+      "current_price": 669.85,
+      "trigger": 672.74,
+      "target1": 733.29,
+      "sl": 624.18,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9672.74 with Accumulation structure.",
+      "change_pct": 1.06
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 04:16 AM",
+  "timestamp": "23 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25467.55,
-      "change_pct": -0.37,
+      "price": 25414.9,
+      "change_pct": -0.58,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82707.17,
-      "change_pct": -0.69,
+      "price": 82851.93,
+      "change_pct": -0.51,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.87,
-      "change_pct": 2.36,
+      "price": 83.92,
+      "change_pct": 2.42,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
       "price": 92.96,
-      "change_pct": 0.64,
+      "change_pct": 0.63,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 99,
-    "declines": 95,
+    "advances": 82,
+    "declines": 114,
     "total": 196
   }
 };
