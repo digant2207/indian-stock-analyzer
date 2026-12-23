@@ -2,7 +2,7 @@ window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
   "overall_win_rate": 24.1,
-  "overall_avg_return_per_trade": -2.66,
+  "overall_avg_return_per_trade": -2.63,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -126,11 +126,11 @@ window.backtestData = {
     },
     {
       "symbol": "BALUFORGE.NS",
-      "total_trades": 13,
-      "win_rate": 23.1,
-      "avg_return": -4.92,
+      "total_trades": 14,
+      "win_rate": 21.4,
+      "avg_return": -4.96,
       "total_wins": 3,
-      "total_losses": 10
+      "total_losses": 11
     },
     {
       "symbol": "BANDHANBNK.NS",
@@ -198,11 +198,11 @@ window.backtestData = {
     },
     {
       "symbol": "CANBK.NS",
-      "total_trades": 2,
+      "total_trades": 3,
       "win_rate": 0.0,
-      "avg_return": -6.2,
+      "avg_return": -5.39,
       "total_wins": 0,
-      "total_losses": 2
+      "total_losses": 3
     }
   ]
 };
