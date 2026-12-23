@@ -4,30 +4,30 @@
   "nifty_support": 25150,
   "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $83.69.",
-    "Universe breadth shows 82 advancing vs 113 declining stocks across 196 scanned equities.",
+    "US Markets closed down 100.00% with Brent Crude hovering around $83.75.",
+    "Universe breadth shows 76 advancing vs 118 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2596.2,
+      "current_price": 2599.0,
       "trigger": 2637.16,
-      "target1": 2829.82,
-      "sl": 2427.99,
+      "target1": 2834.19,
+      "sl": 2429.67,
       "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,637.16 with Accumulation structure.",
-      "change_pct": 8.35
+      "change_pct": 8.46
     },
     {
       "symbol": "SJVN",
       "name": "SJVN Ltd",
-      "current_price": 67.13,
+      "current_price": 66.77,
       "trigger": 64.14,
-      "target1": 83.02,
-      "sl": 55.69,
+      "target1": 82.4,
+      "sl": 55.52,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b964.14 with Accumulation structure.",
-      "change_pct": 5.19
+      "change_pct": 4.62
     },
     {
       "symbol": "UNIVPHOTO",
@@ -40,21 +40,21 @@
       "change_pct": 1.91
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on PNB Gilts Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 05:31 AM",
+  "timestamp": "23 Dec 2026, 05:46 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25362.95,
-      "change_pct": -0.78,
+      "price": 25353.15,
+      "change_pct": -0.82,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82481.97,
-      "change_pct": -0.96,
+      "price": 82533.26,
+      "change_pct": -0.89,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.69,
-      "change_pct": -0.77,
+      "price": 83.75,
+      "change_pct": -0.7,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.87,
-      "change_pct": 0.54,
+      "price": 92.85,
+      "change_pct": 0.51,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 82,
-    "declines": 113,
+    "advances": 76,
+    "declines": 118,
     "total": 196
   }
 }
