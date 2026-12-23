@@ -4,20 +4,30 @@
   "nifty_support": 25200,
   "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed down 0.42% with Brent Crude hovering around $83.89.",
-    "Universe breadth shows 54 advancing vs 139 declining stocks across 196 scanned equities.",
+    "US Markets closed down 0.42% with Brent Crude hovering around $83.85.",
+    "Universe breadth shows 81 advancing vs 114 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
   "top_setups": [
     {
-      "symbol": "JPOLYINVST",
-      "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1050.95,
-      "trigger": 1076.15,
-      "target1": 1232.96,
-      "sl": 919.9,
-      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b91,076.15 with Accumulation structure.",
-      "change_pct": 0.51
+      "symbol": "BBL",
+      "name": "Bharat Bijlee Ltd",
+      "current_price": 2705.5,
+      "trigger": 2637.16,
+      "target1": 3012.17,
+      "sl": 2484.7,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b92,637.16 with Accumulation structure.",
+      "change_pct": 12.91
+    },
+    {
+      "symbol": "SJVN",
+      "name": "SJVN Ltd",
+      "current_price": 65.85,
+      "trigger": 64.14,
+      "target1": 80.81,
+      "sl": 55.08,
+      "rationale": "High Technical Score (36.0/100), 0.0% to Buy Trigger \u20b964.14 with Accumulation structure.",
+      "change_pct": 3.18
     },
     {
       "symbol": "UNIVPHOTO",
@@ -28,33 +38,23 @@
       "sl": 530.48,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9641.58 with Accumulation structure.",
       "change_pct": 3.3
-    },
-    {
-      "symbol": "SHAILY",
-      "name": "Shaily Engineering Plastics Ltd",
-      "current_price": 3827.5,
-      "trigger": 3890.06,
-      "target1": 4379.77,
-      "sl": 3429.87,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b93,890.06 with Accumulation structure.",
-      "change_pct": -0.62
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Edelweiss Financial Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 03:46 AM",
+  "timestamp": "23 Dec 2026, 04:01 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25396.55,
-      "change_pct": -0.65,
+      "price": 25416.35,
+      "change_pct": -0.57,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 83277.82,
-      "change_pct": -0.45,
+      "price": 82582.59,
+      "change_pct": -0.83,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.89,
-      "change_pct": 2.38,
+      "price": 83.85,
+      "change_pct": 2.33,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.98,
-      "change_pct": 0.66,
+      "price": 92.93,
+      "change_pct": 0.6,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 54,
-    "declines": 139,
+    "advances": 81,
+    "declines": 114,
     "total": 196
   }
 }
