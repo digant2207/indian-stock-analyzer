@@ -4,7 +4,7 @@
   "nifty_support": 25300,
   "nifty_resistance": 25750,
   "executive_bullets": [
-    "US Markets closed down 100.00% with Brent Crude hovering around $81.62.",
+    "US Markets closed down 100.00% with Brent Crude hovering around $81.67.",
     "Universe breadth shows 115 advancing vs 78 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,750."
   ],
@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, Genus Power Infrastructures Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 10:46 AM",
+  "timestamp": "23 Dec 2026, 11:01 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.62,
-      "change_pct": -3.23,
+      "price": 81.67,
+      "change_pct": -3.17,
       "status": "down"
     },
     "USD/INR": {
