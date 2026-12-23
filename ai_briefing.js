@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25200,
-  "nifty_resistance": 25600,
+  "nifty_support": 25150,
+  "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $83.92.",
-    "Universe breadth shows 82 advancing vs 114 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
+    "US Markets closed up 0.66% with Brent Crude hovering around $83.83.",
+    "Universe breadth shows 76 advancing vs 119 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
+      "symbol": "BBL",
+      "name": "Bharat Bijlee Ltd",
+      "current_price": 2629.0,
+      "trigger": 2637.16,
+      "target1": 2882.15,
+      "sl": 2446.74,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,637.16 with Accumulation structure.",
+      "change_pct": 9.72
+    },
+    {
       "symbol": "SJVN",
       "name": "SJVN Ltd",
-      "current_price": 66.3,
+      "current_price": 66.97,
       "trigger": 64.14,
-      "target1": 81.58,
-      "sl": 55.3,
+      "target1": 82.74,
+      "sl": 55.61,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b964.14 with Accumulation structure.",
-      "change_pct": 3.89
+      "change_pct": 4.94
     },
     {
       "symbol": "UNIVPHOTO",
       "name": "Universus Photo Imagings Ltd",
-      "current_price": 650.8,
-      "trigger": 641.58,
-      "target1": 817.91,
-      "sl": 530.48,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9641.58 with Accumulation structure.",
-      "change_pct": 3.3
-    },
-    {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare",
-      "current_price": 669.85,
-      "trigger": 672.74,
-      "target1": 733.29,
-      "sl": 624.18,
-      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b9672.74 with Accumulation structure.",
-      "change_pct": 1.06
+      "current_price": 663.2,
+      "trigger": 654.05,
+      "target1": 846.5,
+      "sl": 531.22,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9654.05 with Accumulation structure.",
+      "change_pct": 1.91
     }
   ],
   "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 04:31 AM",
+  "timestamp": "23 Dec 2026, 04:46 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25414.9,
-      "change_pct": -0.58,
+      "price": 25370.2,
+      "change_pct": -0.75,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82851.93,
-      "change_pct": -0.51,
+      "price": 82689.71,
+      "change_pct": -0.71,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 83.92,
-      "change_pct": 2.42,
+      "price": 83.83,
+      "change_pct": 2.31,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.96,
-      "change_pct": 0.63,
+      "price": 92.97,
+      "change_pct": 0.64,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 82,
-    "declines": 114,
+    "advances": 76,
+    "declines": 119,
     "total": 196
   }
 };
