@@ -56,7 +56,7 @@ window.backtestData = {
       "symbol": "ANTHEM.NS",
       "total_trades": 18,
       "win_rate": 33.3,
-      "avg_return": 0.3,
+      "avg_return": 0.31,
       "total_wins": 6,
       "total_losses": 12
     },
@@ -200,7 +200,7 @@ window.backtestData = {
       "symbol": "CANBK.NS",
       "total_trades": 3,
       "win_rate": 0.0,
-      "avg_return": -5.34,
+      "avg_return": -5.36,
       "total_wins": 0,
       "total_losses": 3
     }
