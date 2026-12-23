@@ -4,57 +4,57 @@
   "nifty_support": 25250,
   "nifty_resistance": 25650,
   "executive_bullets": [
-    "US Markets closed up 0.66% with Brent Crude hovering around $82.98.",
-    "Universe breadth shows 87 advancing vs 108 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.66% with Brent Crude hovering around $82.97.",
+    "Universe breadth shows 109 advancing vs 86 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
   ],
   "top_setups": [
     {
-      "symbol": "LUMAXIND",
-      "name": "Lumax Industries Ltd",
-      "current_price": 5629.0,
-      "trigger": 5651.28,
-      "target1": 5998.64,
-      "sl": 5362.86,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b95,651.28 with Accumulation structure.",
-      "change_pct": 6.72
-    },
-    {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2590.0,
+      "current_price": 2581.5,
       "trigger": 2637.16,
-      "target1": 2820.24,
-      "sl": 2424.23,
-      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b92,637.16 with Accumulation structure.",
-      "change_pct": 8.09
+      "target1": 2767.15,
+      "sl": 2447.83,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b92,637.16 with Accumulation structure.",
+      "change_pct": 4.48
     },
     {
-      "symbol": "SJVN",
-      "name": "SJVN Ltd",
-      "current_price": 67.3,
-      "trigger": 64.14,
-      "target1": 83.32,
-      "sl": 55.77,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b964.14 with Accumulation structure.",
-      "change_pct": 5.45
+      "symbol": "LUMAXIND",
+      "name": "Lumax Industries Ltd",
+      "current_price": 5615.5,
+      "trigger": 5651.28,
+      "target1": 5990.98,
+      "sl": 5345.15,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b95,651.28 with Accumulation structure.",
+      "change_pct": 1.5
+    },
+    {
+      "symbol": "OLECTRA",
+      "name": "Olectra Greentech Ltd",
+      "current_price": 1050.05,
+      "trigger": 1048.09,
+      "target1": 1198.08,
+      "sl": 943.47,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b91,048.09 with Accumulation structure.",
+      "change_pct": 17.1
     }
   ],
   "risk_warning": "Defensive alert on Arihant Capital Markets Ltd, L&T Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "23 Dec 2026, 08:31 AM",
+  "timestamp": "23 Dec 2026, 08:46 AM",
   "date_tag": "2026-12-23",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25432.2,
-      "change_pct": -0.51,
+      "price": 25463.4,
+      "change_pct": -0.39,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82767.87,
-      "change_pct": -0.61,
+      "price": 82783.61,
+      "change_pct": -0.59,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 82.98,
-      "change_pct": -1.61,
+      "price": 82.97,
+      "change_pct": -1.62,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 87,
-    "declines": 108,
+    "advances": 109,
+    "declines": 86,
     "total": 196
   }
 }
