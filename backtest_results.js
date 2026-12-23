@@ -2,7 +2,7 @@ window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
   "overall_win_rate": 24.1,
-  "overall_avg_return_per_trade": -2.62,
+  "overall_avg_return_per_trade": -2.63,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -200,7 +200,7 @@ window.backtestData = {
       "symbol": "CANBK.NS",
       "total_trades": 3,
       "win_rate": 0.0,
-      "avg_return": -5.26,
+      "avg_return": -5.35,
       "total_wins": 0,
       "total_losses": 3
     }
