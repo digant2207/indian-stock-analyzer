@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $81.01.",
-    "Universe breadth shows 63 advancing vs 131 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.82% with Brent Crude hovering around $80.93.",
+    "Universe breadth shows 63 advancing vs 132 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "AEROFLEX",
       "name": "Aeroflex Industries Ltd",
-      "current_price": 529.75,
+      "current_price": 533.6,
       "trigger": 534.07,
-      "target1": 603.08,
-      "sl": 476.95,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9534.07 with Accumulation structure.",
-      "change_pct": 5.51
+      "target1": 609.28,
+      "sl": 479.11,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9534.07 with Accumulation structure.",
+      "change_pct": 6.27
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 336.95,
+      "current_price": 336.75,
       "trigger": 335.12,
-      "target1": 381.63,
-      "sl": 304.78,
+      "target1": 381.32,
+      "sl": 304.66,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9335.12 with Accumulation structure.",
-      "change_pct": 3.77
+      "change_pct": 3.71
     },
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2835.0,
+      "current_price": 2823.9,
       "trigger": 2728.35,
-      "target1": 3241.41,
-      "sl": 2542.38,
+      "target1": 3220.57,
+      "sl": 2538.3,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
-      "change_pct": 9.71
+      "change_pct": 9.28
     }
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 09:06 AM",
+  "timestamp": "24 Dec 2026, 09:16 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25279.1,
+      "price": 25278.85,
       "change_pct": -0.97,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82258.84,
-      "change_pct": -0.85,
+      "price": 82187.32,
+      "change_pct": -0.94,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.01,
-      "change_pct": -0.34,
+      "price": 80.93,
+      "change_pct": -0.44,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.95,
-      "change_pct": 0.22,
+      "price": 92.97,
+      "change_pct": 0.24,
       "status": "up"
     }
   },
   "market_breadth": {
     "advances": 63,
-    "declines": 131,
+    "declines": 132,
     "total": 196
   }
 };
