@@ -152,7 +152,7 @@ window.backtestData = {
       "symbol": "BEL.NS",
       "total_trades": 6,
       "win_rate": 33.3,
-      "avg_return": -2.16,
+      "avg_return": -2.12,
       "total_wins": 2,
       "total_losses": 4
     },
@@ -192,7 +192,7 @@ window.backtestData = {
       "symbol": "CAMS.NS",
       "total_trades": 10,
       "win_rate": 40.0,
-      "avg_return": -1.64,
+      "avg_return": -1.63,
       "total_wins": 4,
       "total_losses": 6
     },
