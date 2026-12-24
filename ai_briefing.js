@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25150,
   "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $80.82.",
-    "Universe breadth shows 82 advancing vs 112 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.82% with Brent Crude hovering around $80.85.",
+    "Universe breadth shows 73 advancing vs 123 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2830.0,
+      "current_price": 2846.9,
       "trigger": 2728.35,
-      "target1": 3232.02,
-      "sl": 2540.55,
+      "target1": 3263.81,
+      "sl": 2546.73,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
-      "change_pct": 9.52
-    },
-    {
-      "symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd",
-      "current_price": 324.15,
-      "trigger": 326.6,
-      "target1": 341.27,
-      "sl": 311.83,
-      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9326.60 with Accumulation structure.",
-      "change_pct": 1.3
+      "change_pct": 10.17
     },
     {
       "symbol": "GMDCLTD",
       "name": "Gujarat Mineral Development Corpn Ltd",
-      "current_price": 470.25,
+      "current_price": 477.55,
       "trigger": 480.71,
-      "target1": 516.85,
-      "sl": 436.7,
+      "target1": 529.58,
+      "sl": 440.09,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9480.71 with Accumulation structure.",
-      "change_pct": 9.41
+      "change_pct": 11.11
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "current_price": 323.9,
+      "trigger": 326.6,
+      "target1": 340.84,
+      "sl": 311.7,
+      "rationale": "High Technical Score (25.0/100), 0.0% to Buy Trigger \u20b9326.60 with Accumulation structure.",
+      "change_pct": 1.22
     }
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 04:46 AM",
+  "timestamp": "24 Dec 2026, 05:01 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25331.25,
-      "change_pct": -0.76,
+      "price": 25330.4,
+      "change_pct": -0.77,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82521.72,
-      "change_pct": -0.53,
+      "price": 82378.48,
+      "change_pct": -0.71,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.82,
-      "change_pct": -4.17,
+      "price": 80.85,
+      "change_pct": -4.14,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.83,
-      "change_pct": 0.09,
+      "price": 92.86,
+      "change_pct": 0.12,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 82,
-    "declines": 112,
+    "advances": 73,
+    "declines": 123,
     "total": 196
   }
 };
