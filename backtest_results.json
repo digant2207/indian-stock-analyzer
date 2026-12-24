@@ -152,7 +152,7 @@
       "symbol": "BEL.NS",
       "total_trades": 6,
       "win_rate": 33.3,
-      "avg_return": -2.36,
+      "avg_return": -2.37,
       "total_wins": 2,
       "total_losses": 4
     },
@@ -192,7 +192,7 @@
       "symbol": "CAMS.NS",
       "total_trades": 10,
       "win_rate": 40.0,
-      "avg_return": -1.69,
+      "avg_return": -1.68,
       "total_wins": 4,
       "total_losses": 6
     },
