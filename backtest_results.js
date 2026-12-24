@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 26.9,
-  "overall_avg_return_per_trade": -1.69,
+  "overall_win_rate": 27.7,
+  "overall_avg_return_per_trade": -1.62,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -126,11 +126,11 @@ window.backtestData = {
     },
     {
       "symbol": "BALUFORGE.NS",
-      "total_trades": 14,
-      "win_rate": 21.4,
-      "avg_return": -4.96,
+      "total_trades": 15,
+      "win_rate": 20.0,
+      "avg_return": -5.04,
       "total_wins": 3,
-      "total_losses": 11
+      "total_losses": 12
     },
     {
       "symbol": "BANDHANBNK.NS",
@@ -150,10 +150,10 @@ window.backtestData = {
     },
     {
       "symbol": "BEL.NS",
-      "total_trades": 5,
-      "win_rate": 20.0,
-      "avg_return": -3.61,
-      "total_wins": 1,
+      "total_trades": 6,
+      "win_rate": 33.3,
+      "avg_return": -1.95,
+      "total_wins": 2,
       "total_losses": 4
     },
     {
@@ -190,19 +190,19 @@ window.backtestData = {
     },
     {
       "symbol": "CAMS.NS",
-      "total_trades": 9,
-      "win_rate": 33.3,
-      "avg_return": -1.92,
-      "total_wins": 3,
+      "total_trades": 10,
+      "win_rate": 40.0,
+      "avg_return": -1.66,
+      "total_wins": 4,
       "total_losses": 6
     },
     {
       "symbol": "CANBK.NS",
-      "total_trades": 3,
+      "total_trades": 4,
       "win_rate": 0.0,
       "avg_return": -5.2,
       "total_wins": 0,
-      "total_losses": 3
+      "total_losses": 4
     }
   ]
 };
