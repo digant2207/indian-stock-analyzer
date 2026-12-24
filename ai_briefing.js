@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $81.19.",
+    "US Markets closed up 0.82% with Brent Crude hovering around $81.09.",
     "Universe breadth shows 60 advancing vs 135 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 10:46 AM",
+  "timestamp": "24 Dec 2026, 10:51 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82179.2,
-      "change_pct": -0.95,
+      "price": 82141.19,
+      "change_pct": -0.99,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.19,
-      "change_pct": -0.12,
+      "price": 81.09,
+      "change_pct": -0.25,
       "status": "down"
     },
     "USD/INR": {
