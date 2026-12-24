@@ -4,56 +4,56 @@
   "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $80.82.",
-    "Universe breadth shows 76 advancing vs 119 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.82% with Brent Crude hovering around $80.84.",
+    "Universe breadth shows 70 advancing vs 125 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "AEROFLEX",
       "name": "Aeroflex Industries Ltd",
-      "current_price": 541.85,
+      "current_price": 541.3,
       "trigger": 534.07,
-      "target1": 622.92,
-      "sl": 483.48,
+      "target1": 622.0,
+      "sl": 483.2,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9534.07 with Accumulation structure.",
-      "change_pct": 7.92
+      "change_pct": 7.81
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 337.15,
+      "current_price": 335.75,
       "trigger": 335.12,
-      "target1": 381.95,
-      "sl": 304.9,
+      "target1": 379.77,
+      "sl": 304.06,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9335.12 with Accumulation structure.",
-      "change_pct": 3.83
+      "change_pct": 3.4
     },
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2770.0,
+      "current_price": 2801.0,
       "trigger": 2728.35,
-      "target1": 3120.18,
-      "sl": 2517.87,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
-      "change_pct": 7.2
+      "target1": 3177.74,
+      "sl": 2529.75,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
+      "change_pct": 8.4
     }
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 07:46 AM",
+  "timestamp": "24 Dec 2026, 08:01 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25312.65,
-      "change_pct": -0.84,
+      "price": 25283.2,
+      "change_pct": -0.95,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82328.32,
+      "price": 82326.42,
       "change_pct": -0.77,
       "status": "down"
     },
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.82,
-      "change_pct": -0.58,
+      "price": 80.84,
+      "change_pct": -0.55,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.85,
-      "change_pct": 0.11,
+      "price": 92.93,
+      "change_pct": 0.19,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 76,
-    "declines": 119,
+    "advances": 70,
+    "declines": 125,
     "total": 196
   }
 }
