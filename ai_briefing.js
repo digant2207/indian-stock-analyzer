@@ -1,23 +1,23 @@
 window.AI_BRIEFING = {
   "stance": "BULLISH BIAS",
   "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25200,
-  "nifty_resistance": 25600,
+  "nifty_support": 25150,
+  "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $80.93.",
-    "Universe breadth shows 78 advancing vs 115 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
+    "US Markets closed up 0.82% with Brent Crude hovering around $80.94.",
+    "Universe breadth shows 69 advancing vs 124 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
-      "symbol": "AEROFLEX",
-      "name": "Aeroflex Industries Ltd",
-      "current_price": 524.0,
-      "trigger": 534.07,
-      "target1": 594.03,
-      "sl": 473.58,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9534.07 with Accumulation structure.",
-      "change_pct": 4.36
+      "symbol": "BBL",
+      "name": "Bharat Bijlee Ltd",
+      "current_price": 2763.9,
+      "trigger": 2728.35,
+      "target1": 3108.91,
+      "sl": 2515.49,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
+      "change_pct": 6.96
     },
     {
       "symbol": "UNIVPHOTO",
@@ -32,29 +32,29 @@ window.AI_BRIEFING = {
     {
       "symbol": "BSE",
       "name": "BSE Ltd",
-      "current_price": 4301.3,
+      "current_price": 4299.0,
       "trigger": 4395.67,
-      "target1": 4758.41,
-      "sl": 3972.18,
+      "target1": 4755.33,
+      "sl": 3970.44,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b94,395.67 with Accumulation structure.",
-      "change_pct": -0.25
+      "change_pct": -0.3
     }
   ],
-  "risk_warning": "Defensive alert on PNB Gilts Ltd, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 04:16 AM",
+  "timestamp": "24 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25394.3,
-      "change_pct": -0.52,
+      "price": 25366.5,
+      "change_pct": -0.62,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82810.76,
-      "change_pct": -0.19,
+      "price": 82593.13,
+      "change_pct": -0.45,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.93,
-      "change_pct": -4.04,
+      "price": 80.94,
+      "change_pct": -4.03,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.78,
-      "change_pct": 0.03,
+      "price": 92.83,
+      "change_pct": 0.09,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 78,
-    "declines": 115,
+    "advances": 69,
+    "declines": 124,
     "total": 196
   }
 };
