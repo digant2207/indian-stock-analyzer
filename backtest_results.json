@@ -1,8 +1,8 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 24.2,
-  "overall_avg_return_per_trade": -2.6,
+  "overall_win_rate": 26.9,
+  "overall_avg_return_per_trade": -1.69,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -61,11 +61,11 @@
       "total_losses": 12
     },
     {
-      "symbol": "ARIHANTCAP.NS",
-      "total_trades": 15,
-      "win_rate": 26.7,
-      "avg_return": -0.15,
-      "total_wins": 4,
+      "symbol": "AHCL.NS",
+      "total_trades": 21,
+      "win_rate": 47.6,
+      "avg_return": 9.58,
+      "total_wins": 10,
       "total_losses": 11
     },
     {
@@ -77,12 +77,12 @@
       "total_losses": 9
     },
     {
-      "symbol": "ATGL.NS",
-      "total_trades": 6,
-      "win_rate": 0.0,
-      "avg_return": -6.0,
-      "total_wins": 0,
-      "total_losses": 6
+      "symbol": "IOLCP.NS",
+      "total_trades": 21,
+      "win_rate": 47.6,
+      "avg_return": 6.93,
+      "total_wins": 10,
+      "total_losses": 11
     },
     {
       "symbol": "AWL.NS",
