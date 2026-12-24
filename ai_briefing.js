@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25150,
   "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $80.94.",
-    "Universe breadth shows 69 advancing vs 124 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.82% with Brent Crude hovering around $80.82.",
+    "Universe breadth shows 82 advancing vs 112 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Ltd",
-      "current_price": 2763.9,
+      "current_price": 2830.0,
       "trigger": 2728.35,
-      "target1": 3108.91,
-      "sl": 2515.49,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
-      "change_pct": 6.96
+      "target1": 3232.02,
+      "sl": 2540.55,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
+      "change_pct": 9.52
     },
     {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 650.2,
-      "trigger": 654.05,
-      "target1": 827.35,
-      "sl": 522.65,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9654.05 with Accumulation structure.",
-      "change_pct": -0.09
+      "symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "current_price": 324.15,
+      "trigger": 326.6,
+      "target1": 341.27,
+      "sl": 311.83,
+      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b9326.60 with Accumulation structure.",
+      "change_pct": 1.3
     },
     {
-      "symbol": "BSE",
-      "name": "BSE Ltd",
-      "current_price": 4299.0,
-      "trigger": 4395.67,
-      "target1": 4755.33,
-      "sl": 3970.44,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b94,395.67 with Accumulation structure.",
-      "change_pct": -0.3
+      "symbol": "GMDCLTD",
+      "name": "Gujarat Mineral Development Corpn Ltd",
+      "current_price": 470.25,
+      "trigger": 480.71,
+      "target1": 516.85,
+      "sl": 436.7,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9480.71 with Accumulation structure.",
+      "change_pct": 9.41
     }
   ],
-  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Sagility Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 04:31 AM",
+  "timestamp": "24 Dec 2026, 04:46 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25366.5,
-      "change_pct": -0.62,
+      "price": 25331.25,
+      "change_pct": -0.76,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82593.13,
-      "change_pct": -0.45,
+      "price": 82521.72,
+      "change_pct": -0.53,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.94,
-      "change_pct": -4.03,
+      "price": 80.82,
+      "change_pct": -4.17,
       "status": "down"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 69,
-    "declines": 124,
+    "advances": 82,
+    "declines": 112,
     "total": 196
   }
 };
