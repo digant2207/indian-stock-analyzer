@@ -4,57 +4,57 @@
   "nifty_support": 25150,
   "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.82% with Brent Crude hovering around $80.77.",
-    "Universe breadth shows 88 advancing vs 108 declining stocks across 196 scanned equities.",
+    "US Markets closed up 0.82% with Brent Crude hovering around $80.55.",
+    "Universe breadth shows 82 advancing vs 113 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "AEROFLEX",
       "name": "Aeroflex Industries Ltd",
-      "current_price": 546.6,
+      "current_price": 547.4,
       "trigger": 534.07,
-      "target1": 630.96,
-      "sl": 485.86,
+      "target1": 632.33,
+      "sl": 486.25,
       "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9534.07 with Accumulation structure.",
-      "change_pct": 8.86
-    },
-    {
-      "symbol": "BBL",
-      "name": "Bharat Bijlee Ltd",
-      "current_price": 2790.3,
-      "trigger": 2728.35,
-      "target1": 3157.81,
-      "sl": 2525.69,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
-      "change_pct": 7.98
+      "change_pct": 9.02
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 341.55,
+      "current_price": 338.8,
       "trigger": 335.12,
-      "target1": 388.95,
-      "sl": 307.42,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9335.12 with Accumulation structure.",
-      "change_pct": 5.19
+      "target1": 384.55,
+      "sl": 305.86,
+      "rationale": "High Technical Score (47.0/100), 0.0% to Buy Trigger \u20b9335.12 with Accumulation structure.",
+      "change_pct": 4.34
+    },
+    {
+      "symbol": "BBL",
+      "name": "Bharat Bijlee Ltd",
+      "current_price": 2794.9,
+      "trigger": 2728.35,
+      "target1": 3166.37,
+      "sl": 2527.44,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
+      "change_pct": 8.16
     }
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "24 Dec 2026, 06:01 AM",
+  "timestamp": "24 Dec 2026, 06:16 AM",
   "date_tag": "2026-12-24",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25339.95,
-      "change_pct": -0.73,
+      "price": 25330.65,
+      "change_pct": -0.77,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82397.64,
-      "change_pct": -0.68,
+      "price": 82373.34,
+      "change_pct": -0.71,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.77,
-      "change_pct": -0.64,
+      "price": 80.55,
+      "change_pct": -0.91,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.85,
-      "change_pct": 0.11,
+      "price": 92.82,
+      "change_pct": 0.07,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 88,
-    "declines": 108,
+    "advances": 82,
+    "declines": 113,
     "total": 196
   }
 }
