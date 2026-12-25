@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "25 Dec 2026, 11:01 AM",
+  "timestamp": "25 Dec 2026, 11:16 AM",
   "date_tag": "2026-12-25",
   "global_cues": {
     "Nifty 50": {
