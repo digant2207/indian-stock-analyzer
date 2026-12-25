@@ -5,7 +5,7 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed up 0.71% with Brent Crude hovering around $80.93.",
-    "Universe breadth shows 78 advancing vs 118 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 60 advancing vs 135 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
@@ -40,9 +40,9 @@ window.AI_BRIEFING = {
       "change_pct": 2.76
     }
   ],
-  "risk_warning": "Defensive alert on Sagility Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Sagility Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "25 Dec 2026, 08:31 AM",
+  "timestamp": "25 Dec 2026, 08:46 AM",
   "date_tag": "2026-12-25",
   "global_cues": {
     "Nifty 50": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 78,
-    "declines": 118,
+    "advances": 60,
+    "declines": 135,
     "total": 196
   }
 };
