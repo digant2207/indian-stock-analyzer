@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "25 Dec 2026, 07:16 AM",
+  "timestamp": "25 Dec 2026, 07:31 AM",
   "date_tag": "2026-12-25",
   "global_cues": {
     "Nifty 50": {
