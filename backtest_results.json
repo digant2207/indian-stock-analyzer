@@ -1,8 +1,8 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 27.7,
-  "overall_avg_return_per_trade": -1.64,
+  "overall_win_rate": 28.1,
+  "overall_avg_return_per_trade": -1.33,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -69,11 +69,11 @@
       "total_losses": 11
     },
     {
-      "symbol": "ASIANTILES.NS",
-      "total_trades": 9,
-      "win_rate": 0.0,
-      "avg_return": -11.68,
-      "total_wins": 0,
+      "symbol": "GFLLIMITED.NS",
+      "total_trades": 10,
+      "win_rate": 10.0,
+      "avg_return": -3.96,
+      "total_wins": 1,
       "total_losses": 9
     },
     {
