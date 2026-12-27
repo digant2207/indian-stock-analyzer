@@ -1,10 +1,10 @@
 window.AI_BRIEFING = {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "BULLISH BIAS",
+  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
   "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $80.93.",
+    "US Markets closed up 0.71% with Brent Crude hovering around $80.63.",
     "Universe breadth shows 60 advancing vs 135 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
@@ -42,8 +42,8 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Sagility Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "26 Dec 2026, 08:53 AM",
-  "date_tag": "2026-12-26",
+  "timestamp": "27 Dec 2026, 09:08 AM",
+  "date_tag": "2026-12-27",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.93,
-      "change_pct": -0.44,
+      "price": 80.63,
+      "change_pct": -0.81,
       "status": "down"
     },
     "USD/INR": {
