@@ -4,20 +4,20 @@ window.AI_BRIEFING = {
   "nifty_support": 25150,
   "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $81.20.",
-    "Universe breadth shows 82 advancing vs 114 declining stocks across 197 scanned equities.",
+    "US Markets closed up 0.71% with Brent Crude hovering around $81.16.",
+    "Universe breadth shows 77 advancing vs 118 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 772.05,
+      "current_price": 765.95,
       "trigger": 764.53,
-      "target1": 840.72,
-      "sl": 722.61,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
-      "change_pct": 2.96
+      "target1": 831.06,
+      "sl": 719.07,
+      "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
+      "change_pct": 2.15
     },
     {
       "symbol": "YESBANK",
@@ -32,29 +32,29 @@ window.AI_BRIEFING = {
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 6053.5,
+      "current_price": 6070.0,
       "trigger": 5770.02,
-      "target1": 6832.88,
-      "sl": 5492.35,
+      "target1": 6861.78,
+      "sl": 5499.92,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,770.02 with Accumulation structure.",
-      "change_pct": 6.32
+      "change_pct": 6.61
     }
   ],
-  "risk_warning": "Defensive alert on Ncl Industries Ltd, Elevate Campuses Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Elevate Campuses Ltd, Ncl Industries Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 09:46 AM",
+  "timestamp": "28 Dec 2026, 10:01 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25354.2,
-      "change_pct": 0.29,
+      "price": 25352.0,
+      "change_pct": 0.28,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82454.86,
-      "change_pct": 0.34,
+      "price": 82179.2,
+      "change_pct": 0.0,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.2,
-      "change_pct": 0.33,
+      "price": 81.16,
+      "change_pct": 0.28,
       "status": "up"
     },
     "USD/INR": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 82,
-    "declines": 114,
+    "advances": 77,
+    "declines": 118,
     "total": 197
   }
 };
