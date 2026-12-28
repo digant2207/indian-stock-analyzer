@@ -1,12 +1,12 @@
 {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25100,
+  "nifty_support": 25050,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $81.20.",
-    "Universe breadth shows 68 advancing vs 126 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
+    "US Markets closed up 0.71% with Brent Crude hovering around $81.14.",
+    "Universe breadth shows 63 advancing vs 133 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
@@ -22,39 +22,39 @@
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 6069.5,
+      "current_price": 6060.0,
       "trigger": 5770.02,
-      "target1": 6860.9,
-      "sl": 5499.69,
+      "target1": 6844.25,
+      "sl": 5495.34,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,770.02 with Accumulation structure.",
-      "change_pct": 6.6
+      "change_pct": 6.44
     },
     {
       "symbol": "SHARDAMOTR",
       "name": "Sharda Motor Industries Ltd",
-      "current_price": 1170.0,
+      "current_price": 1169.0,
       "trigger": 1186.77,
-      "target1": 1244.42,
-      "sl": 1116.42,
+      "target1": 1243.07,
+      "sl": 1115.67,
       "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
-      "change_pct": 4.18
+      "change_pct": 4.09
     }
   ],
   "risk_warning": "Defensive alert on Ncl Industries Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 06:31 AM",
+  "timestamp": "28 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25319.35,
-      "change_pct": 0.15,
-      "status": "up"
+      "price": 25273.6,
+      "change_pct": -0.03,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82428.18,
-      "change_pct": 0.3,
+      "price": 82373.73,
+      "change_pct": 0.24,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.2,
-      "change_pct": 0.33,
+      "price": 81.14,
+      "change_pct": 0.26,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.39,
-      "change_pct": 0.58,
+      "price": 93.37,
+      "change_pct": 0.56,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 68,
-    "declines": 126,
+    "advances": 63,
+    "declines": 133,
     "total": 197
   }
 }
