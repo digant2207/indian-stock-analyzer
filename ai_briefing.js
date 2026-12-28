@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $80.84.",
-    "Universe breadth shows 79 advancing vs 117 declining stocks across 197 scanned equities.",
+    "US Markets closed up 0.71% with Brent Crude hovering around $81.10.",
+    "Universe breadth shows 78 advancing vs 118 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 771.35,
+      "trigger": 764.53,
+      "target1": 839.6,
+      "sl": 722.21,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
+      "change_pct": 2.87
+    },
+    {
       "symbol": "YESBANK",
       "name": "Yes Bank Ltd",
-      "current_price": 21.11,
+      "current_price": 21.1,
       "trigger": 20.28,
-      "target1": 24.42,
-      "sl": 18.73,
+      "target1": 24.4,
+      "sl": 18.72,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b920.28 with Accumulation structure.",
-      "change_pct": 7.21
+      "change_pct": 7.16
     },
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 6051.0,
+      "current_price": 6057.0,
       "trigger": 5770.02,
-      "target1": 6828.51,
-      "sl": 5491.19,
+      "target1": 6839.0,
+      "sl": 5493.96,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,770.02 with Accumulation structure.",
-      "change_pct": 6.28
-    },
-    {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1002.0,
-      "trigger": 1015.43,
-      "target1": 1042.2,
-      "sl": 973.05,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b91,015.43 with Accumulation structure.",
-      "change_pct": 2.88
+      "change_pct": 6.38
     }
   ],
-  "risk_warning": "Defensive alert on Ncl Industries Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Ncl Industries Ltd, Elevate Campuses Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 08:46 AM",
+  "timestamp": "28 Dec 2026, 09:01 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25301.65,
-      "change_pct": 0.08,
+      "price": 25311.95,
+      "change_pct": 0.12,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82360.79,
-      "change_pct": 0.22,
+      "price": 82312.42,
+      "change_pct": 0.16,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.84,
-      "change_pct": -0.11,
-      "status": "down"
+      "price": 81.1,
+      "change_pct": 0.21,
+      "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
       "price": 93.45,
-      "change_pct": 0.65,
+      "change_pct": 0.64,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 79,
-    "declines": 117,
+    "advances": 78,
+    "declines": 118,
     "total": 197
   }
 };
