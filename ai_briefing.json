@@ -4,57 +4,57 @@
   "nifty_support": 25150,
   "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $81.02.",
-    "Universe breadth shows 69 advancing vs 126 declining stocks across 197 scanned equities.",
+    "US Markets closed up 0.71% with Brent Crude hovering around $81.04.",
+    "Universe breadth shows 73 advancing vs 123 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
       "symbol": "YESBANK",
       "name": "Yes Bank Ltd",
-      "current_price": 21.08,
+      "current_price": 21.05,
       "trigger": 20.28,
-      "target1": 24.36,
-      "sl": 18.72,
+      "target1": 24.31,
+      "sl": 18.7,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b920.28 with Accumulation structure.",
-      "change_pct": 7.06
+      "change_pct": 6.91
     },
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 6153.0,
+      "current_price": 6124.0,
       "trigger": 5770.02,
-      "target1": 7008.94,
-      "sl": 5536.73,
+      "target1": 6957.2,
+      "sl": 5524.09,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,770.02 with Accumulation structure.",
-      "change_pct": 8.07
+      "change_pct": 7.56
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 774.8,
+      "current_price": 770.85,
       "trigger": 764.53,
-      "target1": 845.18,
-      "sl": 724.12,
+      "target1": 838.8,
+      "sl": 721.93,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
-      "change_pct": 3.33
+      "change_pct": 2.8
     }
   ],
-  "risk_warning": "Defensive alert on Ncl Industries Ltd, SBI Cards and Payment Services Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Ncl Industries Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 05:46 AM",
+  "timestamp": "28 Dec 2026, 06:01 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25355.65,
-      "change_pct": 0.3,
+      "price": 25360.65,
+      "change_pct": 0.32,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82538.36,
-      "change_pct": 0.44,
+      "price": 82514.92,
+      "change_pct": 0.41,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.02,
-      "change_pct": 0.11,
+      "price": 81.04,
+      "change_pct": 0.14,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.25,
-      "change_pct": 0.44,
+      "price": 93.34,
+      "change_pct": 0.53,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 69,
-    "declines": 126,
+    "advances": 73,
+    "declines": 123,
     "total": 197
   }
 }
