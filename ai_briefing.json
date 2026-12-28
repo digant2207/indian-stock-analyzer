@@ -1,54 +1,54 @@
 {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25100,
-  "nifty_resistance": 25500,
+  "nifty_support": 25000,
+  "nifty_resistance": 25400,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $80.66.",
-    "Universe breadth shows 60 advancing vs 135 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
+    "US Markets closed up 0.71% with Brent Crude hovering around $80.54.",
+    "Universe breadth shows 38 advancing vs 156 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,000 | Resistance cap at 25,400."
   ],
   "top_setups": [
     {
-      "symbol": "AEROFLEX",
-      "name": "Aeroflex Industries Ltd",
-      "current_price": 531.1,
-      "trigger": 534.07,
-      "target1": 605.24,
-      "sl": 477.72,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9534.07 with Accumulation structure.",
-      "change_pct": 5.78
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 759.0,
+      "trigger": 764.53,
+      "target1": 820.48,
+      "sl": 714.73,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
+      "change_pct": 1.22
     },
     {
-      "symbol": "BBL",
-      "name": "Bharat Bijlee Ltd",
-      "current_price": 2815.0,
-      "trigger": 2728.35,
-      "target1": 3203.9,
-      "sl": 2535.0,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b92,728.35 with Accumulation structure.",
-      "change_pct": 8.94
+      "symbol": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "current_price": 3840.0,
+      "trigger": 3932.85,
+      "target1": 4480.84,
+      "sl": 3378.6,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b93,932.85 with Accumulation structure.",
+      "change_pct": -0.73
     },
     {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Ltd",
-      "current_price": 333.65,
-      "trigger": 335.12,
-      "target1": 376.56,
-      "sl": 302.76,
-      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b9335.12 with Accumulation structure.",
-      "change_pct": 2.76
+      "symbol": "EXIDEIND",
+      "name": "Exide Industries Ltd",
+      "current_price": 409.0,
+      "trigger": 412.52,
+      "target1": 445.96,
+      "sl": 382.39,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b9412.52 with Accumulation structure.",
+      "change_pct": -0.18
     }
   ],
-  "risk_warning": "Defensive alert on Sagility Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 03:31 AM",
+  "timestamp": "28 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25280.4,
-      "change_pct": -0.96,
+      "price": 25193.0,
+      "change_pct": -0.35,
       "status": "down"
     },
     "Sensex": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.66,
-      "change_pct": -0.33,
+      "price": 80.54,
+      "change_pct": -0.48,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 92.88,
-      "change_pct": 0.03,
+      "price": 93.02,
+      "change_pct": 0.18,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 60,
-    "declines": 135,
-    "total": 196
+    "advances": 38,
+    "declines": 156,
+    "total": 197
   }
 }

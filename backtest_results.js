@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 28.1,
-  "overall_avg_return_per_trade": -1.33,
+  "overall_win_rate": 28.4,
+  "overall_avg_return_per_trade": -1.26,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -54,11 +54,11 @@ window.backtestData = {
     },
     {
       "symbol": "ANTHEM.NS",
-      "total_trades": 18,
-      "win_rate": 33.3,
-      "avg_return": 0.31,
+      "total_trades": 16,
+      "win_rate": 37.5,
+      "avg_return": 0.89,
       "total_wins": 6,
-      "total_losses": 12
+      "total_losses": 10
     },
     {
       "symbol": "AHCL.NS",
@@ -94,11 +94,11 @@ window.backtestData = {
     },
     {
       "symbol": "AZAD.NS",
-      "total_trades": 22,
-      "win_rate": 40.9,
-      "avg_return": 1.59,
+      "total_trades": 21,
+      "win_rate": 42.9,
+      "avg_return": 1.99,
       "total_wins": 9,
-      "total_losses": 13
+      "total_losses": 12
     },
     {
       "symbol": "BAJAJHFL.NS",
@@ -118,19 +118,19 @@ window.backtestData = {
     },
     {
       "symbol": "BAJFINANCE.NS",
-      "total_trades": 7,
-      "win_rate": 42.9,
-      "avg_return": -2.24,
+      "total_trades": 6,
+      "win_rate": 50.0,
+      "avg_return": -1.12,
       "total_wins": 3,
-      "total_losses": 4
+      "total_losses": 3
     },
     {
       "symbol": "BALUFORGE.NS",
-      "total_trades": 15,
-      "win_rate": 20.0,
-      "avg_return": -5.04,
+      "total_trades": 16,
+      "win_rate": 18.8,
+      "avg_return": -5.06,
       "total_wins": 3,
-      "total_losses": 12
+      "total_losses": 13
     },
     {
       "symbol": "BANDHANBNK.NS",
@@ -190,11 +190,11 @@ window.backtestData = {
     },
     {
       "symbol": "CAMS.NS",
-      "total_trades": 10,
-      "win_rate": 40.0,
-      "avg_return": -1.72,
+      "total_trades": 11,
+      "win_rate": 36.4,
+      "avg_return": -1.89,
       "total_wins": 4,
-      "total_losses": 6
+      "total_losses": 7
     },
     {
       "symbol": "CANBK.NS",
