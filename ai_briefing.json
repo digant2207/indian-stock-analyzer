@@ -1,60 +1,60 @@
 {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25050,
+  "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $81.14.",
-    "Universe breadth shows 63 advancing vs 133 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,500."
+    "US Markets closed up 0.71% with Brent Crude hovering around $81.09.",
+    "Universe breadth shows 71 advancing vs 125 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "YESBANK",
       "name": "Yes Bank Ltd",
-      "current_price": 21.02,
+      "current_price": 20.92,
       "trigger": 20.28,
-      "target1": 24.26,
-      "sl": 18.69,
+      "target1": 24.08,
+      "sl": 18.65,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b920.28 with Accumulation structure.",
-      "change_pct": 6.75
+      "change_pct": 6.25
     },
     {
       "symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd",
-      "current_price": 6060.0,
+      "current_price": 6022.5,
       "trigger": 5770.02,
-      "target1": 6844.25,
-      "sl": 5495.34,
+      "target1": 6778.94,
+      "sl": 5477.86,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,770.02 with Accumulation structure.",
-      "change_pct": 6.44
+      "change_pct": 5.78
     },
     {
       "symbol": "SHARDAMOTR",
       "name": "Sharda Motor Industries Ltd",
-      "current_price": 1169.0,
+      "current_price": 1169.8,
       "trigger": 1186.77,
-      "target1": 1243.07,
-      "sl": 1115.67,
+      "target1": 1244.15,
+      "sl": 1116.27,
       "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
-      "change_pct": 4.09
+      "change_pct": 4.16
     }
   ],
   "risk_warning": "Defensive alert on Ncl Industries Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 06:46 AM",
+  "timestamp": "28 Dec 2026, 07:01 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25273.6,
-      "change_pct": -0.03,
-      "status": "down"
+      "price": 25287.7,
+      "change_pct": 0.03,
+      "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82373.73,
-      "change_pct": 0.24,
+      "price": 82201.73,
+      "change_pct": 0.03,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.14,
-      "change_pct": 0.26,
+      "price": 81.09,
+      "change_pct": 0.2,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.37,
-      "change_pct": 0.56,
+      "price": 93.35,
+      "change_pct": 0.54,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 63,
-    "declines": 133,
+    "advances": 71,
+    "declines": 125,
     "total": 197
   }
 }
