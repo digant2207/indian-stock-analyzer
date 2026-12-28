@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25200,
   "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $81.18.",
+    "US Markets closed up 0.71% with Brent Crude hovering around $81.29.",
     "Universe breadth shows 89 advancing vs 106 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Ncl Industries Ltd, Elevate Campuses Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 10:16 AM",
+  "timestamp": "28 Dec 2026, 10:31 AM",
   "date_tag": "2026-12-28",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82515.8,
-      "change_pct": 0.41,
+      "price": 82479.22,
+      "change_pct": 0.37,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 81.18,
-      "change_pct": 0.31,
+      "price": 81.29,
+      "change_pct": 0.44,
       "status": "up"
     },
     "USD/INR": {
