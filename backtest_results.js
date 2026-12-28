@@ -192,7 +192,7 @@ window.backtestData = {
       "symbol": "CAMS.NS",
       "total_trades": 11,
       "win_rate": 36.4,
-      "avg_return": -1.94,
+      "avg_return": -1.95,
       "total_wins": 4,
       "total_losses": 7
     },
