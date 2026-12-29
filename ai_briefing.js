@@ -4,57 +4,57 @@ window.AI_BRIEFING = {
   "nifty_support": 24950,
   "nifty_resistance": 25350,
   "executive_bullets": [
-    "US Markets closed down 0.16% with Brent Crude hovering around $80.96.",
-    "Universe breadth shows 57 advancing vs 138 declining stocks across 197 scanned equities.",
+    "US Markets closed down 0.16% with Brent Crude hovering around $80.97.",
+    "Universe breadth shows 59 advancing vs 137 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 790.4,
+      "current_price": 793.2,
       "trigger": 776.55,
-      "target1": 873.17,
-      "sl": 730.81,
+      "target1": 877.83,
+      "sl": 732.27,
       "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b9776.55 with Accumulation structure.",
-      "change_pct": 2.78
+      "change_pct": 3.15
     },
     {
-      "symbol": "GAEL",
-      "name": "Gujarat Ambuja Exports Ltd",
-      "current_price": 145.46,
-      "trigger": 143.79,
-      "target1": 162.35,
-      "sl": 133.3,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9143.79 with Accumulation structure.",
-      "change_pct": 3.93
+      "symbol": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "current_price": 3925.0,
+      "trigger": 3932.85,
+      "target1": 4560.86,
+      "sl": 3467.18,
+      "rationale": "High Technical Score (42.0/100), 0.0% to Buy Trigger \u20b93,932.85 with Accumulation structure.",
+      "change_pct": 3.57
     },
     {
-      "symbol": "YESBANK",
-      "name": "Yes Bank Ltd",
-      "current_price": 21.11,
-      "trigger": 21.35,
-      "target1": 25.25,
-      "sl": 18.13,
-      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b921.35 with Accumulation structure.",
-      "change_pct": -0.42
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Ltd",
+      "current_price": 1169.0,
+      "trigger": 1186.77,
+      "target1": 1245.37,
+      "sl": 1114.01,
+      "rationale": "High Technical Score (33.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
+      "change_pct": -0.34
     }
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Bandhan Bank Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "29 Dec 2026, 09:31 AM",
+  "timestamp": "29 Dec 2026, 09:46 AM",
   "date_tag": "2026-12-29",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25148.95,
-      "change_pct": -0.95,
+      "price": 25170.65,
+      "change_pct": -0.87,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81887.79,
-      "change_pct": -0.77,
+      "price": 81825.34,
+      "change_pct": -0.84,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.96,
-      "change_pct": 1.34,
+      "price": 80.97,
+      "change_pct": 1.35,
       "status": "up"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.54,
-      "change_pct": 0.76,
+      "price": 93.56,
+      "change_pct": 0.78,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 57,
-    "declines": 138,
+    "advances": 59,
+    "declines": 137,
     "total": 197
   }
 };
