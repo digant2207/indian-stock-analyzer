@@ -1,24 +1,14 @@
 {
-  "stance": "BULLISH BIAS",
-  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25200,
   "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed up 0.71% with Brent Crude hovering around $80.94.",
+    "US Markets closed down 0.16% with Brent Crude hovering around $80.81.",
     "Universe breadth shows 89 advancing vs 106 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
   "top_setups": [
-    {
-      "symbol": "NDRAUTO",
-      "name": "NDR Auto Components Ltd",
-      "current_price": 769.0,
-      "trigger": 764.53,
-      "target1": 835.85,
-      "sl": 720.87,
-      "rationale": "High Technical Score (50.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
-      "change_pct": 2.55
-    },
     {
       "symbol": "YESBANK",
       "name": "Yes Bank Ltd",
@@ -30,20 +20,30 @@
       "change_pct": 7.67
     },
     {
-      "symbol": "LUMAXIND",
-      "name": "Lumax Industries Ltd",
-      "current_price": 6061.0,
-      "trigger": 5770.02,
-      "target1": 6846.0,
-      "sl": 5495.8,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b95,770.02 with Accumulation structure.",
-      "change_pct": 6.45
+      "symbol": "SONACOMS",
+      "name": "Sona Blw Precision Forgings Ltd",
+      "current_price": 1005.0,
+      "trigger": 1015.43,
+      "target1": 1046.64,
+      "sl": 975.02,
+      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b91,015.43 with Accumulation structure.",
+      "change_pct": 3.19
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "name": "Engineers India Ltd",
+      "current_price": 341.15,
+      "trigger": 343.49,
+      "target1": 391.23,
+      "sl": 305.09,
+      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9343.49 with Accumulation structure.",
+      "change_pct": 2.25
     }
   ],
-  "risk_warning": "Defensive alert on Ncl Industries Ltd, Elevate Campuses Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Zee Entertainment Enterprises, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "28 Dec 2026, 01:02 PM",
-  "date_tag": "2026-12-28",
+  "timestamp": "29 Dec 2026, 03:31 AM",
+  "date_tag": "2026-12-29",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
@@ -53,32 +53,32 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82479.22,
-      "change_pct": 0.37,
+      "price": 82519.08,
+      "change_pct": 0.41,
       "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
-      "price": 7430.93,
-      "change_pct": 0.71,
-      "status": "up"
+      "price": 7418.97,
+      "change_pct": -0.16,
+      "status": "down"
     },
     "Nasdaq": {
       "symbol": "^IXIC",
-      "price": 25187.15,
-      "change_pct": 0.63,
-      "status": "up"
+      "price": 25090.63,
+      "change_pct": -0.38,
+      "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.94,
-      "change_pct": 0.01,
-      "status": "up"
+      "price": 80.81,
+      "change_pct": -0.15,
+      "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.5,
-      "change_pct": 0.7,
+      "price": 93.52,
+      "change_pct": 0.73,
       "status": "up"
     }
   },
