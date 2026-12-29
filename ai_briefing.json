@@ -1,55 +1,55 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
-  "nifty_support": 25200,
-  "nifty_resistance": 25600,
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
+  "nifty_support": 25150,
+  "nifty_resistance": 25550,
   "executive_bullets": [
-    "US Markets closed down 0.16% with Brent Crude hovering around $80.81.",
-    "Universe breadth shows 89 advancing vs 106 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
+    "US Markets closed down 0.16% with Brent Crude hovering around $80.78.",
+    "Universe breadth shows 67 advancing vs 127 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,150 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
-      "symbol": "YESBANK",
-      "name": "Yes Bank Ltd",
-      "current_price": 21.2,
-      "trigger": 20.28,
-      "target1": 24.58,
-      "sl": 18.77,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b920.28 with Accumulation structure.",
-      "change_pct": 7.67
+      "symbol": "PREMEXPLN",
+      "name": "Premier Explosives Ltd",
+      "current_price": 585.0,
+      "trigger": 593.58,
+      "target1": 641.07,
+      "sl": 544.63,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9593.58 with Accumulation structure.",
+      "change_pct": 8.67
     },
     {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1005.0,
-      "trigger": 1015.43,
-      "target1": 1046.64,
-      "sl": 975.02,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b91,015.43 with Accumulation structure.",
-      "change_pct": 3.19
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Ltd",
+      "current_price": 1196.8,
+      "trigger": 1186.77,
+      "target1": 1286.0,
+      "sl": 1132.58,
+      "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
+      "change_pct": 2.03
     },
     {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Ltd",
-      "current_price": 341.15,
-      "trigger": 343.49,
-      "target1": 391.23,
-      "sl": 305.09,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b9343.49 with Accumulation structure.",
-      "change_pct": 2.25
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 768.0,
+      "trigger": 764.53,
+      "target1": 834.27,
+      "sl": 720.29,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9764.53 with Accumulation structure.",
+      "change_pct": 2.42
     }
   ],
-  "risk_warning": "Defensive alert on Zee Entertainment Enterprises, Steel Authority of India due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Poonawalla Fincorp due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "29 Dec 2026, 03:31 AM",
+  "timestamp": "29 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-29",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25390.65,
-      "change_pct": 0.44,
-      "status": "up"
+      "price": 25356.55,
+      "change_pct": -0.13,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.81,
-      "change_pct": -0.15,
+      "price": 80.78,
+      "change_pct": -0.19,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.52,
-      "change_pct": 0.73,
+      "price": 93.67,
+      "change_pct": 0.89,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 89,
-    "declines": 106,
+    "advances": 67,
+    "declines": 127,
     "total": 197
   }
 }

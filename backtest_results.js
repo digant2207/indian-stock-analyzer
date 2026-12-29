@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 28.4,
-  "overall_avg_return_per_trade": -1.26,
+  "overall_win_rate": 28.6,
+  "overall_avg_return_per_trade": -1.24,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -22,10 +22,10 @@ window.backtestData = {
     },
     {
       "symbol": "AEGISVOPAK.NS",
-      "total_trades": 15,
-      "win_rate": 33.3,
-      "avg_return": 3.65,
-      "total_wins": 5,
+      "total_trades": 16,
+      "win_rate": 37.5,
+      "avg_return": 4.22,
+      "total_wins": 6,
       "total_losses": 10
     },
     {
