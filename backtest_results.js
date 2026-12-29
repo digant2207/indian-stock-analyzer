@@ -24,7 +24,7 @@ window.backtestData = {
       "symbol": "AEGISVOPAK.NS",
       "total_trades": 16,
       "win_rate": 37.5,
-      "avg_return": 4.2,
+      "avg_return": 4.21,
       "total_wins": 6,
       "total_losses": 10
     },
