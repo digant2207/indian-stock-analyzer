@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 25050,
   "nifty_resistance": 25500,
   "executive_bullets": [
-    "US Markets closed down 0.16% with Brent Crude hovering around $80.54.",
+    "US Markets closed down 0.16% with Brent Crude hovering around $80.38.",
     "Universe breadth shows 69 advancing vs 126 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,500."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on PNB Gilts Ltd, Bandhan Bank Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "29 Dec 2026, 11:01 AM",
+  "timestamp": "29 Dec 2026, 11:16 AM",
   "date_tag": "2026-12-29",
   "global_cues": {
     "Nifty 50": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 80.54,
-      "change_pct": 0.81,
+      "price": 80.38,
+      "change_pct": 0.61,
       "status": "up"
     },
     "USD/INR": {
