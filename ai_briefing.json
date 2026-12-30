@@ -1,60 +1,60 @@
 {
-  "stance": "BULLISH BIAS",
-  "stance_summary": "Positive global handover and favorable crude cues indicate opening strength and dip-buying momentum.",
-  "nifty_support": 25300,
-  "nifty_resistance": 25700,
+  "stance": "RANGEBOUND NEUTRAL",
+  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "nifty_support": 25250,
+  "nifty_resistance": 25650,
   "executive_bullets": [
-    "US Markets closed down 0.34% with Brent Crude hovering around $78.16.",
-    "Universe breadth shows 123 advancing vs 74 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,300 | Resistance cap at 25,700."
+    "US Markets closed down 0.34% with Brent Crude hovering around $78.02.",
+    "Universe breadth shows 104 advancing vs 90 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,250 | Resistance cap at 25,650."
   ],
   "top_setups": [
     {
-      "symbol": "SHARDAMOTR",
-      "name": "Sharda Motor Industries Ltd",
-      "current_price": 1172.9,
-      "trigger": 1186.77,
-      "target1": 1250.64,
-      "sl": 1116.93,
-      "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
-      "change_pct": -0.01
-    },
-    {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 786.0,
+      "current_price": 784.0,
       "trigger": 776.55,
-      "target1": 865.94,
-      "sl": 728.44,
+      "target1": 862.7,
+      "sl": 727.34,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9776.55 with Accumulation structure.",
-      "change_pct": 2.21
+      "change_pct": 1.95
     },
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 248.85,
+      "current_price": 247.87,
       "trigger": 248.14,
-      "target1": 266.79,
-      "sl": 235.93,
+      "target1": 265.3,
+      "sl": 235.32,
       "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9248.14 with Accumulation structure.",
-      "change_pct": 1.44
+      "change_pct": 1.04
+    },
+    {
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Ltd",
+      "current_price": 1160.3,
+      "trigger": 1186.77,
+      "target1": 1234.21,
+      "sl": 1107.08,
+      "rationale": "High Technical Score (29.0/100), 0.0% to Buy Trigger \u20b91,186.77 with Accumulation structure.",
+      "change_pct": -1.08
     }
   ],
   "risk_warning": "Defensive alert on Dixon Technologies India, Kaynes Technology India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Dec 2026, 04:16 AM",
+  "timestamp": "30 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25490.35,
-      "change_pct": 0.85,
+      "price": 25453.15,
+      "change_pct": 0.71,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82731.44,
-      "change_pct": 0.67,
+      "price": 82931.85,
+      "change_pct": 0.91,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.16,
-      "change_pct": -2.17,
+      "price": 78.02,
+      "change_pct": -2.34,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.66,
-      "change_pct": 0.17,
+      "price": 93.67,
+      "change_pct": 0.18,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 123,
-    "declines": 74,
+    "advances": 104,
+    "declines": 90,
     "total": 197
   }
 }
