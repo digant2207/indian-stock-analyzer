@@ -4,21 +4,11 @@ window.AI_BRIEFING = {
   "nifty_support": 24900,
   "nifty_resistance": 25300,
   "executive_bullets": [
-    "US Markets closed down 0.34% with Brent Crude hovering around $77.24.",
+    "US Markets closed down 0.34% with Brent Crude hovering around $77.41.",
     "Universe breadth shows 46 advancing vs 150 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
-    {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 253.88,
-      "trigger": 248.14,
-      "target1": 274.92,
-      "sl": 238.73,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b9248.14 with Accumulation structure.",
-      "change_pct": 3.49
-    },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
@@ -28,6 +18,16 @@ window.AI_BRIEFING = {
       "sl": 719.45,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9798.29 with Accumulation structure.",
       "change_pct": -0.53
+    },
+    {
+      "symbol": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "current_price": 253.88,
+      "trigger": 248.14,
+      "target1": 274.92,
+      "sl": 238.73,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9248.14 with Accumulation structure.",
+      "change_pct": 3.49
     },
     {
       "symbol": "YESBANK",
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Kaynes Technology India, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Dec 2026, 10:16 AM",
+  "timestamp": "30 Dec 2026, 10:31 AM",
   "date_tag": "2026-12-30",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81825.46,
-      "change_pct": -0.43,
+      "price": 81546.42,
+      "change_pct": -0.77,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.24,
-      "change_pct": -2.14,
+      "price": 77.41,
+      "change_pct": -1.93,
       "status": "down"
     },
     "USD/INR": {
