@@ -1,8 +1,8 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 28.7,
-  "overall_avg_return_per_trade": -1.22,
+  "overall_win_rate": 28.6,
+  "overall_avg_return_per_trade": -1.23,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -174,11 +174,11 @@
     },
     {
       "symbol": "BOROLTD.NS",
-      "total_trades": 9,
-      "win_rate": 33.3,
-      "avg_return": -1.65,
+      "total_trades": 10,
+      "win_rate": 30.0,
+      "avg_return": -2.0,
       "total_wins": 3,
-      "total_losses": 6
+      "total_losses": 7
     },
     {
       "symbol": "BOROSCI.NS",
