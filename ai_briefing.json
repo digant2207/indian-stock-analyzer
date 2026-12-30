@@ -4,8 +4,8 @@
   "nifty_support": 24950,
   "nifty_resistance": 25350,
   "executive_bullets": [
-    "US Markets closed down 0.34% with Brent Crude hovering around $78.03.",
-    "Universe breadth shows 41 advancing vs 154 declining stocks across 197 scanned equities.",
+    "US Markets closed down 0.34% with Brent Crude hovering around $77.98.",
+    "Universe breadth shows 42 advancing vs 154 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
@@ -22,39 +22,39 @@
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 784.05,
+      "current_price": 777.85,
       "trigger": 776.55,
-      "target1": 862.78,
-      "sl": 727.37,
+      "target1": 852.91,
+      "sl": 723.81,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9776.55 with Accumulation structure.",
-      "change_pct": 1.96
+      "change_pct": 1.15
     },
     {
-      "symbol": "INDHOTEL",
-      "name": "Indian Hotels Co",
-      "current_price": 920.85,
-      "trigger": 935.97,
-      "target1": 968.26,
-      "sl": 886.72,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 1.08
+      "symbol": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "current_price": 242.24,
+      "trigger": 248.14,
+      "target1": 257.57,
+      "sl": 231.2,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9248.14 with Accumulation structure.",
+      "change_pct": -1.25
     }
   ],
   "risk_warning": "Defensive alert on Kaynes Technology India, National Aluminium Co Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Dec 2026, 07:16 AM",
+  "timestamp": "30 Dec 2026, 07:31 AM",
   "date_tag": "2026-12-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25156.3,
+      "price": 25155.6,
       "change_pct": -0.47,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82042.08,
-      "change_pct": -0.17,
+      "price": 81892.94,
+      "change_pct": -0.35,
       "status": "down"
     },
     "S&P 500": {
@@ -71,19 +71,19 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.03,
-      "change_pct": -1.14,
+      "price": 77.98,
+      "change_pct": -1.2,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.64,
-      "change_pct": 0.15,
+      "price": 93.62,
+      "change_pct": 0.13,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 41,
+    "advances": 42,
     "declines": 154,
     "total": 197
   }
