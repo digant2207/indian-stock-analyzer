@@ -1,60 +1,60 @@
 {
-  "stance": "RANGEBOUND NEUTRAL",
-  "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
+  "stance": "DEFENSIVE CAUTION",
+  "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 25200,
-  "nifty_resistance": 25650,
+  "nifty_resistance": 25600,
   "executive_bullets": [
-    "US Markets closed down 0.34% with Brent Crude hovering around $77.96.",
-    "Universe breadth shows 95 advancing vs 101 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,650."
+    "US Markets closed down 0.34% with Brent Crude hovering around $78.93.",
+    "Universe breadth shows 84 advancing vs 112 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,200 | Resistance cap at 25,600."
   ],
   "top_setups": [
     {
+      "symbol": "LUMAXIND",
+      "name": "Lumax Industries Ltd",
+      "current_price": 6063.0,
+      "trigger": 6212.4,
+      "target1": 7031.25,
+      "sl": 5365.86,
+      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b96,212.40 with Accumulation structure.",
+      "change_pct": 0.03
+    },
+    {
+      "symbol": "JYOTICNC",
+      "name": "Jyoti CNC Automation Ltd",
+      "current_price": 1210.7,
+      "trigger": 1225.35,
+      "target1": 1277.71,
+      "sl": 1162.46,
+      "rationale": "High Technical Score (37.0/100), 0.0% to Buy Trigger \u20b91,225.35 with Accumulation structure.",
+      "change_pct": 2.26
+    },
+    {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 788.0,
+      "current_price": 785.0,
       "trigger": 776.55,
-      "target1": 869.21,
-      "sl": 729.53,
+      "target1": 864.31,
+      "sl": 727.89,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9776.55 with Accumulation structure.",
-      "change_pct": 2.47
-    },
-    {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 244.37,
-      "trigger": 248.14,
-      "target1": 260.31,
-      "sl": 232.89,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9248.14 with Accumulation structure.",
-      "change_pct": -0.38
-    },
-    {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1022.25,
-      "trigger": 1018.48,
-      "target1": 1081.27,
-      "sl": 979.76,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b91,018.48 with Accumulation structure.",
-      "change_pct": 1.21
+      "change_pct": 2.08
     }
   ],
-  "risk_warning": "Defensive alert on Dixon Technologies India, Kaynes Technology India due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Kaynes Technology India, Dixon Technologies India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Dec 2026, 04:46 AM",
+  "timestamp": "30 Dec 2026, 05:01 AM",
   "date_tag": "2026-12-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25425.6,
-      "change_pct": 0.6,
+      "price": 25403.7,
+      "change_pct": 0.51,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82811.26,
-      "change_pct": 0.77,
+      "price": 82710.1,
+      "change_pct": 0.64,
       "status": "up"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.96,
-      "change_pct": -2.42,
+      "price": 78.93,
+      "change_pct": -1.2,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.69,
-      "change_pct": 0.2,
+      "price": 93.62,
+      "change_pct": 0.13,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 95,
-    "declines": 101,
+    "advances": 84,
+    "declines": 112,
     "total": 197
   }
 }
