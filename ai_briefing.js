@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25000,
-  "nifty_resistance": 25400,
+  "nifty_support": 24950,
+  "nifty_resistance": 25350,
   "executive_bullets": [
-    "US Markets closed down 0.34% with Brent Crude hovering around $78.16.",
-    "Universe breadth shows 52 advancing vs 144 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,000 | Resistance cap at 25,400."
+    "US Markets closed down 0.34% with Brent Crude hovering around $78.03.",
+    "Universe breadth shows 41 advancing vs 154 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1215.5,
+      "current_price": 1212.0,
       "trigger": 1207.31,
-      "target1": 1291.15,
-      "sl": 1161.03,
+      "target1": 1285.45,
+      "sl": 1159.12,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,207.31 with Accumulation structure.",
-      "change_pct": 3.85
-    },
-    {
-      "symbol": "LUMAXIND",
-      "name": "Lumax Industries Ltd",
-      "current_price": 6069.0,
-      "trigger": 6212.4,
-      "target1": 7040.66,
-      "sl": 5369.41,
-      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b96,212.40 with Accumulation structure.",
-      "change_pct": 0.13
+      "change_pct": 3.55
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 782.6,
+      "current_price": 784.05,
       "trigger": 776.55,
-      "target1": 860.44,
-      "sl": 726.55,
+      "target1": 862.78,
+      "sl": 727.37,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9776.55 with Accumulation structure.",
-      "change_pct": 1.77
+      "change_pct": 1.96
+    },
+    {
+      "symbol": "INDHOTEL",
+      "name": "Indian Hotels Co",
+      "current_price": 920.85,
+      "trigger": 935.97,
+      "target1": 968.26,
+      "sl": 886.72,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
+      "change_pct": 1.08
     }
   ],
-  "risk_warning": "Defensive alert on Kaynes Technology India, Hindustan Copper Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Kaynes Technology India, National Aluminium Co Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Dec 2026, 07:01 AM",
+  "timestamp": "30 Dec 2026, 07:16 AM",
   "date_tag": "2026-12-30",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25200.1,
-      "change_pct": -0.3,
+      "price": 25156.3,
+      "change_pct": -0.47,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82084.85,
-      "change_pct": -0.12,
+      "price": 82042.08,
+      "change_pct": -0.17,
       "status": "down"
     },
     "S&P 500": {
@@ -71,20 +71,20 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 78.16,
-      "change_pct": -0.98,
+      "price": 78.03,
+      "change_pct": -1.14,
       "status": "down"
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.62,
-      "change_pct": 0.13,
+      "price": 93.64,
+      "change_pct": 0.15,
       "status": "up"
     }
   },
   "market_breadth": {
-    "advances": 52,
-    "declines": 144,
+    "advances": 41,
+    "declines": 154,
     "total": 197
   }
 };
