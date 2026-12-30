@@ -4,7 +4,7 @@ window.AI_BRIEFING = {
   "nifty_support": 24900,
   "nifty_resistance": 25300,
   "executive_bullets": [
-    "US Markets closed down 0.34% with Brent Crude hovering around $77.29.",
+    "US Markets closed down 0.34% with Brent Crude hovering around $77.27.",
     "Universe breadth shows 46 advancing vs 150 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Kaynes Technology India, Steel Authority of India due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "30 Dec 2026, 10:46 AM",
+  "timestamp": "30 Dec 2026, 11:01 AM",
   "date_tag": "2026-12-30",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@ window.AI_BRIEFING = {
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81642.69,
-      "change_pct": -0.66,
+      "price": 81546.42,
+      "change_pct": -0.77,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "Brent Crude": {
       "symbol": "CL=F",
-      "price": 77.29,
-      "change_pct": -2.08,
+      "price": 77.27,
+      "change_pct": -2.1,
       "status": "down"
     },
     "USD/INR": {
