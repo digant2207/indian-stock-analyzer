@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 28.4,
-  "overall_avg_return_per_trade": -1.27,
+  "overall_win_rate": 28.7,
+  "overall_avg_return_per_trade": -1.22,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -14,11 +14,11 @@ window.backtestData = {
     },
     {
       "symbol": "ACMESOLAR.NS",
-      "total_trades": 19,
-      "win_rate": 42.1,
-      "avg_return": 2.25,
+      "total_trades": 18,
+      "win_rate": 44.4,
+      "avg_return": 2.68,
       "total_wins": 8,
-      "total_losses": 11
+      "total_losses": 10
     },
     {
       "symbol": "AEGISVOPAK.NS",
@@ -78,11 +78,11 @@ window.backtestData = {
     },
     {
       "symbol": "IOLCP.NS",
-      "total_trades": 21,
-      "win_rate": 47.6,
-      "avg_return": 6.93,
+      "total_trades": 20,
+      "win_rate": 50.0,
+      "avg_return": 7.62,
       "total_wins": 10,
-      "total_losses": 11
+      "total_losses": 10
     },
     {
       "symbol": "AWL.NS",
@@ -134,11 +134,11 @@ window.backtestData = {
     },
     {
       "symbol": "BANDHANBNK.NS",
-      "total_trades": 15,
-      "win_rate": 20.0,
-      "avg_return": -4.03,
+      "total_trades": 14,
+      "win_rate": 21.4,
+      "avg_return": -3.95,
       "total_wins": 3,
-      "total_losses": 12
+      "total_losses": 11
     },
     {
       "symbol": "BBL.NS",
