@@ -5,7 +5,7 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25300,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 57 advancing vs 138 declining stocks across 197 scanned equities.",
+    "Universe breadth shows 46 advancing vs 148 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
@@ -20,42 +20,42 @@ window.AI_BRIEFING = {
       "change_pct": 2.0
     },
     {
-      "symbol": "NDRAUTO",
-      "name": "NDR Auto Components Ltd",
-      "current_price": 785.05,
-      "trigger": 798.29,
-      "target1": 879.07,
-      "sl": 717.36,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9798.29 with Accumulation structure.",
-      "change_pct": -0.93
+      "symbol": "INDHOTEL",
+      "name": "Indian Hotels Co",
+      "current_price": 918.4,
+      "trigger": 935.97,
+      "target1": 965.1,
+      "sl": 884.77,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
+      "change_pct": 1.26
     },
     {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1015.7,
-      "trigger": 1039.17,
-      "target1": 1084.17,
-      "sl": 966.4,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
-      "change_pct": -1.77
+      "symbol": "POLICYBZR",
+      "name": "PB Fintech Ltd",
+      "current_price": 1255.7,
+      "trigger": 1282.16,
+      "target1": 1329.66,
+      "sl": 1202.45,
+      "rationale": "High Technical Score (25.0/100), 0.0% to Buy Trigger \u20b91,282.16 with Accumulation structure.",
+      "change_pct": -1.28
     }
   ],
-  "risk_warning": "Defensive alert on Sanstar Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Tata Communications, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 03:46 AM",
+  "timestamp": "31 Dec 2026, 04:01 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25093.55,
-      "change_pct": 0.06,
+      "price": 25122.55,
+      "change_pct": 0.18,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81546.42,
-      "change_pct": -0.77,
-      "status": "down"
+      "price": 81731.66,
+      "change_pct": 0.23,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.84,
-      "change_pct": 0.29,
+      "price": 93.83,
+      "change_pct": 0.28,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 57,
-    "declines": 138,
+    "advances": 46,
+    "declines": 148,
     "total": 197
   }
 };
