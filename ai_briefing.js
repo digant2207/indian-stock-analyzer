@@ -42,7 +42,7 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Voltas Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 11:51 AM",
+  "timestamp": "31 Dec 2026, 12:17 PM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
