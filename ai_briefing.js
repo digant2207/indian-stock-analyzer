@@ -1,61 +1,61 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 24900,
-  "nifty_resistance": 25300,
+  "nifty_support": 24950,
+  "nifty_resistance": 25350,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 69 advancing vs 126 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
+    "Universe breadth shows 76 advancing vs 120 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1246.3,
+      "current_price": 1245.9,
       "trigger": 1225.05,
-      "target1": 1356.97,
-      "sl": 1166.62,
+      "target1": 1356.31,
+      "sl": 1166.41,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 2.83
+      "change_pct": 2.8
     },
     {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1016.75,
-      "trigger": 1039.17,
-      "target1": 1085.58,
-      "sl": 967.19,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
-      "change_pct": -1.67
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 780.0,
+      "trigger": 798.29,
+      "target1": 871.75,
+      "sl": 713.94,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9798.29 with Accumulation structure.",
+      "change_pct": -1.57
     },
     {
       "symbol": "INDHOTEL",
       "name": "Indian Hotels Co",
-      "current_price": 915.55,
+      "current_price": 921.35,
       "trigger": 935.97,
-      "target1": 961.38,
-      "sl": 882.56,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 0.94
+      "target1": 969.11,
+      "sl": 886.96,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
+      "change_pct": 1.58
     }
   ],
   "risk_warning": "Defensive alert on Astral Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 07:16 AM",
+  "timestamp": "31 Dec 2026, 07:31 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25123.4,
-      "change_pct": 0.18,
+      "price": 25159.05,
+      "change_pct": 0.32,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81524.96,
-      "change_pct": -0.03,
-      "status": "down"
+      "price": 81705.95,
+      "change_pct": 0.2,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.75,
-      "change_pct": 0.2,
+      "price": 93.68,
+      "change_pct": 0.12,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 69,
-    "declines": 126,
+    "advances": 76,
+    "declines": 120,
     "total": 197
   }
 };
