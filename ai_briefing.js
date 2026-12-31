@@ -5,19 +5,19 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25350,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 75 advancing vs 118 declining stocks across 197 scanned equities.",
+    "Universe breadth shows 84 advancing vs 112 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1246.2,
+      "current_price": 1255.3,
       "trigger": 1225.05,
-      "target1": 1356.81,
-      "sl": 1166.56,
+      "target1": 1372.06,
+      "sl": 1171.24,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 2.82
+      "change_pct": 3.57
     },
     {
       "symbol": "UNIVPHOTO",
@@ -30,31 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": 0.0
     },
     {
-      "symbol": "NYKAA",
-      "name": "Fsn E-Commerce Ventures Ltd",
-      "current_price": 382.4,
-      "trigger": 387.77,
-      "target1": 397.99,
-      "sl": 371.18,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9387.77 with Accumulation structure.",
-      "change_pct": -0.36
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 778.95,
+      "trigger": 798.29,
+      "target1": 870.25,
+      "sl": 713.21,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9798.29 with Accumulation structure.",
+      "change_pct": -1.7
     }
   ],
-  "risk_warning": "Defensive alert on Astral Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Astral Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 08:16 AM",
+  "timestamp": "31 Dec 2026, 08:31 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25150.45,
-      "change_pct": 0.29,
+      "price": 25156.25,
+      "change_pct": 0.31,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81919.11,
-      "change_pct": 0.46,
+      "price": 81798.6,
+      "change_pct": 0.31,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.71,
-      "change_pct": 0.15,
+      "price": 93.72,
+      "change_pct": 0.16,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 75,
-    "declines": 118,
+    "advances": 84,
+    "declines": 112,
     "total": 197
   }
 };
