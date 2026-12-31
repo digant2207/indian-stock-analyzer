@@ -1,23 +1,23 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25000,
-  "nifty_resistance": 25400,
+  "nifty_support": 24950,
+  "nifty_resistance": 25350,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 87 advancing vs 109 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,000 | Resistance cap at 25,400."
+    "Universe breadth shows 75 advancing vs 118 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1245.7,
+      "current_price": 1246.2,
       "trigger": 1225.05,
-      "target1": 1355.98,
-      "sl": 1166.3,
+      "target1": 1356.81,
+      "sl": 1166.56,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 2.78
+      "change_pct": 2.82
     },
     {
       "symbol": "UNIVPHOTO",
@@ -30,31 +30,31 @@
       "change_pct": 0.0
     },
     {
-      "symbol": "SONACOMS",
-      "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1019.7,
-      "trigger": 1039.17,
-      "target1": 1089.61,
-      "sl": 969.37,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
-      "change_pct": -1.38
+      "symbol": "NYKAA",
+      "name": "Fsn E-Commerce Ventures Ltd",
+      "current_price": 382.4,
+      "trigger": 387.77,
+      "target1": 397.99,
+      "sl": 371.18,
+      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9387.77 with Accumulation structure.",
+      "change_pct": -0.36
     }
   ],
   "risk_warning": "Defensive alert on Astral Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 08:01 AM",
+  "timestamp": "31 Dec 2026, 08:16 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25182.55,
-      "change_pct": 0.41,
+      "price": 25150.45,
+      "change_pct": 0.29,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82040.09,
-      "change_pct": 0.61,
+      "price": 81919.11,
+      "change_pct": 0.46,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.72,
-      "change_pct": 0.16,
+      "price": 93.71,
+      "change_pct": 0.15,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 87,
-    "declines": 109,
+    "advances": 75,
+    "declines": 118,
     "total": 197
   }
 }
