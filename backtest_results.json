@@ -54,11 +54,11 @@
     },
     {
       "symbol": "ANTHEM.NS",
-      "total_trades": 16,
-      "win_rate": 37.5,
-      "avg_return": 0.89,
+      "total_trades": 15,
+      "win_rate": 40.0,
+      "avg_return": 1.37,
       "total_wins": 6,
-      "total_losses": 10
+      "total_losses": 9
     },
     {
       "symbol": "AHCL.NS",
@@ -134,11 +134,11 @@
     },
     {
       "symbol": "BANDHANBNK.NS",
-      "total_trades": 14,
-      "win_rate": 21.4,
-      "avg_return": -3.95,
+      "total_trades": 13,
+      "win_rate": 23.1,
+      "avg_return": -3.86,
       "total_wins": 3,
-      "total_losses": 11
+      "total_losses": 10
     },
     {
       "symbol": "BBL.NS",
@@ -190,19 +190,19 @@
     },
     {
       "symbol": "CAMS.NS",
-      "total_trades": 11,
-      "win_rate": 36.4,
-      "avg_return": -1.94,
+      "total_trades": 12,
+      "win_rate": 33.3,
+      "avg_return": -2.22,
       "total_wins": 4,
-      "total_losses": 7
+      "total_losses": 8
     },
     {
       "symbol": "CANBK.NS",
-      "total_trades": 4,
+      "total_trades": 5,
       "win_rate": 0.0,
-      "avg_return": -5.2,
+      "avg_return": -5.35,
       "total_wins": 0,
-      "total_losses": 4
+      "total_losses": 5
     }
   ]
 }

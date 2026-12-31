@@ -5,51 +5,51 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25300,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 64 advancing vs 133 declining stocks across 197 scanned equities.",
+    "Universe breadth shows 57 advancing vs 138 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
     {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 253.88,
-      "trigger": 248.14,
-      "target1": 274.92,
-      "sl": 238.73,
-      "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9248.14 with Accumulation structure.",
-      "change_pct": 3.49
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 688.5,
+      "trigger": 678.37,
+      "target1": 887.52,
+      "sl": 545.2,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9678.37 with Accumulation structure.",
+      "change_pct": 2.0
     },
     {
-      "symbol": "YESBANK",
-      "name": "Yes Bank Ltd",
-      "current_price": 22.02,
-      "trigger": 21.42,
-      "target1": 27.27,
-      "sl": 18.24,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b921.42 with Accumulation structure.",
-      "change_pct": 3.82
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 785.05,
+      "trigger": 798.29,
+      "target1": 879.07,
+      "sl": 717.36,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9798.29 with Accumulation structure.",
+      "change_pct": -0.93
     },
     {
-      "symbol": "NYKAA",
-      "name": "Fsn E-Commerce Ventures Ltd",
-      "current_price": 383.8,
-      "trigger": 387.77,
-      "target1": 400.8,
-      "sl": 371.56,
-      "rationale": "High Technical Score (44.0/100), 0.0% to Buy Trigger \u20b9387.77 with Accumulation structure.",
-      "change_pct": 2.62
+      "symbol": "SONACOMS",
+      "name": "Sona Blw Precision Forgings Ltd",
+      "current_price": 1015.7,
+      "trigger": 1039.17,
+      "target1": 1084.17,
+      "sl": 966.4,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
+      "change_pct": -1.77
     }
   ],
-  "risk_warning": "Defensive alert on Kaynes Technology India, Steel Authority of India due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Sanstar Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 03:31 AM",
+  "timestamp": "31 Dec 2026, 03:46 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25078.65,
-      "change_pct": -0.78,
-      "status": "down"
+      "price": 25093.55,
+      "change_pct": 0.06,
+      "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.83,
-      "change_pct": 0.28,
+      "price": 93.84,
+      "change_pct": 0.29,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 64,
-    "declines": 133,
+    "advances": 57,
+    "declines": 138,
     "total": 197
   }
 };
