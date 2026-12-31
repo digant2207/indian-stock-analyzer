@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
   "nifty_support": 24900,
-  "nifty_resistance": 25350,
+  "nifty_resistance": 25300,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 67 advancing vs 129 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,350."
+    "Universe breadth shows 58 advancing vs 136 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 784.05,
+      "current_price": 782.2,
       "trigger": 798.29,
-      "target1": 877.6,
-      "sl": 716.69,
+      "target1": 874.91,
+      "sl": 715.45,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9798.29 with Accumulation structure.",
-      "change_pct": -1.06
+      "change_pct": -1.29
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Ltd",
-      "current_price": 342.65,
+      "current_price": 342.3,
       "trigger": 348.09,
-      "target1": 404.93,
-      "sl": 297.81,
+      "target1": 404.46,
+      "sl": 297.55,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9348.09 with Accumulation structure.",
-      "change_pct": 1.74
+      "change_pct": 1.63
     },
     {
       "symbol": "INDHOTEL",
       "name": "Indian Hotels Co",
-      "current_price": 917.25,
+      "current_price": 918.95,
       "trigger": 935.97,
-      "target1": 963.58,
-      "sl": 883.89,
+      "target1": 965.84,
+      "sl": 885.19,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 1.13
+      "change_pct": 1.32
     }
   ],
-  "risk_warning": "Defensive alert on Tata Communications, Astral Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Astral Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 04:46 AM",
+  "timestamp": "31 Dec 2026, 05:01 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25125.15,
-      "change_pct": 0.19,
+      "price": 25090.25,
+      "change_pct": 0.05,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81575.67,
-      "change_pct": 0.04,
+      "price": 81740.55,
+      "change_pct": 0.24,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.89,
-      "change_pct": 0.34,
+      "price": 93.86,
+      "change_pct": 0.3,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 67,
-    "declines": 129,
+    "advances": 58,
+    "declines": 136,
     "total": 197
   }
 };
