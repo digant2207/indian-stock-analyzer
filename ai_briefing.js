@@ -5,29 +5,29 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25450,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 127 advancing vs 69 declining stocks across 197 scanned equities.",
+    "Universe breadth shows 136 advancing vs 60 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,450."
   ],
   "top_setups": [
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1255.7,
+      "current_price": 1249.3,
       "trigger": 1225.05,
-      "target1": 1372.73,
-      "sl": 1171.44,
+      "target1": 1361.96,
+      "sl": 1168.18,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 3.61
+      "change_pct": 3.08
     },
     {
       "symbol": "JYOTICNC",
       "name": "Jyoti CNC Automation Ltd",
-      "current_price": 1232.1,
+      "current_price": 1226.3,
       "trigger": 1225.35,
-      "target1": 1316.16,
-      "sl": 1171.58,
+      "target1": 1306.78,
+      "sl": 1168.36,
       "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b91,225.35 with Accumulation structure.",
-      "change_pct": 2.29
+      "change_pct": 1.81
     },
     {
       "symbol": "UNIVPHOTO",
@@ -42,19 +42,19 @@ window.AI_BRIEFING = {
   ],
   "risk_warning": "Defensive alert on Voltas Ltd, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 09:46 AM",
+  "timestamp": "31 Dec 2026, 10:01 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25249.9,
-      "change_pct": 0.68,
+      "price": 25260.4,
+      "change_pct": 0.72,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81970.6,
-      "change_pct": 0.52,
+      "price": 82081.21,
+      "change_pct": 0.66,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.55,
-      "change_pct": -0.02,
+      "price": 93.46,
+      "change_pct": -0.12,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 127,
-    "declines": 69,
+    "advances": 136,
+    "declines": 60,
     "total": 197
   }
 };
