@@ -5,56 +5,56 @@
   "nifty_resistance": 25300,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 60 advancing vs 136 declining stocks across 197 scanned equities.",
+    "Universe breadth shows 59 advancing vs 136 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
     {
-      "symbol": "INDHOTEL",
-      "name": "Indian Hotels Co",
-      "current_price": 914.15,
-      "trigger": 935.97,
-      "target1": 959.6,
-      "sl": 881.43,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 0.79
+      "symbol": "TORNTPOWER",
+      "name": "Torrent Power Ltd",
+      "current_price": 1247.0,
+      "trigger": 1225.05,
+      "target1": 1358.13,
+      "sl": 1166.98,
+      "rationale": "High Technical Score (39.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
+      "change_pct": 2.89
     },
     {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Ltd",
-      "current_price": 340.1,
-      "trigger": 348.09,
-      "target1": 401.53,
-      "sl": 295.87,
-      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b9348.09 with Accumulation structure.",
-      "change_pct": 0.98
+      "symbol": "INDHOTEL",
+      "name": "Indian Hotels Co",
+      "current_price": 915.05,
+      "trigger": 935.97,
+      "target1": 960.74,
+      "sl": 882.16,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
+      "change_pct": 0.89
     },
     {
       "symbol": "NYKAA",
       "name": "Fsn E-Commerce Ventures Ltd",
-      "current_price": 378.95,
+      "current_price": 379.85,
       "trigger": 387.77,
-      "target1": 394.03,
-      "sl": 368.09,
+      "target1": 394.99,
+      "sl": 368.95,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9387.77 with Accumulation structure.",
-      "change_pct": -1.26
+      "change_pct": -1.03
     }
   ],
   "risk_warning": "Defensive alert on Astral Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 06:31 AM",
+  "timestamp": "31 Dec 2026, 06:46 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25094.6,
-      "change_pct": 0.06,
+      "price": 25079.5,
+      "change_pct": 0.0,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81578.9,
-      "change_pct": 0.04,
+      "price": 81597.14,
+      "change_pct": 0.06,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.75,
-      "change_pct": 0.19,
+      "price": 93.74,
+      "change_pct": 0.17,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,7 +83,7 @@
     }
   },
   "market_breadth": {
-    "advances": 60,
+    "advances": 59,
     "declines": 136,
     "total": 197
   }
