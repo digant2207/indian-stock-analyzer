@@ -1,12 +1,12 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 24900,
-  "nifty_resistance": 25300,
+  "nifty_support": 24950,
+  "nifty_resistance": 25350,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 46 advancing vs 148 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
+    "Universe breadth shows 55 advancing vs 141 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
   ],
   "top_setups": [
     {
@@ -22,39 +22,39 @@ window.AI_BRIEFING = {
     {
       "symbol": "INDHOTEL",
       "name": "Indian Hotels Co",
-      "current_price": 918.4,
+      "current_price": 914.05,
       "trigger": 935.97,
-      "target1": 965.1,
-      "sl": 884.77,
+      "target1": 959.48,
+      "sl": 881.34,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 1.26
+      "change_pct": 0.78
     },
     {
       "symbol": "POLICYBZR",
       "name": "PB Fintech Ltd",
-      "current_price": 1255.7,
+      "current_price": 1255.8,
       "trigger": 1282.16,
-      "target1": 1329.66,
-      "sl": 1202.45,
+      "target1": 1329.79,
+      "sl": 1202.53,
       "rationale": "High Technical Score (25.0/100), 0.0% to Buy Trigger \u20b91,282.16 with Accumulation structure.",
-      "change_pct": -1.28
+      "change_pct": -1.27
     }
   ],
   "risk_warning": "Defensive alert on Tata Communications, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 04:01 AM",
+  "timestamp": "31 Dec 2026, 04:16 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25122.55,
-      "change_pct": 0.18,
+      "price": 25126.5,
+      "change_pct": 0.19,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81731.66,
-      "change_pct": 0.23,
+      "price": 81772.0,
+      "change_pct": 0.28,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.83,
-      "change_pct": 0.28,
+      "price": 93.88,
+      "change_pct": 0.32,
       "status": "up"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 46,
-    "declines": 148,
+    "advances": 55,
+    "declines": 141,
     "total": 197
   }
 };
