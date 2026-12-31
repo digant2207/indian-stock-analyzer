@@ -1,12 +1,12 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 24950,
-  "nifty_resistance": 25350,
+  "nifty_support": 24900,
+  "nifty_resistance": 25300,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 55 advancing vs 141 declining stocks across 197 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 24,950 | Resistance cap at 25,350."
+    "Universe breadth shows 64 advancing vs 133 declining stocks across 197 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
     {
@@ -22,38 +22,38 @@ window.AI_BRIEFING = {
     {
       "symbol": "INDHOTEL",
       "name": "Indian Hotels Co",
-      "current_price": 914.05,
+      "current_price": 918.8,
       "trigger": 935.97,
-      "target1": 959.48,
-      "sl": 881.34,
+      "target1": 965.64,
+      "sl": 885.08,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 0.78
+      "change_pct": 1.3
     },
     {
-      "symbol": "POLICYBZR",
-      "name": "PB Fintech Ltd",
-      "current_price": 1255.8,
-      "trigger": 1282.16,
-      "target1": 1329.79,
-      "sl": 1202.53,
-      "rationale": "High Technical Score (25.0/100), 0.0% to Buy Trigger \u20b91,282.16 with Accumulation structure.",
-      "change_pct": -1.27
+      "symbol": "STAR",
+      "name": "Strides Pharma Science Ltd",
+      "current_price": 980.05,
+      "trigger": 1003.9,
+      "target1": 1029.75,
+      "sl": 944.27,
+      "rationale": "High Technical Score (23.0/100), 0.0% to Buy Trigger \u20b91,003.90 with Accumulation structure.",
+      "change_pct": 0.68
     }
   ],
-  "risk_warning": "Defensive alert on Tata Communications, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Tata Communications, Astral Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 04:16 AM",
+  "timestamp": "31 Dec 2026, 04:31 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25126.5,
-      "change_pct": 0.19,
+      "price": 25083.55,
+      "change_pct": 0.02,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81772.0,
+      "price": 81777.31,
       "change_pct": 0.28,
       "status": "up"
     },
@@ -71,7 +71,7 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.88,
+      "price": 93.87,
       "change_pct": 0.32,
       "status": "up"
     },
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 55,
-    "declines": 141,
+    "advances": 64,
+    "declines": 133,
     "total": 197
   }
 };
