@@ -5,56 +5,56 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25300,
   "executive_bullets": [
     "US Markets closed down 0.84% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 63 advancing vs 132 declining stocks across 197 scanned equities.",
+    "Universe breadth shows 60 advancing vs 136 declining stocks across 197 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 24,900 | Resistance cap at 25,300."
   ],
   "top_setups": [
     {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Ltd",
-      "current_price": 342.4,
-      "trigger": 348.09,
-      "target1": 404.59,
-      "sl": 297.62,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9348.09 with Accumulation structure.",
-      "change_pct": 1.66
-    },
-    {
       "symbol": "INDHOTEL",
       "name": "Indian Hotels Co",
-      "current_price": 913.6,
+      "current_price": 914.15,
       "trigger": 935.97,
-      "target1": 958.91,
-      "sl": 880.97,
+      "target1": 959.6,
+      "sl": 881.43,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 0.73
+      "change_pct": 0.79
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "name": "Engineers India Ltd",
+      "current_price": 340.1,
+      "trigger": 348.09,
+      "target1": 401.53,
+      "sl": 295.87,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b9348.09 with Accumulation structure.",
+      "change_pct": 0.98
     },
     {
       "symbol": "NYKAA",
       "name": "Fsn E-Commerce Ventures Ltd",
-      "current_price": 378.9,
+      "current_price": 378.95,
       "trigger": 387.77,
-      "target1": 393.98,
-      "sl": 368.04,
+      "target1": 394.03,
+      "sl": 368.09,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b9387.77 with Accumulation structure.",
-      "change_pct": -1.28
+      "change_pct": -1.26
     }
   ],
-  "risk_warning": "Defensive alert on Astral Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Astral Ltd, Tata Communications due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "31 Dec 2026, 06:16 AM",
+  "timestamp": "31 Dec 2026, 06:31 AM",
   "date_tag": "2026-12-31",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25088.65,
-      "change_pct": 0.04,
+      "price": 25094.6,
+      "change_pct": 0.06,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81566.38,
-      "change_pct": 0.02,
+      "price": 81578.9,
+      "change_pct": 0.04,
       "status": "up"
     },
     "S&P 500": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 63,
-    "declines": 132,
+    "advances": 60,
+    "declines": 136,
     "total": 197
   }
 };
