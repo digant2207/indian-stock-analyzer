@@ -5,19 +5,19 @@
   "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 114 advancing vs 81 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 115 advancing vs 78 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1200.6,
+      "current_price": 1206.0,
       "trigger": 1097.19,
-      "target1": 1476.54,
-      "sl": 1001.92,
+      "target1": 1485.42,
+      "sl": 1004.82,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
-      "change_pct": 14.22
+      "change_pct": 14.74
     },
     {
       "symbol": "KOKUYOCMLN",
@@ -42,20 +42,20 @@
   ],
   "risk_warning": "Defensive alert on Delhivery, Kalyani Investment Company Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 09:59 AM",
+  "timestamp": "01 Jan 2027, 10:01 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25293.95,
-      "change_pct": -0.06,
+      "price": 25292.8,
+      "change_pct": -0.07,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82230.25,
-      "change_pct": -0.02,
-      "status": "down"
+      "price": 82249.19,
+      "change_pct": 0.0,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,8 +71,8 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.56,
-      "change_pct": -0.13,
+      "price": 93.55,
+      "change_pct": -0.14,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 114,
-    "declines": 81,
+    "advances": 115,
+    "declines": 78,
     "total": 196
   }
 }
