@@ -5,56 +5,56 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 123 advancing vs 71 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 127 advancing vs 67 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1218.3,
+      "current_price": 1216.7,
       "trigger": 1225.05,
-      "target1": 1312.69,
-      "sl": 1150.34,
+      "target1": 1310.31,
+      "sl": 1149.3,
       "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 0.52
-    },
-    {
-      "symbol": "KOKUYOCMLN",
-      "name": "Kokuyo Camlin Ltd",
-      "current_price": 70.49,
-      "trigger": 72.04,
-      "target1": 76.57,
-      "sl": 66.11,
-      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 2.74
+      "change_pct": 0.39
     },
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 251.85,
+      "current_price": 251.76,
       "trigger": 254.39,
-      "target1": 275.76,
-      "sl": 234.63,
+      "target1": 275.64,
+      "sl": 234.57,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 1.14
+      "change_pct": 1.11
+    },
+    {
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 787.1,
+      "trigger": 800.85,
+      "target1": 889.15,
+      "sl": 713.63,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
+      "change_pct": -0.15
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 07:01 AM",
+  "timestamp": "01 Jan 2027, 07:16 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25308.4,
-      "change_pct": -0.01,
-      "status": "down"
+      "price": 25318.3,
+      "change_pct": 0.03,
+      "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82288.63,
-      "change_pct": 0.05,
+      "price": 82297.67,
+      "change_pct": 0.06,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.62,
-      "change_pct": -0.06,
+      "price": 93.67,
+      "change_pct": -0.02,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 123,
-    "declines": 71,
+    "advances": 127,
+    "declines": 67,
     "total": 196
   }
 };
