@@ -12,49 +12,49 @@ window.AI_BRIEFING = {
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1216.7,
+      "current_price": 1213.0,
       "trigger": 1225.05,
-      "target1": 1310.31,
-      "sl": 1149.3,
+      "target1": 1304.88,
+      "sl": 1146.85,
       "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 0.39
+      "change_pct": 0.08
+    },
+    {
+      "symbol": "KOKUYOCMLN",
+      "name": "Kokuyo Camlin Ltd",
+      "current_price": 70.49,
+      "trigger": 72.04,
+      "target1": 76.57,
+      "sl": 66.11,
+      "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
+      "change_pct": 2.74
     },
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 251.76,
+      "current_price": 251.5,
       "trigger": 254.39,
-      "target1": 275.64,
-      "sl": 234.57,
+      "target1": 275.27,
+      "sl": 234.39,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 1.11
-    },
-    {
-      "symbol": "NDRAUTO",
-      "name": "NDR Auto Components Ltd",
-      "current_price": 787.1,
-      "trigger": 800.85,
-      "target1": 889.15,
-      "sl": 713.63,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
-      "change_pct": -0.15
+      "change_pct": 1.0
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 07:16 AM",
+  "timestamp": "01 Jan 2027, 07:31 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25318.3,
-      "change_pct": 0.03,
-      "status": "up"
+      "price": 25298.75,
+      "change_pct": -0.04,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82297.67,
-      "change_pct": 0.06,
+      "price": 82317.93,
+      "change_pct": 0.08,
       "status": "up"
     },
     "S&P 500": {
@@ -71,9 +71,9 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.67,
-      "change_pct": -0.02,
-      "status": "down"
+      "price": 93.68,
+      "change_pct": -0.0,
+      "status": "up"
     },
     "Brent Crude": {
       "symbol": "CL=F",
