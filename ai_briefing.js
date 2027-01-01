@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25100,
-  "nifty_resistance": 25550,
+  "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 130 advancing vs 66 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,550."
+    "Universe breadth shows 132 advancing vs 62 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1160.0,
+      "current_price": 1181.5,
       "trigger": 1097.19,
-      "target1": 1428.68,
-      "sl": 966.55,
+      "target1": 1462.52,
+      "sl": 979.17,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
-      "change_pct": 10.1
+      "change_pct": 12.14
     },
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1215.1,
+      "current_price": 1210.1,
       "trigger": 1225.05,
-      "target1": 1307.95,
-      "sl": 1148.25,
+      "target1": 1300.7,
+      "sl": 1144.87,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 0.26
+      "change_pct": -0.16
     },
     {
       "symbol": "KOKUYOCMLN",
       "name": "Kokuyo Camlin Ltd",
-      "current_price": 71.16,
+      "current_price": 71.15,
       "trigger": 72.04,
-      "target1": 77.59,
+      "target1": 77.57,
       "sl": 66.53,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 3.72
+      "change_pct": 3.7
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 07:46 AM",
+  "timestamp": "01 Jan 2027, 08:01 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25326.9,
-      "change_pct": 0.07,
+      "price": 25320.6,
+      "change_pct": 0.04,
       "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82254.67,
-      "change_pct": 0.01,
+      "price": 82313.34,
+      "change_pct": 0.08,
       "status": "up"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.67,
-      "change_pct": -0.01,
+      "price": 93.64,
+      "change_pct": -0.04,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 130,
-    "declines": 66,
+    "advances": 132,
+    "declines": 62,
     "total": 196
   }
 };
