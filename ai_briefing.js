@@ -1,60 +1,60 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25050,
+  "nifty_support": 25100,
   "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 107 advancing vs 88 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,500."
+    "Universe breadth shows 102 advancing vs 93 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "KOKUYOCMLN",
       "name": "Kokuyo Camlin Ltd",
-      "current_price": 70.52,
+      "current_price": 70.41,
       "trigger": 72.04,
-      "target1": 76.62,
-      "sl": 66.13,
+      "target1": 76.45,
+      "sl": 66.06,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 2.78
+      "change_pct": 2.62
     },
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 251.7,
+      "current_price": 251.4,
       "trigger": 254.39,
-      "target1": 275.55,
-      "sl": 234.53,
+      "target1": 275.13,
+      "sl": 234.32,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 1.08
+      "change_pct": 0.96
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 783.55,
+      "current_price": 786.35,
       "trigger": 800.85,
-      "target1": 884.22,
-      "sl": 711.07,
+      "target1": 888.1,
+      "sl": 713.09,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
-      "change_pct": -0.6
+      "change_pct": -0.24
     }
   ],
-  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Delhivery, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 06:16 AM",
+  "timestamp": "01 Jan 2027, 06:31 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25277.15,
+      "price": 25277.3,
       "change_pct": -0.13,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82156.37,
-      "change_pct": -0.11,
+      "price": 82196.64,
+      "change_pct": -0.06,
       "status": "down"
     },
     "S&P 500": {
@@ -71,7 +71,7 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.64,
+      "price": 93.65,
       "change_pct": -0.04,
       "status": "down"
     },
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 107,
-    "declines": 88,
+    "advances": 102,
+    "declines": 93,
     "total": 196
   }
 };
