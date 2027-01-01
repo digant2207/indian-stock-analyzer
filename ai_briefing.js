@@ -5,56 +5,56 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25450,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 95 advancing vs 100 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 104 advancing vs 91 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,450."
   ],
   "top_setups": [
     {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Ltd",
-      "current_price": 688.5,
-      "trigger": 691.94,
-      "target1": 876.9,
-      "sl": 552.85,
-      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9691.94 with Accumulation structure.",
-      "change_pct": 0.0
-    },
-    {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 786.3,
+      "current_price": 786.65,
       "trigger": 800.85,
-      "target1": 888.03,
-      "sl": 713.06,
+      "target1": 888.52,
+      "sl": 713.3,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
-      "change_pct": -0.25
+      "change_pct": -0.2
     },
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 249.48,
+      "current_price": 249.3,
       "trigger": 254.39,
-      "target1": 272.49,
-      "sl": 232.92,
+      "target1": 272.24,
+      "sl": 232.78,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 0.19
+      "change_pct": 0.12
+    },
+    {
+      "symbol": "SONACOMS",
+      "name": "Sona Blw Precision Forgings Ltd",
+      "current_price": 1022.9,
+      "trigger": 1039.17,
+      "target1": 1094.08,
+      "sl": 971.65,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
+      "change_pct": -1.07
     }
   ],
-  "risk_warning": "Defensive alert on Bajaj Finance Ltd, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, Bajaj Finance Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 04:31 AM",
+  "timestamp": "01 Jan 2027, 04:46 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25229.3,
-      "change_pct": -0.32,
+      "price": 25252.55,
+      "change_pct": -0.23,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 81896.82,
-      "change_pct": -0.43,
+      "price": 82087.12,
+      "change_pct": -0.2,
       "status": "down"
     },
     "S&P 500": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 95,
-    "declines": 100,
+    "advances": 104,
+    "declines": 91,
     "total": 196
   }
 };
