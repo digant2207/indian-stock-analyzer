@@ -5,19 +5,19 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 115 advancing vs 80 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 119 advancing vs 75 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1177.5,
+      "current_price": 1216.7,
       "trigger": 1097.19,
-      "target1": 1439.25,
-      "sl": 989.04,
+      "target1": 1503.15,
+      "sl": 1010.46,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
-      "change_pct": 12.03
+      "change_pct": 15.75
     },
     {
       "symbol": "KOKUYOCMLN",
@@ -30,31 +30,31 @@ window.AI_BRIEFING = {
       "change_pct": 3.6
     },
     {
-      "symbol": "NDRAUTO",
-      "name": "NDR Auto Components Ltd",
-      "current_price": 795.65,
-      "trigger": 800.85,
-      "target1": 902.95,
-      "sl": 718.39,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
-      "change_pct": 1.75
+      "symbol": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "current_price": 250.11,
+      "trigger": 254.39,
+      "target1": 273.34,
+      "sl": 233.39,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
+      "change_pct": 0.45
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Kalyani Investment Company Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 09:31 AM",
+  "timestamp": "01 Jan 2027, 09:46 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25298.6,
-      "change_pct": -0.04,
+      "price": 25303.1,
+      "change_pct": -0.03,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82179.65,
-      "change_pct": -0.08,
+      "price": 82226.75,
+      "change_pct": -0.03,
       "status": "down"
     },
     "S&P 500": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 115,
-    "declines": 80,
+    "advances": 119,
+    "declines": 75,
     "total": 196
   }
 };
