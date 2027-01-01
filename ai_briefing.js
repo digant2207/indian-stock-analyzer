@@ -1,55 +1,55 @@
 window.AI_BRIEFING = {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25100,
-  "nifty_resistance": 25500,
+  "nifty_support": 25000,
+  "nifty_resistance": 25400,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 89 advancing vs 106 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
+    "Universe breadth shows 58 advancing vs 136 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,000 | Resistance cap at 25,400."
   ],
   "top_setups": [
     {
-      "symbol": "JYOTICNC",
-      "name": "Jyoti CNC Automation Ltd",
-      "current_price": 1229.8,
-      "trigger": 1225.35,
-      "target1": 1312.41,
-      "sl": 1170.32,
-      "rationale": "High Technical Score (41.0/100), 0.0% to Buy Trigger \u20b91,225.35 with Accumulation structure.",
-      "change_pct": 2.1
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Ltd",
+      "current_price": 688.5,
+      "trigger": 691.94,
+      "target1": 876.9,
+      "sl": 552.85,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b9691.94 with Accumulation structure.",
+      "change_pct": 0.0
     },
     {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 249.0,
-      "trigger": 255.15,
-      "target1": 271.02,
-      "sl": 233.15,
-      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9255.15 with Accumulation structure.",
-      "change_pct": -1.92
+      "symbol": "SONACOMS",
+      "name": "Sona Blw Precision Forgings Ltd",
+      "current_price": 1020.8,
+      "trigger": 1039.17,
+      "target1": 1091.13,
+      "sl": 970.16,
+      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
+      "change_pct": -1.28
     },
     {
       "symbol": "INDHOTEL",
       "name": "Indian Hotels Co",
-      "current_price": 925.3,
+      "current_price": 920.2,
       "trigger": 935.97,
-      "target1": 974.7,
-      "sl": 889.73,
+      "target1": 969.58,
+      "sl": 884.65,
       "rationale": "High Technical Score (40.0/100), 0.0% to Buy Trigger \u20b9935.97 with Accumulation structure.",
-      "change_pct": 2.02
+      "change_pct": -0.55
     }
   ],
-  "risk_warning": "Defensive alert on L&T Finance Ltd, Bilcare Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on LG Balakrishnan & Bros Ltd, Chemcon Speciality Chemicals Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 03:31 AM",
+  "timestamp": "01 Jan 2027, 03:46 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25309.9,
-      "change_pct": 0.92,
-      "status": "up"
+      "price": 25198.35,
+      "change_pct": -0.44,
+      "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.54,
-      "change_pct": -0.15,
+      "price": 93.64,
+      "change_pct": -0.04,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 89,
-    "declines": 106,
+    "advances": 58,
+    "declines": 136,
     "total": 196
   }
 };

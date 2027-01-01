@@ -1,8 +1,8 @@
 window.backtestData = {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 31.3,
-  "overall_avg_return_per_trade": -0.04,
+  "overall_win_rate": 31.6,
+  "overall_avg_return_per_trade": 0.0,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -54,11 +54,11 @@ window.backtestData = {
     },
     {
       "symbol": "ANTHEM.NS",
-      "total_trades": 15,
-      "win_rate": 40.0,
-      "avg_return": 1.37,
+      "total_trades": 14,
+      "win_rate": 42.9,
+      "avg_return": 1.83,
       "total_wins": 6,
-      "total_losses": 9
+      "total_losses": 8
     },
     {
       "symbol": "AHCL.NS",
@@ -134,11 +134,11 @@ window.backtestData = {
     },
     {
       "symbol": "BANDHANBNK.NS",
-      "total_trades": 13,
-      "win_rate": 23.1,
-      "avg_return": -3.86,
+      "total_trades": 12,
+      "win_rate": 25.0,
+      "avg_return": -3.69,
       "total_wins": 3,
-      "total_losses": 10
+      "total_losses": 9
     },
     {
       "symbol": "BBL.NS",
@@ -182,11 +182,11 @@ window.backtestData = {
     },
     {
       "symbol": "BOROSCI.NS",
-      "total_trades": 12,
-      "win_rate": 33.3,
-      "avg_return": 0.04,
+      "total_trades": 11,
+      "win_rate": 36.4,
+      "avg_return": 0.55,
       "total_wins": 4,
-      "total_losses": 8
+      "total_losses": 7
     },
     {
       "symbol": "CAMS.NS",
