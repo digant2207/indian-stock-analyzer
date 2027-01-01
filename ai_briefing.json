@@ -42,7 +42,7 @@
   ],
   "risk_warning": "Defensive alert on Delhivery, Kalyani Investment Company Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 10:46 AM",
+  "timestamp": "01 Jan 2027, 11:01 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
@@ -53,8 +53,8 @@
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82154.55,
-      "change_pct": -0.12,
+      "price": 82228.83,
+      "change_pct": -0.02,
       "status": "down"
     },
     "S&P 500": {
