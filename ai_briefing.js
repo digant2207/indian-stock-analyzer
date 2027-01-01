@@ -2,59 +2,59 @@ window.AI_BRIEFING = {
   "stance": "RANGEBOUND NEUTRAL",
   "stance_summary": "Mixed global cues point to rangebound consolidation; focus strictly on volume-backed individual breakouts.",
   "nifty_support": 25100,
-  "nifty_resistance": 25500,
+  "nifty_resistance": 25550,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 127 advancing vs 67 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
+    "Universe breadth shows 130 advancing vs 66 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,550."
   ],
   "top_setups": [
     {
+      "symbol": "JPOLYINVST",
+      "name": "Jindal Poly Investment & Finance Co Ltd",
+      "current_price": 1160.0,
+      "trigger": 1097.19,
+      "target1": 1428.68,
+      "sl": 966.55,
+      "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
+      "change_pct": 10.1
+    },
+    {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1213.0,
+      "current_price": 1215.1,
       "trigger": 1225.05,
-      "target1": 1304.88,
-      "sl": 1146.85,
-      "rationale": "High Technical Score (31.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": 0.08
+      "target1": 1307.95,
+      "sl": 1148.25,
+      "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
+      "change_pct": 0.26
     },
     {
       "symbol": "KOKUYOCMLN",
       "name": "Kokuyo Camlin Ltd",
-      "current_price": 70.49,
+      "current_price": 71.16,
       "trigger": 72.04,
-      "target1": 76.57,
-      "sl": 66.11,
+      "target1": 77.59,
+      "sl": 66.53,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 2.74
-    },
-    {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 251.5,
-      "trigger": 254.39,
-      "target1": 275.27,
-      "sl": 234.39,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 1.0
+      "change_pct": 3.72
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 07:31 AM",
+  "timestamp": "01 Jan 2027, 07:46 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25298.75,
-      "change_pct": -0.04,
-      "status": "down"
+      "price": 25326.9,
+      "change_pct": 0.07,
+      "status": "up"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82317.93,
-      "change_pct": 0.08,
+      "price": 82254.67,
+      "change_pct": 0.01,
       "status": "up"
     },
     "S&P 500": {
@@ -71,9 +71,9 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.68,
-      "change_pct": -0.0,
-      "status": "up"
+      "price": 93.67,
+      "change_pct": -0.01,
+      "status": "down"
     },
     "Brent Crude": {
       "symbol": "CL=F",
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 127,
-    "declines": 67,
+    "advances": 130,
+    "declines": 66,
     "total": 196
   }
 };
