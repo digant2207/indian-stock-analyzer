@@ -12,50 +12,50 @@ window.AI_BRIEFING = {
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1194.0,
+      "current_price": 1190.0,
       "trigger": 1097.19,
-      "target1": 1482.63,
-      "sl": 986.18,
+      "target1": 1476.16,
+      "sl": 983.96,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
-      "change_pct": 13.33
+      "change_pct": 12.95
     },
     {
       "symbol": "TORNTPOWER",
       "name": "Torrent Power Ltd",
-      "current_price": 1208.8,
+      "current_price": 1210.0,
       "trigger": 1225.05,
-      "target1": 1298.85,
-      "sl": 1143.96,
+      "target1": 1300.56,
+      "sl": 1144.8,
       "rationale": "High Technical Score (35.0/100), 0.0% to Buy Trigger \u20b91,225.05 with Accumulation structure.",
-      "change_pct": -0.26
+      "change_pct": -0.17
     },
     {
       "symbol": "KOKUYOCMLN",
       "name": "Kokuyo Camlin Ltd",
-      "current_price": 70.65,
+      "current_price": 70.69,
       "trigger": 72.04,
-      "target1": 76.81,
-      "sl": 66.21,
+      "target1": 76.87,
+      "sl": 66.24,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 2.97
+      "change_pct": 3.03
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Acme Solar Holdings Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 08:16 AM",
+  "timestamp": "01 Jan 2027, 08:31 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25265.55,
-      "change_pct": -0.18,
+      "price": 25253.15,
+      "change_pct": -0.22,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82306.75,
-      "change_pct": 0.07,
-      "status": "up"
+      "price": 82116.97,
+      "change_pct": -0.16,
+      "status": "down"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,8 +71,8 @@ window.AI_BRIEFING = {
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.61,
-      "change_pct": -0.08,
+      "price": 93.63,
+      "change_pct": -0.05,
       "status": "down"
     },
     "Brent Crude": {
