@@ -1,8 +1,8 @@
 {
   "strategy_name": "20-Day Range Breakout & Volume Expansion",
   "tested_symbols_count": 25,
-  "overall_win_rate": 28.6,
-  "overall_avg_return_per_trade": -1.23,
+  "overall_win_rate": 31.3,
+  "overall_avg_return_per_trade": -0.04,
   "symbol_details": [
     {
       "symbol": "ACE.NS",
@@ -125,12 +125,12 @@
       "total_losses": 3
     },
     {
-      "symbol": "BALUFORGE.NS",
-      "total_trades": 16,
-      "win_rate": 18.8,
-      "avg_return": -5.06,
-      "total_wins": 3,
-      "total_losses": 13
+      "symbol": "CUPID.NS",
+      "total_trades": 24,
+      "win_rate": 62.5,
+      "avg_return": 18.11,
+      "total_wins": 15,
+      "total_losses": 9
     },
     {
       "symbol": "BANDHANBNK.NS",
@@ -197,12 +197,12 @@
       "total_losses": 8
     },
     {
-      "symbol": "CANBK.NS",
-      "total_trades": 5,
-      "win_rate": 0.0,
-      "avg_return": -5.35,
-      "total_wins": 0,
-      "total_losses": 5
+      "symbol": "GNA.NS",
+      "total_trades": 13,
+      "win_rate": 23.1,
+      "avg_return": 1.03,
+      "total_wins": 3,
+      "total_losses": 10
     }
   ]
 }
