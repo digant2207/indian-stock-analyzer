@@ -5,56 +5,56 @@
   "nifty_resistance": 25500,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 119 advancing vs 75 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 114 advancing vs 81 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
   ],
   "top_setups": [
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1216.7,
+      "current_price": 1200.6,
       "trigger": 1097.19,
-      "target1": 1503.15,
-      "sl": 1010.46,
+      "target1": 1476.54,
+      "sl": 1001.92,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
-      "change_pct": 15.75
+      "change_pct": 14.22
     },
     {
       "symbol": "KOKUYOCMLN",
       "name": "Kokuyo Camlin Ltd",
-      "current_price": 70.87,
+      "current_price": 71.42,
       "trigger": 72.04,
-      "target1": 77.14,
-      "sl": 66.35,
+      "target1": 77.99,
+      "sl": 66.69,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 3.6
+      "change_pct": 4.4
     },
     {
-      "symbol": "GROWW",
-      "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 250.11,
-      "trigger": 254.39,
-      "target1": 273.34,
-      "sl": 233.39,
-      "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 0.45
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Ltd",
+      "current_price": 789.75,
+      "trigger": 800.85,
+      "target1": 894.72,
+      "sl": 714.17,
+      "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
+      "change_pct": 1.0
     }
   ],
   "risk_warning": "Defensive alert on Delhivery, Kalyani Investment Company Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 09:46 AM",
+  "timestamp": "01 Jan 2027, 09:59 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25303.1,
-      "change_pct": -0.03,
+      "price": 25293.95,
+      "change_pct": -0.06,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82226.75,
-      "change_pct": -0.03,
+      "price": 82230.25,
+      "change_pct": -0.02,
       "status": "down"
     },
     "S&P 500": {
@@ -71,8 +71,8 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.63,
-      "change_pct": -0.05,
+      "price": 93.56,
+      "change_pct": -0.13,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 119,
-    "declines": 75,
+    "advances": 114,
+    "declines": 81,
     "total": 196
   }
 }
