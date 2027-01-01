@@ -5,56 +5,56 @@ window.AI_BRIEFING = {
   "nifty_resistance": 25450,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 112 advancing vs 84 declining stocks across 196 scanned equities.",
+    "Universe breadth shows 113 advancing vs 83 declining stocks across 196 scanned equities.",
     "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,450."
   ],
   "top_setups": [
     {
       "symbol": "JPOLYINVST",
       "name": "Jindal Poly Investment & Finance Co Ltd",
-      "current_price": 1190.0,
+      "current_price": 1190.5,
       "trigger": 1097.19,
-      "target1": 1459.29,
-      "sl": 996.11,
+      "target1": 1460.1,
+      "sl": 996.39,
       "rationale": "High Technical Score (43.0/100), 0.0% to Buy Trigger \u20b91,097.19 with Accumulation structure.",
-      "change_pct": 13.21
+      "change_pct": 13.26
     },
     {
       "symbol": "KOKUYOCMLN",
       "name": "Kokuyo Camlin Ltd",
-      "current_price": 70.72,
+      "current_price": 70.9,
       "trigger": 72.04,
-      "target1": 76.92,
-      "sl": 66.26,
+      "target1": 77.19,
+      "sl": 66.37,
       "rationale": "High Technical Score (32.0/100), 0.0% to Buy Trigger \u20b972.04 with Accumulation structure.",
-      "change_pct": 3.38
+      "change_pct": 3.64
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 793.0,
+      "current_price": 792.6,
       "trigger": 800.85,
-      "target1": 899.22,
-      "sl": 716.52,
+      "target1": 898.66,
+      "sl": 716.23,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
-      "change_pct": 1.41
+      "change_pct": 1.36
     }
   ],
-  "risk_warning": "Defensive alert on Delhivery, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
+  "risk_warning": "Defensive alert on Delhivery, Kalyani Investment Company Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 08:46 AM",
+  "timestamp": "01 Jan 2027, 09:01 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25262.0,
-      "change_pct": -0.19,
+      "price": 25272.7,
+      "change_pct": -0.15,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82066.1,
-      "change_pct": -0.22,
+      "price": 82111.48,
+      "change_pct": -0.17,
       "status": "down"
     },
     "S&P 500": {
@@ -83,8 +83,8 @@ window.AI_BRIEFING = {
     }
   },
   "market_breadth": {
-    "advances": 112,
-    "declines": 84,
+    "advances": 113,
+    "declines": 83,
     "total": 196
   }
 };
