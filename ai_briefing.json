@@ -1,61 +1,61 @@
 {
   "stance": "DEFENSIVE CAUTION",
   "stance_summary": "Subdued global sentiment or elevated crude prices warrant tighter stop losses and selective stock picking.",
-  "nifty_support": 25100,
-  "nifty_resistance": 25500,
+  "nifty_support": 25050,
+  "nifty_resistance": 25450,
   "executive_bullets": [
     "US Markets closed down 0.90% with Brent Crude hovering around $74.50.",
-    "Universe breadth shows 109 advancing vs 85 declining stocks across 196 scanned equities.",
-    "Nifty 50 key pivot levels: Immediate Support at 25,100 | Resistance cap at 25,500."
+    "Universe breadth shows 106 advancing vs 88 declining stocks across 196 scanned equities.",
+    "Nifty 50 key pivot levels: Immediate Support at 25,050 | Resistance cap at 25,450."
   ],
   "top_setups": [
     {
       "symbol": "GROWW",
       "name": "Billionbrains Garage Ventures Ltd",
-      "current_price": 251.0,
+      "current_price": 251.6,
       "trigger": 254.39,
-      "target1": 274.57,
-      "sl": 234.03,
+      "target1": 275.41,
+      "sl": 234.46,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b9254.39 with Accumulation structure.",
-      "change_pct": 0.8
+      "change_pct": 1.04
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Ltd",
-      "current_price": 782.05,
+      "current_price": 782.4,
       "trigger": 800.85,
-      "target1": 882.16,
-      "sl": 709.97,
+      "target1": 882.64,
+      "sl": 710.23,
       "rationale": "High Technical Score (38.0/100), 0.0% to Buy Trigger \u20b9800.85 with Accumulation structure.",
-      "change_pct": -0.79
+      "change_pct": -0.74
     },
     {
       "symbol": "SONACOMS",
       "name": "Sona Blw Precision Forgings Ltd",
-      "current_price": 1028.6,
+      "current_price": 1030.4,
       "trigger": 1039.17,
-      "target1": 1102.33,
-      "sl": 975.52,
+      "target1": 1105.0,
+      "sl": 976.69,
       "rationale": "High Technical Score (46.0/100), 0.0% to Buy Trigger \u20b91,039.17 with Accumulation structure.",
-      "change_pct": -0.52
+      "change_pct": -0.35
     }
   ],
   "risk_warning": "Defensive alert on Acme Solar Holdings Ltd, PNB Gilts Ltd due to breakdown below support or elevated debt ratios.",
   "engine": "Institutional Quant Engine",
-  "timestamp": "01 Jan 2027, 05:46 AM",
+  "timestamp": "01 Jan 2027, 06:01 AM",
   "date_tag": "2027-01-01",
   "global_cues": {
     "Nifty 50": {
       "symbol": "^NSEI",
-      "price": 25300.4,
-      "change_pct": -0.04,
+      "price": 25271.6,
+      "change_pct": -0.15,
       "status": "down"
     },
     "Sensex": {
       "symbol": "^BSESN",
-      "price": 82240.9,
-      "change_pct": -0.01,
-      "status": "down"
+      "price": 82297.92,
+      "change_pct": 0.06,
+      "status": "up"
     },
     "S&P 500": {
       "symbol": "^GSPC",
@@ -71,8 +71,8 @@
     },
     "USD/INR": {
       "symbol": "INR=X",
-      "price": 93.64,
-      "change_pct": -0.04,
+      "price": 93.65,
+      "change_pct": -0.03,
       "status": "down"
     },
     "Brent Crude": {
@@ -83,8 +83,8 @@
     }
   },
   "market_breadth": {
-    "advances": 109,
-    "declines": 85,
+    "advances": 106,
+    "declines": 88,
     "total": 196
   }
 }
